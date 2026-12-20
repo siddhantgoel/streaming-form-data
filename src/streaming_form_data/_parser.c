@@ -1525,7 +1525,7 @@ enum __pyx_t_19streaming_form_data_7_parser_FinderState {
   __pyx_e_19streaming_form_data_7_parser_FS_END
 };
 
-/* "streaming_form_data/_parser.pyx":30
+/* "streaming_form_data/_parser.pyx":34
  * # 300..399: problems with parsing particular part headers
  * # 400..499: problems with unregistered parts
  * cpdef enum ErrorGroup:             # <<<<<<<<<<<<<<
@@ -1539,7 +1539,7 @@ enum __pyx_t_19streaming_form_data_7_parser_ErrorGroup {
   __pyx_e_19streaming_form_data_7_parser_UnexpectedPart = 0x190
 };
 
-/* "streaming_form_data/_parser.pyx":37
+/* "streaming_form_data/_parser.pyx":41
  * 
  * # Scanner Actions
  * cdef enum Action:             # <<<<<<<<<<<<<<
@@ -1555,7 +1555,7 @@ enum __pyx_t_19streaming_form_data_7_parser_Action {
   __pyx_e_19streaming_form_data_7_parser_ACT_ERROR
 };
 
-/* "streaming_form_data/_parser.pyx":152
+/* "streaming_form_data/_parser.pyx":156
  * 
  * 
  * cdef enum ParserState:             # <<<<<<<<<<<<<<
@@ -1577,7 +1577,7 @@ enum __pyx_t_19streaming_form_data_7_parser_ParserState {
   __pyx_e_19streaming_form_data_7_parser_PS_ERROR
 };
 
-/* "streaming_form_data/_parser.pyx":221
+/* "streaming_form_data/_parser.pyx":225
  *         # We don't call start() here, we let the caller do it based on return action
  * 
  *     cdef _part_for(self, str name, bint exact=True):             # <<<<<<<<<<<<<<
@@ -1589,7 +1589,7 @@ struct __pyx_opt_args_19streaming_form_data_7_parser_7_Parser__part_for {
   int exact;
 };
 
-/* "streaming_form_data/_parser.pyx":46
+/* "streaming_form_data/_parser.pyx":50
  * 
  * 
  * cdef class Finder:             # <<<<<<<<<<<<<<
@@ -1607,7 +1607,7 @@ struct __pyx_obj_19streaming_form_data_7_parser_Finder {
 };
 
 
-/* "streaming_form_data/_parser.pyx":103
+/* "streaming_form_data/_parser.pyx":107
  * 
  * 
  * cdef class Part:             # <<<<<<<<<<<<<<
@@ -1622,7 +1622,7 @@ struct __pyx_obj_19streaming_form_data_7_parser_Part {
 };
 
 
-/* "streaming_form_data/_parser.pyx":172
+/* "streaming_form_data/_parser.pyx":176
  * 
  * 
  * cdef class _Parser:             # <<<<<<<<<<<<<<
@@ -1649,7 +1649,7 @@ struct __pyx_obj_19streaming_form_data_7_parser__Parser {
 };
 
 
-/* "streaming_form_data/_parser.pyx":139
+/* "streaming_form_data/_parser.pyx":143
  *             target.finish()
  * 
  *     async def astart(self):             # <<<<<<<<<<<<<<
@@ -1665,7 +1665,7 @@ struct __pyx_obj_19streaming_form_data_7_parser___pyx_scope_struct__astart {
 };
 
 
-/* "streaming_form_data/_parser.pyx":143
+/* "streaming_form_data/_parser.pyx":147
  *             await target.astart()
  * 
  *     async def adata_received(self, bytes chunk):             # <<<<<<<<<<<<<<
@@ -1682,7 +1682,7 @@ struct __pyx_obj_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_recei
 };
 
 
-/* "streaming_form_data/_parser.pyx":147
+/* "streaming_form_data/_parser.pyx":151
  *             await target.adata_received(chunk)
  * 
  *     async def afinish(self):             # <<<<<<<<<<<<<<
@@ -1698,7 +1698,7 @@ struct __pyx_obj_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish {
 };
 
 
-/* "streaming_form_data/_parser.pyx":229
+/* "streaming_form_data/_parser.pyx":233
  *         return self._run_loop(data, is_async=False)
  * 
  *     async def adata_received(self, bytes data):             # <<<<<<<<<<<<<<
@@ -1713,7 +1713,7 @@ struct __pyx_obj_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_recei
 };
 
 
-/* "streaming_form_data/_parser.pyx":304
+/* "streaming_form_data/_parser.pyx":308
  * 
  *     # Helper for async recursion to keep the loop going after an await
  *     async def _await_action(self, coro, bytes chunk, size_t index, size_t buffer_start):             # <<<<<<<<<<<<<<
@@ -1732,7 +1732,7 @@ struct __pyx_obj_19streaming_form_data_7_parser___pyx_scope_struct_4__await_acti
 
 
 
-/* "streaming_form_data/_parser.pyx":46
+/* "streaming_form_data/_parser.pyx":50
  * 
  * 
  * cdef class Finder:             # <<<<<<<<<<<<<<
@@ -1751,7 +1751,7 @@ struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder {
 static struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *__pyx_vtabptr_19streaming_form_data_7_parser_Finder;
 
 
-/* "streaming_form_data/_parser.pyx":172
+/* "streaming_form_data/_parser.pyx":176
  * 
  * 
  * cdef class _Parser:             # <<<<<<<<<<<<<<
@@ -2834,6 +2834,7 @@ static int __pyx_v_19streaming_form_data_7_parser_c_hyphen;
 static int __pyx_v_19streaming_form_data_7_parser_c_cr;
 static int __pyx_v_19streaming_form_data_7_parser_c_lf;
 static int __pyx_v_19streaming_form_data_7_parser_c_min_file_body_chunk_size;
+static Py_ssize_t __pyx_v_19streaming_form_data_7_parser_MAX_HEADER_LINE;
 static PyObject *__Pyx_EnumBase = 0;
 static PyObject *__Pyx_FlagBase = 0;
 static PyObject *__pyx_f_19streaming_form_data_7_parser___pyx_unpickle_Finder__set_state(struct __pyx_obj_19streaming_form_data_7_parser_Finder *, PyObject *); /*proto*/
@@ -3461,7 +3462,7 @@ static CYTHON_SMALL_CODE int __pyx_m_traverse(PyObject *m, visitproc visit, void
 #endif
 /* #### Code section: module_code ### */
 
-/* "streaming_form_data/_parser.pyx":52
+/* "streaming_form_data/_parser.pyx":56
  *     cdef FinderState state
  * 
  *     def __init__(self, target):             # <<<<<<<<<<<<<<
@@ -3491,32 +3492,32 @@ static int __pyx_pw_19streaming_form_data_7_parser_6Finder_1__init__(PyObject *_
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_target,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_VARARGS(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 52, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 56, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_VARARGS(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 52, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 56, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < 0) __PYX_ERR(0, 52, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < 0) __PYX_ERR(0, 56, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, i); __PYX_ERR(0, 52, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, i); __PYX_ERR(0, 56, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_VARARGS(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 52, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 56, __pyx_L3_error)
     }
     __pyx_v_target = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 52, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__init__", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 56, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -3552,18 +3553,18 @@ static int __pyx_pf_19streaming_form_data_7_parser_6Finder___init__(struct __pyx
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__init__", 0);
 
-  /* "streaming_form_data/_parser.pyx":53
+  /* "streaming_form_data/_parser.pyx":57
  * 
  *     def __init__(self, target):
  *         if len(target) < 1:             # <<<<<<<<<<<<<<
  *             raise ValueError('Empty values not allowed')
  * 
 */
-  __pyx_t_1 = PyObject_Length(__pyx_v_target); if (unlikely(__pyx_t_1 == ((Py_ssize_t)-1))) __PYX_ERR(0, 53, __pyx_L1_error)
+  __pyx_t_1 = PyObject_Length(__pyx_v_target); if (unlikely(__pyx_t_1 == ((Py_ssize_t)-1))) __PYX_ERR(0, 57, __pyx_L1_error)
   __pyx_t_2 = (__pyx_t_1 < 1);
   if (unlikely(__pyx_t_2)) {
 
-    /* "streaming_form_data/_parser.pyx":54
+    /* "streaming_form_data/_parser.pyx":58
  *     def __init__(self, target):
  *         if len(target) < 1:
  *             raise ValueError('Empty values not allowed')             # <<<<<<<<<<<<<<
@@ -3579,14 +3580,14 @@ static int __pyx_pf_19streaming_form_data_7_parser_6Finder___init__(struct __pyx
       __pyx_t_3 = __Pyx_PyObject_FastCall(__pyx_t_5, __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (__pyx_t_6*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 54, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 58, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
     __Pyx_Raise(__pyx_t_3, 0, 0, 0);
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    __PYX_ERR(0, 54, __pyx_L1_error)
+    __PYX_ERR(0, 58, __pyx_L1_error)
 
-    /* "streaming_form_data/_parser.pyx":53
+    /* "streaming_form_data/_parser.pyx":57
  * 
  *     def __init__(self, target):
  *         if len(target) < 1:             # <<<<<<<<<<<<<<
@@ -3595,7 +3596,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_6Finder___init__(struct __pyx
 */
   }
 
-  /* "streaming_form_data/_parser.pyx":56
+  /* "streaming_form_data/_parser.pyx":60
  *             raise ValueError('Empty values not allowed')
  * 
  *         self.target = target             # <<<<<<<<<<<<<<
@@ -3604,14 +3605,14 @@ static int __pyx_pf_19streaming_form_data_7_parser_6Finder___init__(struct __pyx
 */
   __pyx_t_3 = __pyx_v_target;
   __Pyx_INCREF(__pyx_t_3);
-  if (!(likely(PyBytes_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("bytes", __pyx_t_3))) __PYX_ERR(0, 56, __pyx_L1_error)
+  if (!(likely(PyBytes_CheckExact(__pyx_t_3))||((__pyx_t_3) == Py_None) || __Pyx_RaiseUnexpectedTypeError("bytes", __pyx_t_3))) __PYX_ERR(0, 60, __pyx_L1_error)
   __Pyx_GIVEREF(__pyx_t_3);
   __Pyx_GOTREF(__pyx_v_self->target);
   __Pyx_DECREF(__pyx_v_self->target);
   __pyx_v_self->target = ((PyObject*)__pyx_t_3);
   __pyx_t_3 = 0;
 
-  /* "streaming_form_data/_parser.pyx":57
+  /* "streaming_form_data/_parser.pyx":61
  * 
  *         self.target = target
  *         self.target_ptr = self.target             # <<<<<<<<<<<<<<
@@ -3620,12 +3621,12 @@ static int __pyx_pf_19streaming_form_data_7_parser_6Finder___init__(struct __pyx
 */
   if (unlikely(__pyx_v_self->target == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "expected bytes, NoneType found");
-    __PYX_ERR(0, 57, __pyx_L1_error)
+    __PYX_ERR(0, 61, __pyx_L1_error)
   }
-  __pyx_t_7 = __Pyx_PyBytes_AsUString(__pyx_v_self->target); if (unlikely((!__pyx_t_7) && PyErr_Occurred())) __PYX_ERR(0, 57, __pyx_L1_error)
+  __pyx_t_7 = __Pyx_PyBytes_AsUString(__pyx_v_self->target); if (unlikely((!__pyx_t_7) && PyErr_Occurred())) __PYX_ERR(0, 61, __pyx_L1_error)
   __pyx_v_self->target_ptr = __pyx_t_7;
 
-  /* "streaming_form_data/_parser.pyx":58
+  /* "streaming_form_data/_parser.pyx":62
  *         self.target = target
  *         self.target_ptr = self.target
  *         self.target_len = len(self.target)             # <<<<<<<<<<<<<<
@@ -3636,13 +3637,13 @@ static int __pyx_pf_19streaming_form_data_7_parser_6Finder___init__(struct __pyx
   __Pyx_INCREF(__pyx_t_3);
   if (unlikely(__pyx_t_3 == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "object of type 'NoneType' has no len()");
-    __PYX_ERR(0, 58, __pyx_L1_error)
+    __PYX_ERR(0, 62, __pyx_L1_error)
   }
-  __pyx_t_1 = __Pyx_PyBytes_GET_SIZE(__pyx_t_3); if (unlikely(__pyx_t_1 == ((Py_ssize_t)-1))) __PYX_ERR(0, 58, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBytes_GET_SIZE(__pyx_t_3); if (unlikely(__pyx_t_1 == ((Py_ssize_t)-1))) __PYX_ERR(0, 62, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
   __pyx_v_self->target_len = __pyx_t_1;
 
-  /* "streaming_form_data/_parser.pyx":59
+  /* "streaming_form_data/_parser.pyx":63
  *         self.target_ptr = self.target
  *         self.target_len = len(self.target)
  *         self.index = 0             # <<<<<<<<<<<<<<
@@ -3651,7 +3652,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_6Finder___init__(struct __pyx
 */
   __pyx_v_self->index = 0;
 
-  /* "streaming_form_data/_parser.pyx":60
+  /* "streaming_form_data/_parser.pyx":64
  *         self.target_len = len(self.target)
  *         self.index = 0
  *         self.state = FinderState.FS_START             # <<<<<<<<<<<<<<
@@ -3660,7 +3661,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_6Finder___init__(struct __pyx
 */
   __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_FS_START;
 
-  /* "streaming_form_data/_parser.pyx":52
+  /* "streaming_form_data/_parser.pyx":56
  *     cdef FinderState state
  * 
  *     def __init__(self, target):             # <<<<<<<<<<<<<<
@@ -3682,7 +3683,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_6Finder___init__(struct __pyx
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":62
+/* "streaming_form_data/_parser.pyx":66
  *         self.state = FinderState.FS_START
  * 
  *     cpdef feed(self, Byte byte):             # <<<<<<<<<<<<<<
@@ -3727,14 +3728,14 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
     if (unlikely(!__Pyx_object_dict_version_matches(((PyObject *)__pyx_v_self), __pyx_tp_dict_version, __pyx_obj_dict_version))) {
       PY_UINT64_T __pyx_typedict_guard = __Pyx_get_tp_dict_version(((PyObject *)__pyx_v_self));
       #endif
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_mstate_global->__pyx_n_u_feed); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 62, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_mstate_global->__pyx_n_u_feed); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 66, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       if (!__Pyx_IsSameCFunction(__pyx_t_1, (void(*)(void)) __pyx_pw_19streaming_form_data_7_parser_6Finder_3feed)) {
         __Pyx_XDECREF(__pyx_r);
         __pyx_t_3 = NULL;
         __Pyx_INCREF(__pyx_t_1);
         __pyx_t_4 = __pyx_t_1; 
-        __pyx_t_5 = __Pyx_PyLong_From_unsigned_char(__pyx_v_byte); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 62, __pyx_L1_error)
+        __pyx_t_5 = __Pyx_PyLong_From_unsigned_char(__pyx_v_byte); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 66, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_5);
         __pyx_t_6 = 1;
         #if CYTHON_UNPACK_METHODS
@@ -3754,7 +3755,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
           __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
           __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 62, __pyx_L1_error)
+          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 66, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_2);
         }
         __pyx_r = __pyx_t_2;
@@ -3775,7 +3776,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
     #endif
   }
 
-  /* "streaming_form_data/_parser.pyx":63
+  /* "streaming_form_data/_parser.pyx":67
  * 
  *     cpdef feed(self, Byte byte):
  *         if byte != self.target_ptr[self.index]:             # <<<<<<<<<<<<<<
@@ -3785,7 +3786,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
   __pyx_t_7 = (__pyx_v_byte != (__pyx_v_self->target_ptr[__pyx_v_self->index]));
   if (__pyx_t_7) {
 
-    /* "streaming_form_data/_parser.pyx":64
+    /* "streaming_form_data/_parser.pyx":68
  *     cpdef feed(self, Byte byte):
  *         if byte != self.target_ptr[self.index]:
  *             if self.state != FinderState.FS_START:             # <<<<<<<<<<<<<<
@@ -3795,7 +3796,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
     __pyx_t_7 = (__pyx_v_self->state != __pyx_e_19streaming_form_data_7_parser_FS_START);
     if (__pyx_t_7) {
 
-      /* "streaming_form_data/_parser.pyx":65
+      /* "streaming_form_data/_parser.pyx":69
  *         if byte != self.target_ptr[self.index]:
  *             if self.state != FinderState.FS_START:
  *                 self.state = FinderState.FS_START             # <<<<<<<<<<<<<<
@@ -3804,7 +3805,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
 */
       __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_FS_START;
 
-      /* "streaming_form_data/_parser.pyx":66
+      /* "streaming_form_data/_parser.pyx":70
  *             if self.state != FinderState.FS_START:
  *                 self.state = FinderState.FS_START
  *                 self.index = 0             # <<<<<<<<<<<<<<
@@ -3813,7 +3814,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
 */
       __pyx_v_self->index = 0;
 
-      /* "streaming_form_data/_parser.pyx":72
+      /* "streaming_form_data/_parser.pyx":76
  *                 # delimiters (length at least 5 bytes, starting with \r\n and
  *                 # has no \r\n in the middle)
  *                 if byte == self.target_ptr[0]:             # <<<<<<<<<<<<<<
@@ -3823,7 +3824,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
       __pyx_t_7 = (__pyx_v_byte == (__pyx_v_self->target_ptr[0]));
       if (__pyx_t_7) {
 
-        /* "streaming_form_data/_parser.pyx":73
+        /* "streaming_form_data/_parser.pyx":77
  *                 # has no \r\n in the middle)
  *                 if byte == self.target_ptr[0]:
  *                     self.state = FinderState.FS_WORKING             # <<<<<<<<<<<<<<
@@ -3832,7 +3833,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
 */
         __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_FS_WORKING;
 
-        /* "streaming_form_data/_parser.pyx":74
+        /* "streaming_form_data/_parser.pyx":78
  *                 if byte == self.target_ptr[0]:
  *                     self.state = FinderState.FS_WORKING
  *                     self.index = 1             # <<<<<<<<<<<<<<
@@ -3841,7 +3842,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
 */
         __pyx_v_self->index = 1;
 
-        /* "streaming_form_data/_parser.pyx":72
+        /* "streaming_form_data/_parser.pyx":76
  *                 # delimiters (length at least 5 bytes, starting with \r\n and
  *                 # has no \r\n in the middle)
  *                 if byte == self.target_ptr[0]:             # <<<<<<<<<<<<<<
@@ -3850,7 +3851,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":64
+      /* "streaming_form_data/_parser.pyx":68
  *     cpdef feed(self, Byte byte):
  *         if byte != self.target_ptr[self.index]:
  *             if self.state != FinderState.FS_START:             # <<<<<<<<<<<<<<
@@ -3859,7 +3860,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
 */
     }
 
-    /* "streaming_form_data/_parser.pyx":63
+    /* "streaming_form_data/_parser.pyx":67
  * 
  *     cpdef feed(self, Byte byte):
  *         if byte != self.target_ptr[self.index]:             # <<<<<<<<<<<<<<
@@ -3869,7 +3870,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
     goto __pyx_L3;
   }
 
-  /* "streaming_form_data/_parser.pyx":76
+  /* "streaming_form_data/_parser.pyx":80
  *                     self.index = 1
  *         else:
  *             self.state = FinderState.FS_WORKING             # <<<<<<<<<<<<<<
@@ -3879,7 +3880,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
   /*else*/ {
     __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_FS_WORKING;
 
-    /* "streaming_form_data/_parser.pyx":77
+    /* "streaming_form_data/_parser.pyx":81
  *         else:
  *             self.state = FinderState.FS_WORKING
  *             self.index += 1             # <<<<<<<<<<<<<<
@@ -3888,7 +3889,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
 */
     __pyx_v_self->index = (__pyx_v_self->index + 1);
 
-    /* "streaming_form_data/_parser.pyx":79
+    /* "streaming_form_data/_parser.pyx":83
  *             self.index += 1
  * 
  *             if self.index == self.target_len:             # <<<<<<<<<<<<<<
@@ -3898,7 +3899,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
     __pyx_t_7 = (__pyx_v_self->index == __pyx_v_self->target_len);
     if (__pyx_t_7) {
 
-      /* "streaming_form_data/_parser.pyx":80
+      /* "streaming_form_data/_parser.pyx":84
  * 
  *             if self.index == self.target_len:
  *                 self.state = FinderState.FS_END             # <<<<<<<<<<<<<<
@@ -3907,7 +3908,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
 */
       __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_FS_END;
 
-      /* "streaming_form_data/_parser.pyx":79
+      /* "streaming_form_data/_parser.pyx":83
  *             self.index += 1
  * 
  *             if self.index == self.target_len:             # <<<<<<<<<<<<<<
@@ -3918,7 +3919,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_feed(struct __py
   }
   __pyx_L3:;
 
-  /* "streaming_form_data/_parser.pyx":62
+  /* "streaming_form_data/_parser.pyx":66
  *         self.state = FinderState.FS_START
  * 
  *     cpdef feed(self, Byte byte):             # <<<<<<<<<<<<<<
@@ -3982,32 +3983,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_byte,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 62, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 66, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 62, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 66, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "feed", 0) < 0) __PYX_ERR(0, 62, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "feed", 0) < 0) __PYX_ERR(0, 66, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("feed", 1, 1, 1, i); __PYX_ERR(0, 62, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("feed", 1, 1, 1, i); __PYX_ERR(0, 66, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 62, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 66, __pyx_L3_error)
     }
-    __pyx_v_byte = __Pyx_PyLong_As_unsigned_char(values[0]); if (unlikely((__pyx_v_byte == (unsigned char)-1) && PyErr_Occurred())) __PYX_ERR(0, 62, __pyx_L3_error)
+    __pyx_v_byte = __Pyx_PyLong_As_unsigned_char(values[0]); if (unlikely((__pyx_v_byte == (unsigned char)-1) && PyErr_Occurred())) __PYX_ERR(0, 66, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("feed", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 62, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("feed", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 66, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -4037,7 +4038,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_6Finder_2feed(struct __
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("feed", 0);
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __pyx_f_19streaming_form_data_7_parser_6Finder_feed(__pyx_v_self, __pyx_v_byte, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 62, __pyx_L1_error)
+  __pyx_t_1 = __pyx_f_19streaming_form_data_7_parser_6Finder_feed(__pyx_v_self, __pyx_v_byte, 1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 66, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
@@ -4054,7 +4055,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_6Finder_2feed(struct __
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":82
+/* "streaming_form_data/_parser.pyx":86
  *                 self.state = FinderState.FS_END
  * 
  *     cdef reset(self):             # <<<<<<<<<<<<<<
@@ -4067,7 +4068,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_reset(struct __p
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("reset", 0);
 
-  /* "streaming_form_data/_parser.pyx":83
+  /* "streaming_form_data/_parser.pyx":87
  * 
  *     cdef reset(self):
  *         self.state = FinderState.FS_START             # <<<<<<<<<<<<<<
@@ -4076,7 +4077,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_reset(struct __p
 */
   __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_FS_START;
 
-  /* "streaming_form_data/_parser.pyx":84
+  /* "streaming_form_data/_parser.pyx":88
  *     cdef reset(self):
  *         self.state = FinderState.FS_START
  *         self.index = 0             # <<<<<<<<<<<<<<
@@ -4085,7 +4086,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_reset(struct __p
 */
   __pyx_v_self->index = 0;
 
-  /* "streaming_form_data/_parser.pyx":82
+  /* "streaming_form_data/_parser.pyx":86
  *                 self.state = FinderState.FS_END
  * 
  *     cdef reset(self):             # <<<<<<<<<<<<<<
@@ -4100,7 +4101,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_6Finder_reset(struct __p
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":86
+/* "streaming_form_data/_parser.pyx":90
  *         self.index = 0
  * 
  *     @property             # <<<<<<<<<<<<<<
@@ -4128,7 +4129,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_6Finder_6target___get__
   __Pyx_RefNannyDeclarations
   __Pyx_RefNannySetupContext("__get__", 0);
 
-  /* "streaming_form_data/_parser.pyx":88
+  /* "streaming_form_data/_parser.pyx":92
  *     @property
  *     def target(self):
  *         return self.target             # <<<<<<<<<<<<<<
@@ -4140,7 +4141,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_6Finder_6target___get__
   __pyx_r = __pyx_v_self->target;
   goto __pyx_L0;
 
-  /* "streaming_form_data/_parser.pyx":86
+  /* "streaming_form_data/_parser.pyx":90
  *         self.index = 0
  * 
  *     @property             # <<<<<<<<<<<<<<
@@ -4155,7 +4156,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_6Finder_6target___get__
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":90
+/* "streaming_form_data/_parser.pyx":94
  *         return self.target
  * 
  *     cpdef bint inactive(self):             # <<<<<<<<<<<<<<
@@ -4199,7 +4200,7 @@ static int __pyx_f_19streaming_form_data_7_parser_6Finder_inactive(struct __pyx_
     if (unlikely(!__Pyx_object_dict_version_matches(((PyObject *)__pyx_v_self), __pyx_tp_dict_version, __pyx_obj_dict_version))) {
       PY_UINT64_T __pyx_typedict_guard = __Pyx_get_tp_dict_version(((PyObject *)__pyx_v_self));
       #endif
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_mstate_global->__pyx_n_u_inactive); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 90, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_mstate_global->__pyx_n_u_inactive); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 94, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       if (!__Pyx_IsSameCFunction(__pyx_t_1, (void(*)(void)) __pyx_pw_19streaming_form_data_7_parser_6Finder_5inactive)) {
         __pyx_t_3 = NULL;
@@ -4222,10 +4223,10 @@ static int __pyx_f_19streaming_form_data_7_parser_6Finder_inactive(struct __pyx_
           __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_4, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 90, __pyx_L1_error)
+          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 94, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_2);
         }
-        __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_6 == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 90, __pyx_L1_error)
+        __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_6 == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 94, __pyx_L1_error)
         __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
         __pyx_r = __pyx_t_6;
         __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
@@ -4244,7 +4245,7 @@ static int __pyx_f_19streaming_form_data_7_parser_6Finder_inactive(struct __pyx_
     #endif
   }
 
-  /* "streaming_form_data/_parser.pyx":91
+  /* "streaming_form_data/_parser.pyx":95
  * 
  *     cpdef bint inactive(self):
  *         return self.state == FinderState.FS_START             # <<<<<<<<<<<<<<
@@ -4254,7 +4255,7 @@ static int __pyx_f_19streaming_form_data_7_parser_6Finder_inactive(struct __pyx_
   __pyx_r = (__pyx_v_self->state == __pyx_e_19streaming_form_data_7_parser_FS_START);
   goto __pyx_L0;
 
-  /* "streaming_form_data/_parser.pyx":90
+  /* "streaming_form_data/_parser.pyx":94
  *         return self.target
  * 
  *     cpdef bint inactive(self):             # <<<<<<<<<<<<<<
@@ -4327,8 +4328,8 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_6Finder_4inactive(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("inactive", 0);
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __pyx_f_19streaming_form_data_7_parser_6Finder_inactive(__pyx_v_self, 1); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 90, __pyx_L1_error)
-  __pyx_t_2 = __Pyx_PyBool_FromLong(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 90, __pyx_L1_error)
+  __pyx_t_1 = __pyx_f_19streaming_form_data_7_parser_6Finder_inactive(__pyx_v_self, 1); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 94, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyBool_FromLong(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 94, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
@@ -4345,7 +4346,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_6Finder_4inactive(struc
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":93
+/* "streaming_form_data/_parser.pyx":97
  *         return self.state == FinderState.FS_START
  * 
  *     cpdef bint active(self):             # <<<<<<<<<<<<<<
@@ -4389,7 +4390,7 @@ static int __pyx_f_19streaming_form_data_7_parser_6Finder_active(struct __pyx_ob
     if (unlikely(!__Pyx_object_dict_version_matches(((PyObject *)__pyx_v_self), __pyx_tp_dict_version, __pyx_obj_dict_version))) {
       PY_UINT64_T __pyx_typedict_guard = __Pyx_get_tp_dict_version(((PyObject *)__pyx_v_self));
       #endif
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_mstate_global->__pyx_n_u_active); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 93, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_mstate_global->__pyx_n_u_active); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 97, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       if (!__Pyx_IsSameCFunction(__pyx_t_1, (void(*)(void)) __pyx_pw_19streaming_form_data_7_parser_6Finder_7active)) {
         __pyx_t_3 = NULL;
@@ -4412,10 +4413,10 @@ static int __pyx_f_19streaming_form_data_7_parser_6Finder_active(struct __pyx_ob
           __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_4, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 93, __pyx_L1_error)
+          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 97, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_2);
         }
-        __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_6 == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 93, __pyx_L1_error)
+        __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_6 == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 97, __pyx_L1_error)
         __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
         __pyx_r = __pyx_t_6;
         __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
@@ -4434,7 +4435,7 @@ static int __pyx_f_19streaming_form_data_7_parser_6Finder_active(struct __pyx_ob
     #endif
   }
 
-  /* "streaming_form_data/_parser.pyx":94
+  /* "streaming_form_data/_parser.pyx":98
  * 
  *     cpdef bint active(self):
  *         return self.state == FinderState.FS_WORKING             # <<<<<<<<<<<<<<
@@ -4444,7 +4445,7 @@ static int __pyx_f_19streaming_form_data_7_parser_6Finder_active(struct __pyx_ob
   __pyx_r = (__pyx_v_self->state == __pyx_e_19streaming_form_data_7_parser_FS_WORKING);
   goto __pyx_L0;
 
-  /* "streaming_form_data/_parser.pyx":93
+  /* "streaming_form_data/_parser.pyx":97
  *         return self.state == FinderState.FS_START
  * 
  *     cpdef bint active(self):             # <<<<<<<<<<<<<<
@@ -4517,8 +4518,8 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_6Finder_6active(struct 
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("active", 0);
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __pyx_f_19streaming_form_data_7_parser_6Finder_active(__pyx_v_self, 1); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 93, __pyx_L1_error)
-  __pyx_t_2 = __Pyx_PyBool_FromLong(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 93, __pyx_L1_error)
+  __pyx_t_1 = __pyx_f_19streaming_form_data_7_parser_6Finder_active(__pyx_v_self, 1); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 97, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyBool_FromLong(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 97, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
@@ -4535,7 +4536,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_6Finder_6active(struct 
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":96
+/* "streaming_form_data/_parser.pyx":100
  *         return self.state == FinderState.FS_WORKING
  * 
  *     cpdef bint found(self):             # <<<<<<<<<<<<<<
@@ -4579,7 +4580,7 @@ static int __pyx_f_19streaming_form_data_7_parser_6Finder_found(struct __pyx_obj
     if (unlikely(!__Pyx_object_dict_version_matches(((PyObject *)__pyx_v_self), __pyx_tp_dict_version, __pyx_obj_dict_version))) {
       PY_UINT64_T __pyx_typedict_guard = __Pyx_get_tp_dict_version(((PyObject *)__pyx_v_self));
       #endif
-      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_mstate_global->__pyx_n_u_found); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 96, __pyx_L1_error)
+      __pyx_t_1 = __Pyx_PyObject_GetAttrStr(((PyObject *)__pyx_v_self), __pyx_mstate_global->__pyx_n_u_found); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 100, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
       if (!__Pyx_IsSameCFunction(__pyx_t_1, (void(*)(void)) __pyx_pw_19streaming_form_data_7_parser_6Finder_9found)) {
         __pyx_t_3 = NULL;
@@ -4602,10 +4603,10 @@ static int __pyx_f_19streaming_form_data_7_parser_6Finder_found(struct __pyx_obj
           __pyx_t_2 = __Pyx_PyObject_FastCall(__pyx_t_4, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (__pyx_t_5*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 96, __pyx_L1_error)
+          if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 100, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_2);
         }
-        __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_6 == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 96, __pyx_L1_error)
+        __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_2); if (unlikely((__pyx_t_6 == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 100, __pyx_L1_error)
         __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
         __pyx_r = __pyx_t_6;
         __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
@@ -4624,7 +4625,7 @@ static int __pyx_f_19streaming_form_data_7_parser_6Finder_found(struct __pyx_obj
     #endif
   }
 
-  /* "streaming_form_data/_parser.pyx":97
+  /* "streaming_form_data/_parser.pyx":101
  * 
  *     cpdef bint found(self):
  *         return self.state == FinderState.FS_END             # <<<<<<<<<<<<<<
@@ -4634,7 +4635,7 @@ static int __pyx_f_19streaming_form_data_7_parser_6Finder_found(struct __pyx_obj
   __pyx_r = (__pyx_v_self->state == __pyx_e_19streaming_form_data_7_parser_FS_END);
   goto __pyx_L0;
 
-  /* "streaming_form_data/_parser.pyx":96
+  /* "streaming_form_data/_parser.pyx":100
  *         return self.state == FinderState.FS_WORKING
  * 
  *     cpdef bint found(self):             # <<<<<<<<<<<<<<
@@ -4707,8 +4708,8 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_6Finder_8found(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("found", 0);
   __Pyx_XDECREF(__pyx_r);
-  __pyx_t_1 = __pyx_f_19streaming_form_data_7_parser_6Finder_found(__pyx_v_self, 1); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 96, __pyx_L1_error)
-  __pyx_t_2 = __Pyx_PyBool_FromLong(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 96, __pyx_L1_error)
+  __pyx_t_1 = __pyx_f_19streaming_form_data_7_parser_6Finder_found(__pyx_v_self, 1); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 100, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyBool_FromLong(__pyx_t_1); if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 100, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_2);
   __pyx_r = __pyx_t_2;
   __pyx_t_2 = 0;
@@ -4725,7 +4726,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_6Finder_8found(struct _
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":99
+/* "streaming_form_data/_parser.pyx":103
  *         return self.state == FinderState.FS_END
  * 
  *     cdef size_t matched_length(self):             # <<<<<<<<<<<<<<
@@ -4736,7 +4737,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_6Finder_8found(struct _
 static size_t __pyx_f_19streaming_form_data_7_parser_6Finder_matched_length(struct __pyx_obj_19streaming_form_data_7_parser_Finder *__pyx_v_self) {
   size_t __pyx_r;
 
-  /* "streaming_form_data/_parser.pyx":100
+  /* "streaming_form_data/_parser.pyx":104
  * 
  *     cdef size_t matched_length(self):
  *         return self.index             # <<<<<<<<<<<<<<
@@ -4746,7 +4747,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_6Finder_matched_length(stru
   __pyx_r = __pyx_v_self->index;
   goto __pyx_L0;
 
-  /* "streaming_form_data/_parser.pyx":99
+  /* "streaming_form_data/_parser.pyx":103
  *         return self.state == FinderState.FS_END
  * 
  *     cdef size_t matched_length(self):             # <<<<<<<<<<<<<<
@@ -5174,7 +5175,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_6Finder_12__setstate_cy
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":111
+/* "streaming_form_data/_parser.pyx":115
  *     cdef public object matches
  * 
  *     def __init__(self, str name, object target, object matches=None):             # <<<<<<<<<<<<<<
@@ -5206,41 +5207,41 @@ static int __pyx_pw_19streaming_form_data_7_parser_4Part_1__init__(PyObject *__p
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_name,&__pyx_mstate_global->__pyx_n_u_target,&__pyx_mstate_global->__pyx_n_u_matches,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_VARARGS(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 111, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 115, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_VARARGS(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 111, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 115, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_VARARGS(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 111, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 115, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_VARARGS(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 111, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 115, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < 0) __PYX_ERR(0, 111, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < 0) __PYX_ERR(0, 115, __pyx_L3_error)
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject *)Py_None));
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 0, 2, 3, i); __PYX_ERR(0, 111, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 0, 2, 3, i); __PYX_ERR(0, 115, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_VARARGS(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 111, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 115, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_VARARGS(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 111, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 115, __pyx_L3_error)
         values[0] = __Pyx_ArgRef_VARARGS(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 111, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 115, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -5252,7 +5253,7 @@ static int __pyx_pw_19streaming_form_data_7_parser_4Part_1__init__(PyObject *__p
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__init__", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 111, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__init__", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 115, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5263,7 +5264,7 @@ static int __pyx_pw_19streaming_form_data_7_parser_4Part_1__init__(PyObject *__p
   __Pyx_RefNannyFinishContext();
   return -1;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_name), (&PyUnicode_Type), 1, "name", 1))) __PYX_ERR(0, 111, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_name), (&PyUnicode_Type), 1, "name", 1))) __PYX_ERR(0, 115, __pyx_L1_error)
   __pyx_r = __pyx_pf_19streaming_form_data_7_parser_4Part___init__(((struct __pyx_obj_19streaming_form_data_7_parser_Part *)__pyx_v_self), __pyx_v_name, __pyx_v_target, __pyx_v_matches);
 
   /* function exit code */
@@ -5294,7 +5295,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_4Part___init__(struct __pyx_o
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__init__", 0);
 
-  /* "streaming_form_data/_parser.pyx":112
+  /* "streaming_form_data/_parser.pyx":116
  * 
  *     def __init__(self, str name, object target, object matches=None):
  *         self.name = name             # <<<<<<<<<<<<<<
@@ -5307,39 +5308,39 @@ static int __pyx_pf_19streaming_form_data_7_parser_4Part___init__(struct __pyx_o
   __Pyx_DECREF(__pyx_v_self->name);
   __pyx_v_self->name = __pyx_v_name;
 
-  /* "streaming_form_data/_parser.pyx":113
+  /* "streaming_form_data/_parser.pyx":117
  *     def __init__(self, str name, object target, object matches=None):
  *         self.name = name
  *         self.targets = [target]             # <<<<<<<<<<<<<<
  *         self.matches = matches or eq
  * 
 */
-  __pyx_t_1 = PyList_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 113, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(1); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 117, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_INCREF(__pyx_v_target);
   __Pyx_GIVEREF(__pyx_v_target);
-  if (__Pyx_PyList_SET_ITEM(__pyx_t_1, 0, __pyx_v_target) != (0)) __PYX_ERR(0, 113, __pyx_L1_error);
+  if (__Pyx_PyList_SET_ITEM(__pyx_t_1, 0, __pyx_v_target) != (0)) __PYX_ERR(0, 117, __pyx_L1_error);
   __Pyx_GIVEREF(__pyx_t_1);
   __Pyx_GOTREF(__pyx_v_self->targets);
   __Pyx_DECREF(__pyx_v_self->targets);
   __pyx_v_self->targets = ((PyObject*)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":114
+  /* "streaming_form_data/_parser.pyx":118
  *         self.name = name
  *         self.targets = [target]
  *         self.matches = matches or eq             # <<<<<<<<<<<<<<
  * 
  *     def add_target(self, object target):
 */
-  __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_matches); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 114, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_matches); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 118, __pyx_L1_error)
   if (!__pyx_t_2) {
   } else {
     __Pyx_INCREF(__pyx_v_matches);
     __pyx_t_1 = __pyx_v_matches;
     goto __pyx_L3_bool_binop_done;
   }
-  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_eq); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 114, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_3, __pyx_mstate_global->__pyx_n_u_eq); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 118, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_3);
   __Pyx_INCREF(__pyx_t_3);
   __pyx_t_1 = __pyx_t_3;
@@ -5351,7 +5352,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_4Part___init__(struct __pyx_o
   __pyx_v_self->matches = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":111
+  /* "streaming_form_data/_parser.pyx":115
  *     cdef public object matches
  * 
  *     def __init__(self, str name, object target, object matches=None):             # <<<<<<<<<<<<<<
@@ -5372,7 +5373,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_4Part___init__(struct __pyx_o
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":116
+/* "streaming_form_data/_parser.pyx":120
  *         self.matches = matches or eq
  * 
  *     def add_target(self, object target):             # <<<<<<<<<<<<<<
@@ -5419,32 +5420,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_target,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 116, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 120, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 116, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 120, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "add_target", 0) < 0) __PYX_ERR(0, 116, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "add_target", 0) < 0) __PYX_ERR(0, 120, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("add_target", 1, 1, 1, i); __PYX_ERR(0, 116, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("add_target", 1, 1, 1, i); __PYX_ERR(0, 120, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 116, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 120, __pyx_L3_error)
     }
     __pyx_v_target = values[0];
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("add_target", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 116, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("add_target", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 120, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5474,7 +5475,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_2add_target(struc
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("add_target", 0);
 
-  /* "streaming_form_data/_parser.pyx":117
+  /* "streaming_form_data/_parser.pyx":121
  * 
  *     def add_target(self, object target):
  *         self.targets.append(target)             # <<<<<<<<<<<<<<
@@ -5483,11 +5484,11 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_2add_target(struc
 */
   if (unlikely(__pyx_v_self->targets == Py_None)) {
     PyErr_Format(PyExc_AttributeError, "'NoneType' object has no attribute '%.30s'", "append");
-    __PYX_ERR(0, 117, __pyx_L1_error)
+    __PYX_ERR(0, 121, __pyx_L1_error)
   }
-  __pyx_t_1 = __Pyx_PyList_Append(__pyx_v_self->targets, __pyx_v_target); if (unlikely(__pyx_t_1 == ((int)-1))) __PYX_ERR(0, 117, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyList_Append(__pyx_v_self->targets, __pyx_v_target); if (unlikely(__pyx_t_1 == ((int)-1))) __PYX_ERR(0, 121, __pyx_L1_error)
 
-  /* "streaming_form_data/_parser.pyx":116
+  /* "streaming_form_data/_parser.pyx":120
  *         self.matches = matches or eq
  * 
  *     def add_target(self, object target):             # <<<<<<<<<<<<<<
@@ -5507,7 +5508,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_2add_target(struc
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":119
+/* "streaming_form_data/_parser.pyx":123
  *         self.targets.append(target)
  * 
  *     def set_multipart_filename(self, str value):             # <<<<<<<<<<<<<<
@@ -5554,32 +5555,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_value,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 119, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 123, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 119, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 123, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "set_multipart_filename", 0) < 0) __PYX_ERR(0, 119, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "set_multipart_filename", 0) < 0) __PYX_ERR(0, 123, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("set_multipart_filename", 1, 1, 1, i); __PYX_ERR(0, 119, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("set_multipart_filename", 1, 1, 1, i); __PYX_ERR(0, 123, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 119, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 123, __pyx_L3_error)
     }
     __pyx_v_value = ((PyObject*)values[0]);
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("set_multipart_filename", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 119, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("set_multipart_filename", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 123, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5590,7 +5591,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_value), (&PyUnicode_Type), 1, "value", 1))) __PYX_ERR(0, 119, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_value), (&PyUnicode_Type), 1, "value", 1))) __PYX_ERR(0, 123, __pyx_L1_error)
   __pyx_r = __pyx_pf_19streaming_form_data_7_parser_4Part_4set_multipart_filename(((struct __pyx_obj_19streaming_form_data_7_parser_Part *)__pyx_v_self), __pyx_v_value);
 
   /* function exit code */
@@ -5624,7 +5625,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_4set_multipart_fi
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("set_multipart_filename", 0);
 
-  /* "streaming_form_data/_parser.pyx":120
+  /* "streaming_form_data/_parser.pyx":124
  * 
  *     def set_multipart_filename(self, str value):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -5633,7 +5634,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_4set_multipart_fi
 */
   if (unlikely(__pyx_v_self->targets == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "'NoneType' object is not iterable");
-    __PYX_ERR(0, 120, __pyx_L1_error)
+    __PYX_ERR(0, 124, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_v_self->targets; __Pyx_INCREF(__pyx_t_1);
   __pyx_t_2 = 0;
@@ -5641,18 +5642,18 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_4set_multipart_fi
     {
       Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
       #if !CYTHON_ASSUME_SAFE_SIZE
-      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 120, __pyx_L1_error)
+      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 124, __pyx_L1_error)
       #endif
       if (__pyx_t_2 >= __pyx_temp) break;
     }
     __pyx_t_3 = __Pyx_PyList_GetItemRef(__pyx_t_1, __pyx_t_2);
     ++__pyx_t_2;
-    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 120, __pyx_L1_error)
+    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 124, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_XDECREF_SET(__pyx_v_target, __pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":121
+    /* "streaming_form_data/_parser.pyx":125
  *     def set_multipart_filename(self, str value):
  *         for target in self.targets:
  *             target.set_multipart_filename(value)             # <<<<<<<<<<<<<<
@@ -5666,12 +5667,12 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_4set_multipart_fi
       PyObject *__pyx_callargs[2] = {__pyx_t_4, __pyx_v_value};
       __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_set_multipart_filename, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 121, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 125, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":120
+    /* "streaming_form_data/_parser.pyx":124
  * 
  *     def set_multipart_filename(self, str value):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -5681,7 +5682,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_4set_multipart_fi
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":119
+  /* "streaming_form_data/_parser.pyx":123
  *         self.targets.append(target)
  * 
  *     def set_multipart_filename(self, str value):             # <<<<<<<<<<<<<<
@@ -5705,7 +5706,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_4set_multipart_fi
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":123
+/* "streaming_form_data/_parser.pyx":127
  *             target.set_multipart_filename(value)
  * 
  *     def set_multipart_content_type(self, str value):             # <<<<<<<<<<<<<<
@@ -5752,32 +5753,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_value,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 123, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 127, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 123, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 127, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "set_multipart_content_type", 0) < 0) __PYX_ERR(0, 123, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "set_multipart_content_type", 0) < 0) __PYX_ERR(0, 127, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("set_multipart_content_type", 1, 1, 1, i); __PYX_ERR(0, 123, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("set_multipart_content_type", 1, 1, 1, i); __PYX_ERR(0, 127, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 123, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 127, __pyx_L3_error)
     }
     __pyx_v_value = ((PyObject*)values[0]);
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("set_multipart_content_type", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 123, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("set_multipart_content_type", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 127, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -5788,7 +5789,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_value), (&PyUnicode_Type), 1, "value", 1))) __PYX_ERR(0, 123, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_value), (&PyUnicode_Type), 1, "value", 1))) __PYX_ERR(0, 127, __pyx_L1_error)
   __pyx_r = __pyx_pf_19streaming_form_data_7_parser_4Part_6set_multipart_content_type(((struct __pyx_obj_19streaming_form_data_7_parser_Part *)__pyx_v_self), __pyx_v_value);
 
   /* function exit code */
@@ -5822,7 +5823,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_6set_multipart_co
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("set_multipart_content_type", 0);
 
-  /* "streaming_form_data/_parser.pyx":124
+  /* "streaming_form_data/_parser.pyx":128
  * 
  *     def set_multipart_content_type(self, str value):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -5831,7 +5832,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_6set_multipart_co
 */
   if (unlikely(__pyx_v_self->targets == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "'NoneType' object is not iterable");
-    __PYX_ERR(0, 124, __pyx_L1_error)
+    __PYX_ERR(0, 128, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_v_self->targets; __Pyx_INCREF(__pyx_t_1);
   __pyx_t_2 = 0;
@@ -5839,18 +5840,18 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_6set_multipart_co
     {
       Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
       #if !CYTHON_ASSUME_SAFE_SIZE
-      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 124, __pyx_L1_error)
+      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 128, __pyx_L1_error)
       #endif
       if (__pyx_t_2 >= __pyx_temp) break;
     }
     __pyx_t_3 = __Pyx_PyList_GetItemRef(__pyx_t_1, __pyx_t_2);
     ++__pyx_t_2;
-    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 124, __pyx_L1_error)
+    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 128, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_XDECREF_SET(__pyx_v_target, __pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":125
+    /* "streaming_form_data/_parser.pyx":129
  *     def set_multipart_content_type(self, str value):
  *         for target in self.targets:
  *             target.set_multipart_content_type(value)             # <<<<<<<<<<<<<<
@@ -5864,12 +5865,12 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_6set_multipart_co
       PyObject *__pyx_callargs[2] = {__pyx_t_4, __pyx_v_value};
       __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_set_multipart_content_type, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 125, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 129, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":124
+    /* "streaming_form_data/_parser.pyx":128
  * 
  *     def set_multipart_content_type(self, str value):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -5879,7 +5880,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_6set_multipart_co
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":123
+  /* "streaming_form_data/_parser.pyx":127
  *             target.set_multipart_filename(value)
  * 
  *     def set_multipart_content_type(self, str value):             # <<<<<<<<<<<<<<
@@ -5903,7 +5904,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_6set_multipart_co
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":127
+/* "streaming_form_data/_parser.pyx":131
  *             target.set_multipart_content_type(value)
  * 
  *     def start(self):             # <<<<<<<<<<<<<<
@@ -5967,7 +5968,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_8start(struct __p
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("start", 0);
 
-  /* "streaming_form_data/_parser.pyx":128
+  /* "streaming_form_data/_parser.pyx":132
  * 
  *     def start(self):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -5976,7 +5977,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_8start(struct __p
 */
   if (unlikely(__pyx_v_self->targets == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "'NoneType' object is not iterable");
-    __PYX_ERR(0, 128, __pyx_L1_error)
+    __PYX_ERR(0, 132, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_v_self->targets; __Pyx_INCREF(__pyx_t_1);
   __pyx_t_2 = 0;
@@ -5984,18 +5985,18 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_8start(struct __p
     {
       Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
       #if !CYTHON_ASSUME_SAFE_SIZE
-      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 128, __pyx_L1_error)
+      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 132, __pyx_L1_error)
       #endif
       if (__pyx_t_2 >= __pyx_temp) break;
     }
     __pyx_t_3 = __Pyx_PyList_GetItemRef(__pyx_t_1, __pyx_t_2);
     ++__pyx_t_2;
-    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 128, __pyx_L1_error)
+    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 132, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_XDECREF_SET(__pyx_v_target, __pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":129
+    /* "streaming_form_data/_parser.pyx":133
  *     def start(self):
  *         for target in self.targets:
  *             target.start()             # <<<<<<<<<<<<<<
@@ -6009,12 +6010,12 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_8start(struct __p
       PyObject *__pyx_callargs[2] = {__pyx_t_4, NULL};
       __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_start, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 129, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 133, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":128
+    /* "streaming_form_data/_parser.pyx":132
  * 
  *     def start(self):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -6024,7 +6025,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_8start(struct __p
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":127
+  /* "streaming_form_data/_parser.pyx":131
  *             target.set_multipart_content_type(value)
  * 
  *     def start(self):             # <<<<<<<<<<<<<<
@@ -6048,7 +6049,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_8start(struct __p
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":131
+/* "streaming_form_data/_parser.pyx":135
  *             target.start()
  * 
  *     def data_received(self, bytes chunk):             # <<<<<<<<<<<<<<
@@ -6095,32 +6096,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_chunk,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 131, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 135, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 131, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 135, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "data_received", 0) < 0) __PYX_ERR(0, 131, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "data_received", 0) < 0) __PYX_ERR(0, 135, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("data_received", 1, 1, 1, i); __PYX_ERR(0, 131, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("data_received", 1, 1, 1, i); __PYX_ERR(0, 135, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 131, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 135, __pyx_L3_error)
     }
     __pyx_v_chunk = ((PyObject*)values[0]);
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("data_received", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 131, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("data_received", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 135, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6131,7 +6132,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_chunk), (&PyBytes_Type), 1, "chunk", 1))) __PYX_ERR(0, 131, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_chunk), (&PyBytes_Type), 1, "chunk", 1))) __PYX_ERR(0, 135, __pyx_L1_error)
   __pyx_r = __pyx_pf_19streaming_form_data_7_parser_4Part_10data_received(((struct __pyx_obj_19streaming_form_data_7_parser_Part *)__pyx_v_self), __pyx_v_chunk);
 
   /* function exit code */
@@ -6165,7 +6166,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_10data_received(s
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("data_received", 0);
 
-  /* "streaming_form_data/_parser.pyx":132
+  /* "streaming_form_data/_parser.pyx":136
  * 
  *     def data_received(self, bytes chunk):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -6174,7 +6175,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_10data_received(s
 */
   if (unlikely(__pyx_v_self->targets == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "'NoneType' object is not iterable");
-    __PYX_ERR(0, 132, __pyx_L1_error)
+    __PYX_ERR(0, 136, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_v_self->targets; __Pyx_INCREF(__pyx_t_1);
   __pyx_t_2 = 0;
@@ -6182,18 +6183,18 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_10data_received(s
     {
       Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
       #if !CYTHON_ASSUME_SAFE_SIZE
-      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 132, __pyx_L1_error)
+      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 136, __pyx_L1_error)
       #endif
       if (__pyx_t_2 >= __pyx_temp) break;
     }
     __pyx_t_3 = __Pyx_PyList_GetItemRef(__pyx_t_1, __pyx_t_2);
     ++__pyx_t_2;
-    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 132, __pyx_L1_error)
+    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 136, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_XDECREF_SET(__pyx_v_target, __pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":133
+    /* "streaming_form_data/_parser.pyx":137
  *     def data_received(self, bytes chunk):
  *         for target in self.targets:
  *             target.data_received(chunk)             # <<<<<<<<<<<<<<
@@ -6207,12 +6208,12 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_10data_received(s
       PyObject *__pyx_callargs[2] = {__pyx_t_4, __pyx_v_chunk};
       __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_data_received, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 133, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 137, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":132
+    /* "streaming_form_data/_parser.pyx":136
  * 
  *     def data_received(self, bytes chunk):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -6222,7 +6223,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_10data_received(s
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":131
+  /* "streaming_form_data/_parser.pyx":135
  *             target.start()
  * 
  *     def data_received(self, bytes chunk):             # <<<<<<<<<<<<<<
@@ -6246,7 +6247,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_10data_received(s
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":135
+/* "streaming_form_data/_parser.pyx":139
  *             target.data_received(chunk)
  * 
  *     def finish(self):             # <<<<<<<<<<<<<<
@@ -6310,7 +6311,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_12finish(struct _
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("finish", 0);
 
-  /* "streaming_form_data/_parser.pyx":136
+  /* "streaming_form_data/_parser.pyx":140
  * 
  *     def finish(self):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -6319,7 +6320,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_12finish(struct _
 */
   if (unlikely(__pyx_v_self->targets == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "'NoneType' object is not iterable");
-    __PYX_ERR(0, 136, __pyx_L1_error)
+    __PYX_ERR(0, 140, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_v_self->targets; __Pyx_INCREF(__pyx_t_1);
   __pyx_t_2 = 0;
@@ -6327,18 +6328,18 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_12finish(struct _
     {
       Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
       #if !CYTHON_ASSUME_SAFE_SIZE
-      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 136, __pyx_L1_error)
+      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 140, __pyx_L1_error)
       #endif
       if (__pyx_t_2 >= __pyx_temp) break;
     }
     __pyx_t_3 = __Pyx_PyList_GetItemRef(__pyx_t_1, __pyx_t_2);
     ++__pyx_t_2;
-    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 136, __pyx_L1_error)
+    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 140, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_XDECREF_SET(__pyx_v_target, __pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":137
+    /* "streaming_form_data/_parser.pyx":141
  *     def finish(self):
  *         for target in self.targets:
  *             target.finish()             # <<<<<<<<<<<<<<
@@ -6352,12 +6353,12 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_12finish(struct _
       PyObject *__pyx_callargs[2] = {__pyx_t_4, NULL};
       __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_finish, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 137, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 141, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":136
+    /* "streaming_form_data/_parser.pyx":140
  * 
  *     def finish(self):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -6367,7 +6368,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_12finish(struct _
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":135
+  /* "streaming_form_data/_parser.pyx":139
  *             target.data_received(chunk)
  * 
  *     def finish(self):             # <<<<<<<<<<<<<<
@@ -6392,7 +6393,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_12finish(struct _
 }
 static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_16generator(__pyx_CoroutineObject *__pyx_generator, CYTHON_UNUSED PyThreadState *__pyx_tstate, PyObject *__pyx_sent_value); /* proto */
 
-/* "streaming_form_data/_parser.pyx":139
+/* "streaming_form_data/_parser.pyx":143
  *             target.finish()
  * 
  *     async def astart(self):             # <<<<<<<<<<<<<<
@@ -6454,7 +6455,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_14astart(struct _
   if (unlikely(!__pyx_cur_scope)) {
     __pyx_cur_scope = ((struct __pyx_obj_19streaming_form_data_7_parser___pyx_scope_struct__astart *)Py_None);
     __Pyx_INCREF(Py_None);
-    __PYX_ERR(0, 139, __pyx_L1_error)
+    __PYX_ERR(0, 143, __pyx_L1_error)
   } else {
     __Pyx_GOTREF((PyObject *)__pyx_cur_scope);
   }
@@ -6462,7 +6463,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_14astart(struct _
   __Pyx_INCREF((PyObject *)__pyx_cur_scope->__pyx_v_self);
   __Pyx_GIVEREF((PyObject *)__pyx_cur_scope->__pyx_v_self);
   {
-    __pyx_CoroutineObject *gen = __Pyx_Coroutine_New((__pyx_coroutine_body_t) __pyx_gb_19streaming_form_data_7_parser_4Part_16generator, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[0]), (PyObject *) __pyx_cur_scope, __pyx_mstate_global->__pyx_n_u_astart, __pyx_mstate_global->__pyx_n_u_Part_astart, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser); if (unlikely(!gen)) __PYX_ERR(0, 139, __pyx_L1_error)
+    __pyx_CoroutineObject *gen = __Pyx_Coroutine_New((__pyx_coroutine_body_t) __pyx_gb_19streaming_form_data_7_parser_4Part_16generator, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[0]), (PyObject *) __pyx_cur_scope, __pyx_mstate_global->__pyx_n_u_astart, __pyx_mstate_global->__pyx_n_u_Part_astart, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser); if (unlikely(!gen)) __PYX_ERR(0, 143, __pyx_L1_error)
     __Pyx_DECREF(__pyx_cur_scope);
     __Pyx_RefNannyFinishContext();
     return (PyObject *) gen;
@@ -6503,10 +6504,10 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_16generator(__pyx
   __pyx_L3_first_run:;
   if (unlikely(__pyx_sent_value != Py_None)) {
     if (unlikely(__pyx_sent_value)) PyErr_SetString(PyExc_TypeError, "can't send non-None value to a just-started coroutine");
-    __PYX_ERR(0, 139, __pyx_L1_error)
+    __PYX_ERR(0, 143, __pyx_L1_error)
   }
 
-  /* "streaming_form_data/_parser.pyx":140
+  /* "streaming_form_data/_parser.pyx":144
  * 
  *     async def astart(self):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -6515,7 +6516,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_16generator(__pyx
 */
   if (unlikely(__pyx_cur_scope->__pyx_v_self->targets == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "'NoneType' object is not iterable");
-    __PYX_ERR(0, 140, __pyx_L1_error)
+    __PYX_ERR(0, 144, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_cur_scope->__pyx_v_self->targets; __Pyx_INCREF(__pyx_t_1);
   __pyx_t_2 = 0;
@@ -6523,20 +6524,20 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_16generator(__pyx
     {
       Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
       #if !CYTHON_ASSUME_SAFE_SIZE
-      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 140, __pyx_L1_error)
+      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 144, __pyx_L1_error)
       #endif
       if (__pyx_t_2 >= __pyx_temp) break;
     }
     __pyx_t_3 = __Pyx_PyList_GetItemRef(__pyx_t_1, __pyx_t_2);
     ++__pyx_t_2;
-    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 140, __pyx_L1_error)
+    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 144, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_XGOTREF(__pyx_cur_scope->__pyx_v_target);
     __Pyx_XDECREF_SET(__pyx_cur_scope->__pyx_v_target, __pyx_t_3);
     __Pyx_GIVEREF(__pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":141
+    /* "streaming_form_data/_parser.pyx":145
  *     async def astart(self):
  *         for target in self.targets:
  *             await target.astart()             # <<<<<<<<<<<<<<
@@ -6550,7 +6551,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_16generator(__pyx
       PyObject *__pyx_callargs[2] = {__pyx_t_4, NULL};
       __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_astart, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 141, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 145, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
     __pyx_t_6 = __Pyx_Coroutine_Yield_From(__pyx_generator, __pyx_t_3, &__pyx_r);
@@ -6571,16 +6572,16 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_16generator(__pyx
       __pyx_cur_scope->__pyx_t_0 = 0;
       __Pyx_XGOTREF(__pyx_t_1);
       __pyx_t_2 = __pyx_cur_scope->__pyx_t_1;
-      if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 141, __pyx_L1_error)
+      if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 145, __pyx_L1_error)
     } else if (likely(__pyx_t_6 == PYGEN_RETURN)) {
       __Pyx_GOTREF(__pyx_r);
       __Pyx_DECREF(__pyx_r); __pyx_r = 0;
     } else {
       __Pyx_XGOTREF(__pyx_r);
-      __PYX_ERR(0, 141, __pyx_L1_error)
+      __PYX_ERR(0, 145, __pyx_L1_error)
     }
 
-    /* "streaming_form_data/_parser.pyx":140
+    /* "streaming_form_data/_parser.pyx":144
  * 
  *     async def astart(self):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -6591,7 +6592,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_16generator(__pyx
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   CYTHON_MAYBE_UNUSED_VAR(__pyx_cur_scope);
 
-  /* "streaming_form_data/_parser.pyx":139
+  /* "streaming_form_data/_parser.pyx":143
  *             target.finish()
  * 
  *     async def astart(self):             # <<<<<<<<<<<<<<
@@ -6622,7 +6623,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_16generator(__pyx
 }
 static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_19generator1(__pyx_CoroutineObject *__pyx_generator, CYTHON_UNUSED PyThreadState *__pyx_tstate, PyObject *__pyx_sent_value); /* proto */
 
-/* "streaming_form_data/_parser.pyx":143
+/* "streaming_form_data/_parser.pyx":147
  *             await target.astart()
  * 
  *     async def adata_received(self, bytes chunk):             # <<<<<<<<<<<<<<
@@ -6669,32 +6670,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_chunk,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 143, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 147, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 143, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 147, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "adata_received", 0) < 0) __PYX_ERR(0, 143, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "adata_received", 0) < 0) __PYX_ERR(0, 147, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("adata_received", 1, 1, 1, i); __PYX_ERR(0, 143, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("adata_received", 1, 1, 1, i); __PYX_ERR(0, 147, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 143, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 147, __pyx_L3_error)
     }
     __pyx_v_chunk = ((PyObject*)values[0]);
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("adata_received", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 143, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("adata_received", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 147, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -6705,7 +6706,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_chunk), (&PyBytes_Type), 1, "chunk", 1))) __PYX_ERR(0, 143, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_chunk), (&PyBytes_Type), 1, "chunk", 1))) __PYX_ERR(0, 147, __pyx_L1_error)
   __pyx_r = __pyx_pf_19streaming_form_data_7_parser_4Part_17adata_received(((struct __pyx_obj_19streaming_form_data_7_parser_Part *)__pyx_v_self), __pyx_v_chunk);
 
   /* function exit code */
@@ -6737,7 +6738,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_17adata_received(
   if (unlikely(!__pyx_cur_scope)) {
     __pyx_cur_scope = ((struct __pyx_obj_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received *)Py_None);
     __Pyx_INCREF(Py_None);
-    __PYX_ERR(0, 143, __pyx_L1_error)
+    __PYX_ERR(0, 147, __pyx_L1_error)
   } else {
     __Pyx_GOTREF((PyObject *)__pyx_cur_scope);
   }
@@ -6748,7 +6749,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_17adata_received(
   __Pyx_INCREF(__pyx_cur_scope->__pyx_v_chunk);
   __Pyx_GIVEREF(__pyx_cur_scope->__pyx_v_chunk);
   {
-    __pyx_CoroutineObject *gen = __Pyx_Coroutine_New((__pyx_coroutine_body_t) __pyx_gb_19streaming_form_data_7_parser_4Part_19generator1, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1]), (PyObject *) __pyx_cur_scope, __pyx_mstate_global->__pyx_n_u_adata_received, __pyx_mstate_global->__pyx_n_u_Part_adata_received, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser); if (unlikely(!gen)) __PYX_ERR(0, 143, __pyx_L1_error)
+    __pyx_CoroutineObject *gen = __Pyx_Coroutine_New((__pyx_coroutine_body_t) __pyx_gb_19streaming_form_data_7_parser_4Part_19generator1, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1]), (PyObject *) __pyx_cur_scope, __pyx_mstate_global->__pyx_n_u_adata_received, __pyx_mstate_global->__pyx_n_u_Part_adata_received, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser); if (unlikely(!gen)) __PYX_ERR(0, 147, __pyx_L1_error)
     __Pyx_DECREF(__pyx_cur_scope);
     __Pyx_RefNannyFinishContext();
     return (PyObject *) gen;
@@ -6789,10 +6790,10 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_19generator1(__py
   __pyx_L3_first_run:;
   if (unlikely(__pyx_sent_value != Py_None)) {
     if (unlikely(__pyx_sent_value)) PyErr_SetString(PyExc_TypeError, "can't send non-None value to a just-started coroutine");
-    __PYX_ERR(0, 143, __pyx_L1_error)
+    __PYX_ERR(0, 147, __pyx_L1_error)
   }
 
-  /* "streaming_form_data/_parser.pyx":144
+  /* "streaming_form_data/_parser.pyx":148
  * 
  *     async def adata_received(self, bytes chunk):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -6801,7 +6802,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_19generator1(__py
 */
   if (unlikely(__pyx_cur_scope->__pyx_v_self->targets == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "'NoneType' object is not iterable");
-    __PYX_ERR(0, 144, __pyx_L1_error)
+    __PYX_ERR(0, 148, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_cur_scope->__pyx_v_self->targets; __Pyx_INCREF(__pyx_t_1);
   __pyx_t_2 = 0;
@@ -6809,20 +6810,20 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_19generator1(__py
     {
       Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
       #if !CYTHON_ASSUME_SAFE_SIZE
-      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 144, __pyx_L1_error)
+      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 148, __pyx_L1_error)
       #endif
       if (__pyx_t_2 >= __pyx_temp) break;
     }
     __pyx_t_3 = __Pyx_PyList_GetItemRef(__pyx_t_1, __pyx_t_2);
     ++__pyx_t_2;
-    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 144, __pyx_L1_error)
+    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 148, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_XGOTREF(__pyx_cur_scope->__pyx_v_target);
     __Pyx_XDECREF_SET(__pyx_cur_scope->__pyx_v_target, __pyx_t_3);
     __Pyx_GIVEREF(__pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":145
+    /* "streaming_form_data/_parser.pyx":149
  *     async def adata_received(self, bytes chunk):
  *         for target in self.targets:
  *             await target.adata_received(chunk)             # <<<<<<<<<<<<<<
@@ -6836,7 +6837,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_19generator1(__py
       PyObject *__pyx_callargs[2] = {__pyx_t_4, __pyx_cur_scope->__pyx_v_chunk};
       __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_adata_received, __pyx_callargs+__pyx_t_5, (2-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 145, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 149, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
     __pyx_t_6 = __Pyx_Coroutine_Yield_From(__pyx_generator, __pyx_t_3, &__pyx_r);
@@ -6857,16 +6858,16 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_19generator1(__py
       __pyx_cur_scope->__pyx_t_0 = 0;
       __Pyx_XGOTREF(__pyx_t_1);
       __pyx_t_2 = __pyx_cur_scope->__pyx_t_1;
-      if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 145, __pyx_L1_error)
+      if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 149, __pyx_L1_error)
     } else if (likely(__pyx_t_6 == PYGEN_RETURN)) {
       __Pyx_GOTREF(__pyx_r);
       __Pyx_DECREF(__pyx_r); __pyx_r = 0;
     } else {
       __Pyx_XGOTREF(__pyx_r);
-      __PYX_ERR(0, 145, __pyx_L1_error)
+      __PYX_ERR(0, 149, __pyx_L1_error)
     }
 
-    /* "streaming_form_data/_parser.pyx":144
+    /* "streaming_form_data/_parser.pyx":148
  * 
  *     async def adata_received(self, bytes chunk):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -6877,7 +6878,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_19generator1(__py
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   CYTHON_MAYBE_UNUSED_VAR(__pyx_cur_scope);
 
-  /* "streaming_form_data/_parser.pyx":143
+  /* "streaming_form_data/_parser.pyx":147
  *             await target.astart()
  * 
  *     async def adata_received(self, bytes chunk):             # <<<<<<<<<<<<<<
@@ -6908,7 +6909,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_19generator1(__py
 }
 static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_22generator2(__pyx_CoroutineObject *__pyx_generator, CYTHON_UNUSED PyThreadState *__pyx_tstate, PyObject *__pyx_sent_value); /* proto */
 
-/* "streaming_form_data/_parser.pyx":147
+/* "streaming_form_data/_parser.pyx":151
  *             await target.adata_received(chunk)
  * 
  *     async def afinish(self):             # <<<<<<<<<<<<<<
@@ -6970,7 +6971,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_20afinish(struct 
   if (unlikely(!__pyx_cur_scope)) {
     __pyx_cur_scope = ((struct __pyx_obj_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish *)Py_None);
     __Pyx_INCREF(Py_None);
-    __PYX_ERR(0, 147, __pyx_L1_error)
+    __PYX_ERR(0, 151, __pyx_L1_error)
   } else {
     __Pyx_GOTREF((PyObject *)__pyx_cur_scope);
   }
@@ -6978,7 +6979,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_20afinish(struct 
   __Pyx_INCREF((PyObject *)__pyx_cur_scope->__pyx_v_self);
   __Pyx_GIVEREF((PyObject *)__pyx_cur_scope->__pyx_v_self);
   {
-    __pyx_CoroutineObject *gen = __Pyx_Coroutine_New((__pyx_coroutine_body_t) __pyx_gb_19streaming_form_data_7_parser_4Part_22generator2, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2]), (PyObject *) __pyx_cur_scope, __pyx_mstate_global->__pyx_n_u_afinish, __pyx_mstate_global->__pyx_n_u_Part_afinish, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser); if (unlikely(!gen)) __PYX_ERR(0, 147, __pyx_L1_error)
+    __pyx_CoroutineObject *gen = __Pyx_Coroutine_New((__pyx_coroutine_body_t) __pyx_gb_19streaming_form_data_7_parser_4Part_22generator2, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2]), (PyObject *) __pyx_cur_scope, __pyx_mstate_global->__pyx_n_u_afinish, __pyx_mstate_global->__pyx_n_u_Part_afinish, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser); if (unlikely(!gen)) __PYX_ERR(0, 151, __pyx_L1_error)
     __Pyx_DECREF(__pyx_cur_scope);
     __Pyx_RefNannyFinishContext();
     return (PyObject *) gen;
@@ -7019,10 +7020,10 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_22generator2(__py
   __pyx_L3_first_run:;
   if (unlikely(__pyx_sent_value != Py_None)) {
     if (unlikely(__pyx_sent_value)) PyErr_SetString(PyExc_TypeError, "can't send non-None value to a just-started coroutine");
-    __PYX_ERR(0, 147, __pyx_L1_error)
+    __PYX_ERR(0, 151, __pyx_L1_error)
   }
 
-  /* "streaming_form_data/_parser.pyx":148
+  /* "streaming_form_data/_parser.pyx":152
  * 
  *     async def afinish(self):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -7031,7 +7032,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_22generator2(__py
 */
   if (unlikely(__pyx_cur_scope->__pyx_v_self->targets == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "'NoneType' object is not iterable");
-    __PYX_ERR(0, 148, __pyx_L1_error)
+    __PYX_ERR(0, 152, __pyx_L1_error)
   }
   __pyx_t_1 = __pyx_cur_scope->__pyx_v_self->targets; __Pyx_INCREF(__pyx_t_1);
   __pyx_t_2 = 0;
@@ -7039,20 +7040,20 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_22generator2(__py
     {
       Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
       #if !CYTHON_ASSUME_SAFE_SIZE
-      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 148, __pyx_L1_error)
+      if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 152, __pyx_L1_error)
       #endif
       if (__pyx_t_2 >= __pyx_temp) break;
     }
     __pyx_t_3 = __Pyx_PyList_GetItemRef(__pyx_t_1, __pyx_t_2);
     ++__pyx_t_2;
-    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 148, __pyx_L1_error)
+    if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 152, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __Pyx_XGOTREF(__pyx_cur_scope->__pyx_v_target);
     __Pyx_XDECREF_SET(__pyx_cur_scope->__pyx_v_target, __pyx_t_3);
     __Pyx_GIVEREF(__pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":149
+    /* "streaming_form_data/_parser.pyx":153
  *     async def afinish(self):
  *         for target in self.targets:
  *             await target.afinish()             # <<<<<<<<<<<<<<
@@ -7066,7 +7067,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_22generator2(__py
       PyObject *__pyx_callargs[2] = {__pyx_t_4, NULL};
       __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_afinish, __pyx_callargs+__pyx_t_5, (1-__pyx_t_5) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 149, __pyx_L1_error)
+      if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 153, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
     }
     __pyx_t_6 = __Pyx_Coroutine_Yield_From(__pyx_generator, __pyx_t_3, &__pyx_r);
@@ -7087,16 +7088,16 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_22generator2(__py
       __pyx_cur_scope->__pyx_t_0 = 0;
       __Pyx_XGOTREF(__pyx_t_1);
       __pyx_t_2 = __pyx_cur_scope->__pyx_t_1;
-      if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 149, __pyx_L1_error)
+      if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 153, __pyx_L1_error)
     } else if (likely(__pyx_t_6 == PYGEN_RETURN)) {
       __Pyx_GOTREF(__pyx_r);
       __Pyx_DECREF(__pyx_r); __pyx_r = 0;
     } else {
       __Pyx_XGOTREF(__pyx_r);
-      __PYX_ERR(0, 149, __pyx_L1_error)
+      __PYX_ERR(0, 153, __pyx_L1_error)
     }
 
-    /* "streaming_form_data/_parser.pyx":148
+    /* "streaming_form_data/_parser.pyx":152
  * 
  *     async def afinish(self):
  *         for target in self.targets:             # <<<<<<<<<<<<<<
@@ -7107,7 +7108,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_22generator2(__py
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
   CYTHON_MAYBE_UNUSED_VAR(__pyx_cur_scope);
 
-  /* "streaming_form_data/_parser.pyx":147
+  /* "streaming_form_data/_parser.pyx":151
  *             await target.adata_received(chunk)
  * 
  *     async def afinish(self):             # <<<<<<<<<<<<<<
@@ -7137,7 +7138,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_4Part_22generator2(__py
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":107
+/* "streaming_form_data/_parser.pyx":111
  *     """
  * 
  *     cdef public str name             # <<<<<<<<<<<<<<
@@ -7201,7 +7202,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_4Part_4name_2__set__(struct _
   __Pyx_RefNannySetupContext("__set__", 0);
   __pyx_t_1 = __pyx_v_value;
   __Pyx_INCREF(__pyx_t_1);
-  if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 107, __pyx_L1_error)
+  if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 111, __pyx_L1_error)
   __Pyx_GIVEREF(__pyx_t_1);
   __Pyx_GOTREF(__pyx_v_self->name);
   __Pyx_DECREF(__pyx_v_self->name);
@@ -7251,7 +7252,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_4Part_4name_4__del__(struct _
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":109
+/* "streaming_form_data/_parser.pyx":113
  *     cdef public str name
  *     cdef list targets
  *     cdef public object matches             # <<<<<<<<<<<<<<
@@ -7764,7 +7765,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_4Part_25__setstate_cyth
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":187
+/* "streaming_form_data/_parser.pyx":191
  *     cdef public str unexpected_part_name
  * 
  *     def __init__(self, bytes delimiter, bytes ender, bint strict):             # <<<<<<<<<<<<<<
@@ -7796,46 +7797,46 @@ static int __pyx_pw_19streaming_form_data_7_parser_7_Parser_1__init__(PyObject *
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_delimiter,&__pyx_mstate_global->__pyx_n_u_ender,&__pyx_mstate_global->__pyx_n_u_strict,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_VARARGS(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 187, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 191, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_VARARGS(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 187, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 191, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_VARARGS(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 187, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 191, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_VARARGS(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 187, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 191, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < 0) __PYX_ERR(0, 187, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "__init__", 0) < 0) __PYX_ERR(0, 191, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 3; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 1, 3, 3, i); __PYX_ERR(0, 187, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("__init__", 1, 3, 3, i); __PYX_ERR(0, 191, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 3)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_VARARGS(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 187, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 191, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_VARARGS(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 187, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 191, __pyx_L3_error)
       values[2] = __Pyx_ArgRef_VARARGS(__pyx_args, 2);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 187, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 191, __pyx_L3_error)
     }
     __pyx_v_delimiter = ((PyObject*)values[0]);
     __pyx_v_ender = ((PyObject*)values[1]);
-    __pyx_v_strict = __Pyx_PyObject_IsTrue(values[2]); if (unlikely((__pyx_v_strict == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 187, __pyx_L3_error)
+    __pyx_v_strict = __Pyx_PyObject_IsTrue(values[2]); if (unlikely((__pyx_v_strict == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 191, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("__init__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 187, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("__init__", 1, 3, 3, __pyx_nargs); __PYX_ERR(0, 191, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -7846,8 +7847,8 @@ static int __pyx_pw_19streaming_form_data_7_parser_7_Parser_1__init__(PyObject *
   __Pyx_RefNannyFinishContext();
   return -1;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_delimiter), (&PyBytes_Type), 1, "delimiter", 1))) __PYX_ERR(0, 187, __pyx_L1_error)
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_ender), (&PyBytes_Type), 1, "ender", 1))) __PYX_ERR(0, 187, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_delimiter), (&PyBytes_Type), 1, "delimiter", 1))) __PYX_ERR(0, 191, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_ender), (&PyBytes_Type), 1, "ender", 1))) __PYX_ERR(0, 191, __pyx_L1_error)
   __pyx_r = __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(((struct __pyx_obj_19streaming_form_data_7_parser__Parser *)__pyx_v_self), __pyx_v_delimiter, __pyx_v_ender, __pyx_v_strict);
 
   /* function exit code */
@@ -7883,7 +7884,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("__init__", 0);
 
-  /* "streaming_form_data/_parser.pyx":188
+  /* "streaming_form_data/_parser.pyx":192
  * 
  *     def __init__(self, bytes delimiter, bytes ender, bint strict):
  *         self.delimiter_finder = Finder(delimiter)             # <<<<<<<<<<<<<<
@@ -7899,7 +7900,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
     __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_3, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 188, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 192, __pyx_L1_error)
     __Pyx_GOTREF((PyObject *)__pyx_t_1);
   }
   __Pyx_GIVEREF((PyObject *)__pyx_t_1);
@@ -7908,7 +7909,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
   __pyx_v_self->delimiter_finder = ((struct __pyx_obj_19streaming_form_data_7_parser_Finder *)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":189
+  /* "streaming_form_data/_parser.pyx":193
  *     def __init__(self, bytes delimiter, bytes ender, bint strict):
  *         self.delimiter_finder = Finder(delimiter)
  *         self.ender_finder = Finder(ender)             # <<<<<<<<<<<<<<
@@ -7924,7 +7925,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
     __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_2, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 189, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 193, __pyx_L1_error)
     __Pyx_GOTREF((PyObject *)__pyx_t_1);
   }
   __Pyx_GIVEREF((PyObject *)__pyx_t_1);
@@ -7933,7 +7934,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
   __pyx_v_self->ender_finder = ((struct __pyx_obj_19streaming_form_data_7_parser_Finder *)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":191
+  /* "streaming_form_data/_parser.pyx":195
  *         self.ender_finder = Finder(ender)
  * 
  *         self.delimiter_length = len(delimiter)             # <<<<<<<<<<<<<<
@@ -7942,12 +7943,12 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
 */
   if (unlikely(__pyx_v_delimiter == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "object of type 'NoneType' has no len()");
-    __PYX_ERR(0, 191, __pyx_L1_error)
+    __PYX_ERR(0, 195, __pyx_L1_error)
   }
-  __pyx_t_5 = __Pyx_PyBytes_GET_SIZE(__pyx_v_delimiter); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(0, 191, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyBytes_GET_SIZE(__pyx_v_delimiter); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(0, 195, __pyx_L1_error)
   __pyx_v_self->delimiter_length = __pyx_t_5;
 
-  /* "streaming_form_data/_parser.pyx":192
+  /* "streaming_form_data/_parser.pyx":196
  * 
  *         self.delimiter_length = len(delimiter)
  *         self.ender_length = len(ender)             # <<<<<<<<<<<<<<
@@ -7956,12 +7957,12 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
 */
   if (unlikely(__pyx_v_ender == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "object of type 'NoneType' has no len()");
-    __PYX_ERR(0, 192, __pyx_L1_error)
+    __PYX_ERR(0, 196, __pyx_L1_error)
   }
-  __pyx_t_5 = __Pyx_PyBytes_GET_SIZE(__pyx_v_ender); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(0, 192, __pyx_L1_error)
+  __pyx_t_5 = __Pyx_PyBytes_GET_SIZE(__pyx_v_ender); if (unlikely(__pyx_t_5 == ((Py_ssize_t)-1))) __PYX_ERR(0, 196, __pyx_L1_error)
   __pyx_v_self->ender_length = __pyx_t_5;
 
-  /* "streaming_form_data/_parser.pyx":194
+  /* "streaming_form_data/_parser.pyx":198
  *         self.ender_length = len(ender)
  * 
  *         self.state = ParserState.PS_START             # <<<<<<<<<<<<<<
@@ -7970,14 +7971,14 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
 */
   __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_START;
 
-  /* "streaming_form_data/_parser.pyx":196
+  /* "streaming_form_data/_parser.pyx":200
  *         self.state = ParserState.PS_START
  * 
  *         self.expected_parts = []             # <<<<<<<<<<<<<<
  * 
  *         self.active_part = None
 */
-  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 196, __pyx_L1_error)
+  __pyx_t_1 = PyList_New(0); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 200, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __Pyx_GIVEREF(__pyx_t_1);
   __Pyx_GOTREF(__pyx_v_self->expected_parts);
@@ -7985,7 +7986,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
   __pyx_v_self->expected_parts = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":198
+  /* "streaming_form_data/_parser.pyx":202
  *         self.expected_parts = []
  * 
  *         self.active_part = None             # <<<<<<<<<<<<<<
@@ -7998,7 +7999,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
   __Pyx_DECREF(__pyx_v_self->active_part);
   __pyx_v_self->active_part = Py_None;
 
-  /* "streaming_form_data/_parser.pyx":199
+  /* "streaming_form_data/_parser.pyx":203
  * 
  *         self.active_part = None
  *         self.default_part = Part('_default', NullTarget())             # <<<<<<<<<<<<<<
@@ -8009,7 +8010,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
   __Pyx_INCREF((PyObject *)__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part);
   __pyx_t_3 = ((PyObject *)__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part); 
   __pyx_t_7 = NULL;
-  __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_NullTarget); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 199, __pyx_L1_error)
+  __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_NullTarget); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 203, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_8);
   __pyx_t_4 = 1;
   #if CYTHON_UNPACK_METHODS
@@ -8028,7 +8029,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
     __pyx_t_6 = __Pyx_PyObject_FastCall(__pyx_t_8, __pyx_callargs+__pyx_t_4, (1-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
     __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 199, __pyx_L1_error)
+    if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 203, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_6);
   }
   __pyx_t_4 = 1;
@@ -8038,7 +8039,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 199, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 203, __pyx_L1_error)
     __Pyx_GOTREF((PyObject *)__pyx_t_1);
   }
   __Pyx_GIVEREF((PyObject *)__pyx_t_1);
@@ -8047,7 +8048,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
   __pyx_v_self->default_part = ((PyObject *)__pyx_t_1);
   __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":201
+  /* "streaming_form_data/_parser.pyx":205
  *         self.default_part = Part('_default', NullTarget())
  * 
  *         self._leftover_buffer = None             # <<<<<<<<<<<<<<
@@ -8060,7 +8061,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
   __Pyx_DECREF(__pyx_v_self->_leftover_buffer);
   __pyx_v_self->_leftover_buffer = ((PyObject*)Py_None);
 
-  /* "streaming_form_data/_parser.pyx":202
+  /* "streaming_form_data/_parser.pyx":206
  * 
  *         self._leftover_buffer = None
  *         self._emit_data = None             # <<<<<<<<<<<<<<
@@ -8073,7 +8074,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
   __Pyx_DECREF(__pyx_v_self->_emit_data);
   __pyx_v_self->_emit_data = ((PyObject*)Py_None);
 
-  /* "streaming_form_data/_parser.pyx":204
+  /* "streaming_form_data/_parser.pyx":208
  *         self._emit_data = None
  * 
  *         self.strict = strict             # <<<<<<<<<<<<<<
@@ -8082,7 +8083,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
 */
   __pyx_v_self->strict = __pyx_v_strict;
 
-  /* "streaming_form_data/_parser.pyx":205
+  /* "streaming_form_data/_parser.pyx":209
  * 
  *         self.strict = strict
  *         self.unexpected_part_name = ''             # <<<<<<<<<<<<<<
@@ -8095,7 +8096,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
   __Pyx_DECREF(__pyx_v_self->unexpected_part_name);
   __pyx_v_self->unexpected_part_name = __pyx_mstate_global->__pyx_kp_u_;
 
-  /* "streaming_form_data/_parser.pyx":187
+  /* "streaming_form_data/_parser.pyx":191
  *     cdef public str unexpected_part_name
  * 
  *     def __init__(self, bytes delimiter, bytes ender, bint strict):             # <<<<<<<<<<<<<<
@@ -8120,7 +8121,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser___init__(struct __py
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":207
+/* "streaming_form_data/_parser.pyx":211
  *         self.unexpected_part_name = ''
  * 
  *     def register(self, str name, object target, object matches=None):             # <<<<<<<<<<<<<<
@@ -8169,41 +8170,41 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_name,&__pyx_mstate_global->__pyx_n_u_target,&__pyx_mstate_global->__pyx_n_u_matches,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 207, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 211, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 211, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 211, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 211, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "register", 0) < 0) __PYX_ERR(0, 207, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "register", 0) < 0) __PYX_ERR(0, 211, __pyx_L3_error)
       if (!values[2]) values[2] = __Pyx_NewRef(((PyObject *)Py_None));
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("register", 0, 2, 3, i); __PYX_ERR(0, 207, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("register", 0, 2, 3, i); __PYX_ERR(0, 211, __pyx_L3_error) }
       }
     } else {
       switch (__pyx_nargs) {
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 211, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 211, __pyx_L3_error)
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 207, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 211, __pyx_L3_error)
         break;
         default: goto __pyx_L5_argtuple_error;
       }
@@ -8215,7 +8216,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("register", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 207, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("register", 0, 2, 3, __pyx_nargs); __PYX_ERR(0, 211, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8226,7 +8227,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_name), (&PyUnicode_Type), 1, "name", 1))) __PYX_ERR(0, 207, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_name), (&PyUnicode_Type), 1, "name", 1))) __PYX_ERR(0, 211, __pyx_L1_error)
   __pyx_r = __pyx_pf_19streaming_form_data_7_parser_7_Parser_2register(((struct __pyx_obj_19streaming_form_data_7_parser__Parser *)__pyx_v_self), __pyx_v_name, __pyx_v_target, __pyx_v_matches);
 
   /* function exit code */
@@ -8261,29 +8262,29 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_2register(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("register", 0);
 
-  /* "streaming_form_data/_parser.pyx":208
+  /* "streaming_form_data/_parser.pyx":212
  * 
  *     def register(self, str name, object target, object matches=None):
  *         part = self._part_for(name)             # <<<<<<<<<<<<<<
  * 
  *         if part:
 */
-  __pyx_t_1 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->_part_for(__pyx_v_self, __pyx_v_name, NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 208, __pyx_L1_error)
+  __pyx_t_1 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->_part_for(__pyx_v_self, __pyx_v_name, NULL); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 212, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_1);
   __pyx_v_part = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":210
+  /* "streaming_form_data/_parser.pyx":214
  *         part = self._part_for(name)
  * 
  *         if part:             # <<<<<<<<<<<<<<
  *             part.add_target(target)
  *         else:
 */
-  __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_part); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 210, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_part); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 214, __pyx_L1_error)
   if (__pyx_t_2) {
 
-    /* "streaming_form_data/_parser.pyx":211
+    /* "streaming_form_data/_parser.pyx":215
  * 
  *         if part:
  *             part.add_target(target)             # <<<<<<<<<<<<<<
@@ -8297,12 +8298,12 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_2register(stru
       PyObject *__pyx_callargs[2] = {__pyx_t_3, __pyx_v_target};
       __pyx_t_1 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_add_target, __pyx_callargs+__pyx_t_4, (2-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 211, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 215, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_1);
     }
     __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-    /* "streaming_form_data/_parser.pyx":210
+    /* "streaming_form_data/_parser.pyx":214
  *         part = self._part_for(name)
  * 
  *         if part:             # <<<<<<<<<<<<<<
@@ -8312,7 +8313,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_2register(stru
     goto __pyx_L3;
   }
 
-  /* "streaming_form_data/_parser.pyx":213
+  /* "streaming_form_data/_parser.pyx":217
  *             part.add_target(target)
  *         else:
  *             self.expected_parts.append(Part(name, target, matches))             # <<<<<<<<<<<<<<
@@ -8329,15 +8330,15 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_2register(stru
       __pyx_t_1 = __Pyx_PyObject_FastCall(__pyx_t_5, __pyx_callargs+__pyx_t_4, (4-__pyx_t_4) | (__pyx_t_4*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
-      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 213, __pyx_L1_error)
+      if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 217, __pyx_L1_error)
       __Pyx_GOTREF((PyObject *)__pyx_t_1);
     }
-    __pyx_t_6 = __Pyx_PyObject_Append(__pyx_v_self->expected_parts, ((PyObject *)__pyx_t_1)); if (unlikely(__pyx_t_6 == ((int)-1))) __PYX_ERR(0, 213, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_Append(__pyx_v_self->expected_parts, ((PyObject *)__pyx_t_1)); if (unlikely(__pyx_t_6 == ((int)-1))) __PYX_ERR(0, 217, __pyx_L1_error)
     __Pyx_DECREF((PyObject *)__pyx_t_1); __pyx_t_1 = 0;
   }
   __pyx_L3:;
 
-  /* "streaming_form_data/_parser.pyx":207
+  /* "streaming_form_data/_parser.pyx":211
  *         self.unexpected_part_name = ''
  * 
  *     def register(self, str name, object target, object matches=None):             # <<<<<<<<<<<<<<
@@ -8361,7 +8362,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_2register(stru
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":216
+/* "streaming_form_data/_parser.pyx":220
  * 
  *     # Helper to setup active part (called internally during scan)
  *     cdef _set_active_part(self, part, str filename):             # <<<<<<<<<<<<<<
@@ -8380,7 +8381,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__set_active_par
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("_set_active_part", 0);
 
-  /* "streaming_form_data/_parser.pyx":217
+  /* "streaming_form_data/_parser.pyx":221
  *     # Helper to setup active part (called internally during scan)
  *     cdef _set_active_part(self, part, str filename):
  *         self.active_part = part             # <<<<<<<<<<<<<<
@@ -8393,7 +8394,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__set_active_par
   __Pyx_DECREF(__pyx_v_self->active_part);
   __pyx_v_self->active_part = __pyx_v_part;
 
-  /* "streaming_form_data/_parser.pyx":218
+  /* "streaming_form_data/_parser.pyx":222
  *     cdef _set_active_part(self, part, str filename):
  *         self.active_part = part
  *         self.active_part.set_multipart_filename(filename)             # <<<<<<<<<<<<<<
@@ -8407,12 +8408,12 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__set_active_par
     PyObject *__pyx_callargs[2] = {__pyx_t_2, __pyx_v_filename};
     __pyx_t_1 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_set_multipart_filename, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 218, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 222, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":216
+  /* "streaming_form_data/_parser.pyx":220
  * 
  *     # Helper to setup active part (called internally during scan)
  *     cdef _set_active_part(self, part, str filename):             # <<<<<<<<<<<<<<
@@ -8434,7 +8435,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__set_active_par
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":221
+/* "streaming_form_data/_parser.pyx":225
  *         # We don't call start() here, we let the caller do it based on return action
  * 
  *     cdef _part_for(self, str name, bint exact=True):             # <<<<<<<<<<<<<<
@@ -8466,7 +8467,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for(struc
     }
   }
 
-  /* "streaming_form_data/_parser.pyx":222
+  /* "streaming_form_data/_parser.pyx":226
  * 
  *     cdef _part_for(self, str name, bint exact=True):
  *         for part in self.expected_parts:             # <<<<<<<<<<<<<<
@@ -8478,9 +8479,9 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for(struc
     __pyx_t_2 = 0;
     __pyx_t_3 = NULL;
   } else {
-    __pyx_t_2 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_v_self->expected_parts); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 222, __pyx_L1_error)
+    __pyx_t_2 = -1; __pyx_t_1 = PyObject_GetIter(__pyx_v_self->expected_parts); if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 226, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
-    __pyx_t_3 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 222, __pyx_L1_error)
+    __pyx_t_3 = (CYTHON_COMPILING_IN_LIMITED_API) ? PyIter_Next : __Pyx_PyObject_GetIterNextFunc(__pyx_t_1); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 226, __pyx_L1_error)
   }
   for (;;) {
     if (likely(!__pyx_t_3)) {
@@ -8488,7 +8489,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for(struc
         {
           Py_ssize_t __pyx_temp = __Pyx_PyList_GET_SIZE(__pyx_t_1);
           #if !CYTHON_ASSUME_SAFE_SIZE
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 222, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 226, __pyx_L1_error)
           #endif
           if (__pyx_t_2 >= __pyx_temp) break;
         }
@@ -8498,7 +8499,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for(struc
         {
           Py_ssize_t __pyx_temp = __Pyx_PyTuple_GET_SIZE(__pyx_t_1);
           #if !CYTHON_ASSUME_SAFE_SIZE
-          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 222, __pyx_L1_error)
+          if (unlikely((__pyx_temp < 0))) __PYX_ERR(0, 226, __pyx_L1_error)
           #endif
           if (__pyx_t_2 >= __pyx_temp) break;
         }
@@ -8509,13 +8510,13 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for(struc
         #endif
         ++__pyx_t_2;
       }
-      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 222, __pyx_L1_error)
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 226, __pyx_L1_error)
     } else {
       __pyx_t_4 = __pyx_t_3(__pyx_t_1);
       if (unlikely(!__pyx_t_4)) {
         PyObject* exc_type = PyErr_Occurred();
         if (exc_type) {
-          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 222, __pyx_L1_error)
+          if (unlikely(!__Pyx_PyErr_GivenExceptionMatches(exc_type, PyExc_StopIteration))) __PYX_ERR(0, 226, __pyx_L1_error)
           PyErr_Clear();
         }
         break;
@@ -8525,7 +8526,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for(struc
     __Pyx_XDECREF_SET(__pyx_v_part, __pyx_t_4);
     __pyx_t_4 = 0;
 
-    /* "streaming_form_data/_parser.pyx":223
+    /* "streaming_form_data/_parser.pyx":227
  *     cdef _part_for(self, str name, bint exact=True):
  *         for part in self.expected_parts:
  *             if exact and part.name == name or part.matches(part.name, name):             # <<<<<<<<<<<<<<
@@ -8536,9 +8537,9 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for(struc
       goto __pyx_L7_next_or;
     } else {
     }
-    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_part, __pyx_mstate_global->__pyx_n_u_name); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 223, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyObject_GetAttrStr(__pyx_v_part, __pyx_mstate_global->__pyx_n_u_name); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 227, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
-    __pyx_t_6 = (__Pyx_PyUnicode_Equals(__pyx_t_4, __pyx_v_name, Py_EQ)); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 223, __pyx_L1_error)
+    __pyx_t_6 = (__Pyx_PyUnicode_Equals(__pyx_t_4, __pyx_v_name, Py_EQ)); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 227, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
     if (!__pyx_t_6) {
     } else {
@@ -8548,7 +8549,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for(struc
     __pyx_L7_next_or:;
     __pyx_t_7 = __pyx_v_part;
     __Pyx_INCREF(__pyx_t_7);
-    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_part, __pyx_mstate_global->__pyx_n_u_name); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 223, __pyx_L1_error)
+    __pyx_t_8 = __Pyx_PyObject_GetAttrStr(__pyx_v_part, __pyx_mstate_global->__pyx_n_u_name); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 227, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_8);
     __pyx_t_9 = 0;
     {
@@ -8556,16 +8557,16 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for(struc
       __pyx_t_4 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_matches, __pyx_callargs+__pyx_t_9, (3-__pyx_t_9) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
       __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 223, __pyx_L1_error)
+      if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 227, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
     }
-    __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_4); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 223, __pyx_L1_error)
+    __pyx_t_6 = __Pyx_PyObject_IsTrue(__pyx_t_4); if (unlikely((__pyx_t_6 < 0))) __PYX_ERR(0, 227, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
     __pyx_t_5 = __pyx_t_6;
     __pyx_L6_bool_binop_done:;
     if (__pyx_t_5) {
 
-      /* "streaming_form_data/_parser.pyx":224
+      /* "streaming_form_data/_parser.pyx":228
  *         for part in self.expected_parts:
  *             if exact and part.name == name or part.matches(part.name, name):
  *                 return part             # <<<<<<<<<<<<<<
@@ -8578,7 +8579,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for(struc
       __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
       goto __pyx_L0;
 
-      /* "streaming_form_data/_parser.pyx":223
+      /* "streaming_form_data/_parser.pyx":227
  *     cdef _part_for(self, str name, bint exact=True):
  *         for part in self.expected_parts:
  *             if exact and part.name == name or part.matches(part.name, name):             # <<<<<<<<<<<<<<
@@ -8587,7 +8588,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for(struc
 */
     }
 
-    /* "streaming_form_data/_parser.pyx":222
+    /* "streaming_form_data/_parser.pyx":226
  * 
  *     cdef _part_for(self, str name, bint exact=True):
  *         for part in self.expected_parts:             # <<<<<<<<<<<<<<
@@ -8597,7 +8598,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for(struc
   }
   __Pyx_DECREF(__pyx_t_1); __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":221
+  /* "streaming_form_data/_parser.pyx":225
  *         # We don't call start() here, we let the caller do it based on return action
  * 
  *     cdef _part_for(self, str name, bint exact=True):             # <<<<<<<<<<<<<<
@@ -8622,7 +8623,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for(struc
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":226
+/* "streaming_form_data/_parser.pyx":230
  *                 return part
  * 
  *     def data_received(self, bytes data):             # <<<<<<<<<<<<<<
@@ -8669,32 +8670,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_data,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 226, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 230, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 226, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 230, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "data_received", 0) < 0) __PYX_ERR(0, 226, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "data_received", 0) < 0) __PYX_ERR(0, 230, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("data_received", 1, 1, 1, i); __PYX_ERR(0, 226, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("data_received", 1, 1, 1, i); __PYX_ERR(0, 230, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 226, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 230, __pyx_L3_error)
     }
     __pyx_v_data = ((PyObject*)values[0]);
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("data_received", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 226, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("data_received", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 230, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8705,7 +8706,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_data), (&PyBytes_Type), 1, "data", 1))) __PYX_ERR(0, 226, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_data), (&PyBytes_Type), 1, "data", 1))) __PYX_ERR(0, 230, __pyx_L1_error)
   __pyx_r = __pyx_pf_19streaming_form_data_7_parser_7_Parser_4data_received(((struct __pyx_obj_19streaming_form_data_7_parser__Parser *)__pyx_v_self), __pyx_v_data);
 
   /* function exit code */
@@ -8737,7 +8738,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_4data_received
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("data_received", 0);
 
-  /* "streaming_form_data/_parser.pyx":227
+  /* "streaming_form_data/_parser.pyx":231
  * 
  *     def data_received(self, bytes data):
  *         return self._run_loop(data, is_async=False)             # <<<<<<<<<<<<<<
@@ -8750,20 +8751,20 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_4data_received
   __pyx_t_3 = 0;
   {
     PyObject *__pyx_callargs[2 + ((CYTHON_VECTORCALL) ? 1 : 0)] = {__pyx_t_2, __pyx_v_data};
-    __pyx_t_4 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 227, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 231, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
-    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_is_async, Py_False, __pyx_t_4, __pyx_callargs+2, 0) < 0) __PYX_ERR(0, 227, __pyx_L1_error)
+    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_is_async, Py_False, __pyx_t_4, __pyx_callargs+2, 0) < 0) __PYX_ERR(0, 231, __pyx_L1_error)
     __pyx_t_1 = __Pyx_Object_VectorcallMethod_CallFromBuilder(__pyx_mstate_global->__pyx_n_u_run_loop, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_4);
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 227, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 231, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
 
-  /* "streaming_form_data/_parser.pyx":226
+  /* "streaming_form_data/_parser.pyx":230
  *                 return part
  * 
  *     def data_received(self, bytes data):             # <<<<<<<<<<<<<<
@@ -8785,7 +8786,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_4data_received
 }
 static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_8generator3(__pyx_CoroutineObject *__pyx_generator, CYTHON_UNUSED PyThreadState *__pyx_tstate, PyObject *__pyx_sent_value); /* proto */
 
-/* "streaming_form_data/_parser.pyx":229
+/* "streaming_form_data/_parser.pyx":233
  *         return self._run_loop(data, is_async=False)
  * 
  *     async def adata_received(self, bytes data):             # <<<<<<<<<<<<<<
@@ -8832,32 +8833,32 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_data,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 229, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 233, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 229, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 233, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "adata_received", 0) < 0) __PYX_ERR(0, 229, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "adata_received", 0) < 0) __PYX_ERR(0, 233, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 1; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("adata_received", 1, 1, 1, i); __PYX_ERR(0, 229, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("adata_received", 1, 1, 1, i); __PYX_ERR(0, 233, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 1)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 229, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 233, __pyx_L3_error)
     }
     __pyx_v_data = ((PyObject*)values[0]);
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("adata_received", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 229, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("adata_received", 1, 1, 1, __pyx_nargs); __PYX_ERR(0, 233, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -8868,7 +8869,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_data), (&PyBytes_Type), 1, "data", 1))) __PYX_ERR(0, 229, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_data), (&PyBytes_Type), 1, "data", 1))) __PYX_ERR(0, 233, __pyx_L1_error)
   __pyx_r = __pyx_pf_19streaming_form_data_7_parser_7_Parser_6adata_received(((struct __pyx_obj_19streaming_form_data_7_parser__Parser *)__pyx_v_self), __pyx_v_data);
 
   /* function exit code */
@@ -8900,7 +8901,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_6adata_receive
   if (unlikely(!__pyx_cur_scope)) {
     __pyx_cur_scope = ((struct __pyx_obj_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received *)Py_None);
     __Pyx_INCREF(Py_None);
-    __PYX_ERR(0, 229, __pyx_L1_error)
+    __PYX_ERR(0, 233, __pyx_L1_error)
   } else {
     __Pyx_GOTREF((PyObject *)__pyx_cur_scope);
   }
@@ -8911,7 +8912,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_6adata_receive
   __Pyx_INCREF(__pyx_cur_scope->__pyx_v_data);
   __Pyx_GIVEREF(__pyx_cur_scope->__pyx_v_data);
   {
-    __pyx_CoroutineObject *gen = __Pyx_Coroutine_New((__pyx_coroutine_body_t) __pyx_gb_19streaming_form_data_7_parser_7_Parser_8generator3, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3]), (PyObject *) __pyx_cur_scope, __pyx_mstate_global->__pyx_n_u_adata_received, __pyx_mstate_global->__pyx_n_u_Parser_adata_received, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser); if (unlikely(!gen)) __PYX_ERR(0, 229, __pyx_L1_error)
+    __pyx_CoroutineObject *gen = __Pyx_Coroutine_New((__pyx_coroutine_body_t) __pyx_gb_19streaming_form_data_7_parser_7_Parser_8generator3, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3]), (PyObject *) __pyx_cur_scope, __pyx_mstate_global->__pyx_n_u_adata_received, __pyx_mstate_global->__pyx_n_u_Parser_adata_received, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser); if (unlikely(!gen)) __PYX_ERR(0, 233, __pyx_L1_error)
     __Pyx_DECREF(__pyx_cur_scope);
     __Pyx_RefNannyFinishContext();
     return (PyObject *) gen;
@@ -8952,10 +8953,10 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_8generator3(__
   __pyx_L3_first_run:;
   if (unlikely(__pyx_sent_value != Py_None)) {
     if (unlikely(__pyx_sent_value)) PyErr_SetString(PyExc_TypeError, "can't send non-None value to a just-started coroutine");
-    __PYX_ERR(0, 229, __pyx_L1_error)
+    __PYX_ERR(0, 233, __pyx_L1_error)
   }
 
-  /* "streaming_form_data/_parser.pyx":230
+  /* "streaming_form_data/_parser.pyx":234
  * 
  *     async def adata_received(self, bytes data):
  *         ret = self._run_loop(data, is_async=True)             # <<<<<<<<<<<<<<
@@ -8967,20 +8968,20 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_8generator3(__
   __pyx_t_3 = 0;
   {
     PyObject *__pyx_callargs[2 + ((CYTHON_VECTORCALL) ? 1 : 0)] = {__pyx_t_2, __pyx_cur_scope->__pyx_v_data};
-    __pyx_t_4 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 230, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 234, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
-    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_is_async, Py_True, __pyx_t_4, __pyx_callargs+2, 0) < 0) __PYX_ERR(0, 230, __pyx_L1_error)
+    if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_is_async, Py_True, __pyx_t_4, __pyx_callargs+2, 0) < 0) __PYX_ERR(0, 234, __pyx_L1_error)
     __pyx_t_1 = __Pyx_Object_VectorcallMethod_CallFromBuilder(__pyx_mstate_global->__pyx_n_u_run_loop, __pyx_callargs+__pyx_t_3, (2-__pyx_t_3) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_4);
     __Pyx_XDECREF(__pyx_t_2); __pyx_t_2 = 0;
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 230, __pyx_L1_error)
+    if (unlikely(!__pyx_t_1)) __PYX_ERR(0, 234, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_1);
   }
   __Pyx_GIVEREF(__pyx_t_1);
   __pyx_cur_scope->__pyx_v_ret = __pyx_t_1;
   __pyx_t_1 = 0;
 
-  /* "streaming_form_data/_parser.pyx":233
+  /* "streaming_form_data/_parser.pyx":237
  *         # If the return is an int (status code), return it directly.
  *         # If it is a coroutine (from async target action), await it.
  *         if type(ret) is int:             # <<<<<<<<<<<<<<
@@ -8990,7 +8991,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_8generator3(__
   __pyx_t_5 = (((PyObject *)Py_TYPE(__pyx_cur_scope->__pyx_v_ret)) == ((PyObject *)(&PyLong_Type)));
   if (__pyx_t_5) {
 
-    /* "streaming_form_data/_parser.pyx":234
+    /* "streaming_form_data/_parser.pyx":238
  *         # If it is a coroutine (from async target action), await it.
  *         if type(ret) is int:
  *             return ret             # <<<<<<<<<<<<<<
@@ -9002,7 +9003,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_8generator3(__
     __pyx_r = __pyx_cur_scope->__pyx_v_ret;
     goto __pyx_L0;
 
-    /* "streaming_form_data/_parser.pyx":233
+    /* "streaming_form_data/_parser.pyx":237
  *         # If the return is an int (status code), return it directly.
  *         # If it is a coroutine (from async target action), await it.
  *         if type(ret) is int:             # <<<<<<<<<<<<<<
@@ -9011,7 +9012,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_8generator3(__
 */
   }
 
-  /* "streaming_form_data/_parser.pyx":235
+  /* "streaming_form_data/_parser.pyx":239
  *         if type(ret) is int:
  *             return ret
  *         return await ret             # <<<<<<<<<<<<<<
@@ -9029,21 +9030,21 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_8generator3(__
     __pyx_generator->resume_label = 1;
     return __pyx_r;
     __pyx_L5_resume_from_await:;
-    if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 235, __pyx_L1_error)
+    if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 239, __pyx_L1_error)
     __pyx_t_1 = __pyx_sent_value; __Pyx_INCREF(__pyx_t_1);
   } else if (likely(__pyx_t_6 == PYGEN_RETURN)) {
     __Pyx_GOTREF(__pyx_r);
     __pyx_t_1 = __pyx_r; __pyx_r = NULL;
   } else {
     __Pyx_XGOTREF(__pyx_r);
-    __PYX_ERR(0, 235, __pyx_L1_error)
+    __PYX_ERR(0, 239, __pyx_L1_error)
   }
   __pyx_r = __pyx_t_1;
   __pyx_t_1 = 0;
   goto __pyx_L0;
   CYTHON_MAYBE_UNUSED_VAR(__pyx_cur_scope);
 
-  /* "streaming_form_data/_parser.pyx":229
+  /* "streaming_form_data/_parser.pyx":233
  *         return self._run_loop(data, is_async=False)
  * 
  *     async def adata_received(self, bytes data):             # <<<<<<<<<<<<<<
@@ -9071,7 +9072,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_8generator3(__
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":238
+/* "streaming_form_data/_parser.pyx":242
  * 
  *     # Combined loop runner (Handles Sync/Async dispatch)
  *     def _run_loop(self, bytes data, bint is_async):             # <<<<<<<<<<<<<<
@@ -9119,39 +9120,39 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_data,&__pyx_mstate_global->__pyx_n_u_is_async,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 238, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 242, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 238, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 242, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 238, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 242, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_run_loop", 0) < 0) __PYX_ERR(0, 238, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_run_loop", 0) < 0) __PYX_ERR(0, 242, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 2; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_run_loop", 1, 2, 2, i); __PYX_ERR(0, 238, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_run_loop", 1, 2, 2, i); __PYX_ERR(0, 242, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 2)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 238, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 242, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 238, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 242, __pyx_L3_error)
     }
     __pyx_v_data = ((PyObject*)values[0]);
-    __pyx_v_is_async = __Pyx_PyObject_IsTrue(values[1]); if (unlikely((__pyx_v_is_async == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 238, __pyx_L3_error)
+    __pyx_v_is_async = __Pyx_PyObject_IsTrue(values[1]); if (unlikely((__pyx_v_is_async == (int)-1) && PyErr_Occurred())) __PYX_ERR(0, 242, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("_run_loop", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 238, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("_run_loop", 1, 2, 2, __pyx_nargs); __PYX_ERR(0, 242, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -9162,7 +9163,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_data), (&PyBytes_Type), 1, "data", 1))) __PYX_ERR(0, 238, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_data), (&PyBytes_Type), 1, "data", 1))) __PYX_ERR(0, 242, __pyx_L1_error)
   __pyx_r = __pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(((struct __pyx_obj_19streaming_form_data_7_parser__Parser *)__pyx_v_self), __pyx_v_data, __pyx_v_is_async);
 
   /* function exit code */
@@ -9205,7 +9206,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("_run_loop", 0);
 
-  /* "streaming_form_data/_parser.pyx":239
+  /* "streaming_form_data/_parser.pyx":243
  *     # Combined loop runner (Handles Sync/Async dispatch)
  *     def _run_loop(self, bytes data, bint is_async):
  *         if not data:             # <<<<<<<<<<<<<<
@@ -9216,14 +9217,14 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
   else
   {
     Py_ssize_t __pyx_temp = __Pyx_PyBytes_GET_SIZE(__pyx_v_data);
-    if (unlikely(((!CYTHON_ASSUME_SAFE_SIZE) && __pyx_temp < 0))) __PYX_ERR(0, 239, __pyx_L1_error)
+    if (unlikely(((!CYTHON_ASSUME_SAFE_SIZE) && __pyx_temp < 0))) __PYX_ERR(0, 243, __pyx_L1_error)
     __pyx_t_1 = (__pyx_temp != 0);
   }
 
   __pyx_t_2 = (!__pyx_t_1);
   if (__pyx_t_2) {
 
-    /* "streaming_form_data/_parser.pyx":240
+    /* "streaming_form_data/_parser.pyx":244
  *     def _run_loop(self, bytes data, bint is_async):
  *         if not data:
  *             return 0             # <<<<<<<<<<<<<<
@@ -9235,7 +9236,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
     __pyx_r = __pyx_mstate_global->__pyx_int_0;
     goto __pyx_L0;
 
-    /* "streaming_form_data/_parser.pyx":239
+    /* "streaming_form_data/_parser.pyx":243
  *     # Combined loop runner (Handles Sync/Async dispatch)
  *     def _run_loop(self, bytes data, bint is_async):
  *         if not data:             # <<<<<<<<<<<<<<
@@ -9244,7 +9245,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
   }
 
-  /* "streaming_form_data/_parser.pyx":247
+  /* "streaming_form_data/_parser.pyx":251
  *         cdef Action action
  * 
  *         if self._leftover_buffer:             # <<<<<<<<<<<<<<
@@ -9255,25 +9256,25 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
   else
   {
     Py_ssize_t __pyx_temp = __Pyx_PyBytes_GET_SIZE(__pyx_v_self->_leftover_buffer);
-    if (unlikely(((!CYTHON_ASSUME_SAFE_SIZE) && __pyx_temp < 0))) __PYX_ERR(0, 247, __pyx_L1_error)
+    if (unlikely(((!CYTHON_ASSUME_SAFE_SIZE) && __pyx_temp < 0))) __PYX_ERR(0, 251, __pyx_L1_error)
     __pyx_t_2 = (__pyx_temp != 0);
   }
 
   if (__pyx_t_2) {
 
-    /* "streaming_form_data/_parser.pyx":248
+    /* "streaming_form_data/_parser.pyx":252
  * 
  *         if self._leftover_buffer:
  *             chunk = self._leftover_buffer + data             # <<<<<<<<<<<<<<
  *             index = len(self._leftover_buffer)
  *             # Important: When we have leftover buffer, we start scanning at 'index'
 */
-    __pyx_t_3 = PyNumber_Add(__pyx_v_self->_leftover_buffer, __pyx_v_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 248, __pyx_L1_error)
+    __pyx_t_3 = PyNumber_Add(__pyx_v_self->_leftover_buffer, __pyx_v_data); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 252, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_3);
     __pyx_v_chunk = ((PyObject*)__pyx_t_3);
     __pyx_t_3 = 0;
 
-    /* "streaming_form_data/_parser.pyx":249
+    /* "streaming_form_data/_parser.pyx":253
  *         if self._leftover_buffer:
  *             chunk = self._leftover_buffer + data
  *             index = len(self._leftover_buffer)             # <<<<<<<<<<<<<<
@@ -9284,13 +9285,13 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
     __Pyx_INCREF(__pyx_t_3);
     if (unlikely(__pyx_t_3 == Py_None)) {
       PyErr_SetString(PyExc_TypeError, "object of type 'NoneType' has no len()");
-      __PYX_ERR(0, 249, __pyx_L1_error)
+      __PYX_ERR(0, 253, __pyx_L1_error)
     }
-    __pyx_t_4 = __Pyx_PyBytes_GET_SIZE(__pyx_t_3); if (unlikely(__pyx_t_4 == ((Py_ssize_t)-1))) __PYX_ERR(0, 249, __pyx_L1_error)
+    __pyx_t_4 = __Pyx_PyBytes_GET_SIZE(__pyx_t_3); if (unlikely(__pyx_t_4 == ((Py_ssize_t)-1))) __PYX_ERR(0, 253, __pyx_L1_error)
     __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
     __pyx_v_index = __pyx_t_4;
 
-    /* "streaming_form_data/_parser.pyx":253
+    /* "streaming_form_data/_parser.pyx":257
  *             # (to avoid re-scanning bytes and corrupting state), but the buffer
  *             # we want to potentially emit starts at 0.
  *             buffer_start = 0             # <<<<<<<<<<<<<<
@@ -9299,7 +9300,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
     __pyx_v_buffer_start = 0;
 
-    /* "streaming_form_data/_parser.pyx":254
+    /* "streaming_form_data/_parser.pyx":258
  *             # we want to potentially emit starts at 0.
  *             buffer_start = 0
  *             self._leftover_buffer = None             # <<<<<<<<<<<<<<
@@ -9312,7 +9313,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
     __Pyx_DECREF(__pyx_v_self->_leftover_buffer);
     __pyx_v_self->_leftover_buffer = ((PyObject*)Py_None);
 
-    /* "streaming_form_data/_parser.pyx":247
+    /* "streaming_form_data/_parser.pyx":251
  *         cdef Action action
  * 
  *         if self._leftover_buffer:             # <<<<<<<<<<<<<<
@@ -9322,7 +9323,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
     goto __pyx_L4;
   }
 
-  /* "streaming_form_data/_parser.pyx":256
+  /* "streaming_form_data/_parser.pyx":260
  *             self._leftover_buffer = None
  *         else:
  *             chunk = data             # <<<<<<<<<<<<<<
@@ -9333,7 +9334,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
     __Pyx_INCREF(__pyx_v_data);
     __pyx_v_chunk = __pyx_v_data;
 
-    /* "streaming_form_data/_parser.pyx":257
+    /* "streaming_form_data/_parser.pyx":261
  *         else:
  *             chunk = data
  *             index = 0             # <<<<<<<<<<<<<<
@@ -9342,7 +9343,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
     __pyx_v_index = 0;
 
-    /* "streaming_form_data/_parser.pyx":258
+    /* "streaming_form_data/_parser.pyx":262
  *             chunk = data
  *             index = 0
  *             buffer_start = 0             # <<<<<<<<<<<<<<
@@ -9353,7 +9354,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
   }
   __pyx_L4:;
 
-  /* "streaming_form_data/_parser.pyx":261
+  /* "streaming_form_data/_parser.pyx":265
  * 
  *         # Loop processing via _scan
  *         while True:             # <<<<<<<<<<<<<<
@@ -9362,17 +9363,17 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
   while (1) {
 
-    /* "streaming_form_data/_parser.pyx":262
+    /* "streaming_form_data/_parser.pyx":266
  *         # Loop processing via _scan
  *         while True:
  *             action = self._scan(chunk, &index, &buffer_start)             # <<<<<<<<<<<<<<
  * 
  *             if action == ACT_CONTINUE:
 */
-    __pyx_t_5 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->_scan(__pyx_v_self, __pyx_v_chunk, (&__pyx_v_index), (&__pyx_v_buffer_start)); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 262, __pyx_L1_error)
+    __pyx_t_5 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->_scan(__pyx_v_self, __pyx_v_chunk, (&__pyx_v_index), (&__pyx_v_buffer_start)); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 266, __pyx_L1_error)
     __pyx_v_action = __pyx_t_5;
 
-    /* "streaming_form_data/_parser.pyx":264
+    /* "streaming_form_data/_parser.pyx":268
  *             action = self._scan(chunk, &index, &buffer_start)
  * 
  *             if action == ACT_CONTINUE:             # <<<<<<<<<<<<<<
@@ -9382,7 +9383,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
     switch (__pyx_v_action) {
       case __pyx_e_19streaming_form_data_7_parser_ACT_CONTINUE:
 
-      /* "streaming_form_data/_parser.pyx":265
+      /* "streaming_form_data/_parser.pyx":269
  * 
  *             if action == ACT_CONTINUE:
  *                 continue             # <<<<<<<<<<<<<<
@@ -9391,7 +9392,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
       goto __pyx_L5_continue;
 
-      /* "streaming_form_data/_parser.pyx":264
+      /* "streaming_form_data/_parser.pyx":268
  *             action = self._scan(chunk, &index, &buffer_start)
  * 
  *             if action == ACT_CONTINUE:             # <<<<<<<<<<<<<<
@@ -9401,7 +9402,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
       break;
       case __pyx_e_19streaming_form_data_7_parser_ACT_DONE:
 
-      /* "streaming_form_data/_parser.pyx":268
+      /* "streaming_form_data/_parser.pyx":272
  * 
  *             elif action == ACT_DONE:
  *                 break             # <<<<<<<<<<<<<<
@@ -9410,7 +9411,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
       goto __pyx_L6_break;
 
-      /* "streaming_form_data/_parser.pyx":267
+      /* "streaming_form_data/_parser.pyx":271
  *                 continue
  * 
  *             elif action == ACT_DONE:             # <<<<<<<<<<<<<<
@@ -9420,17 +9421,17 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
       break;
       case __pyx_e_19streaming_form_data_7_parser_ACT_EMIT_BODY:
 
-      /* "streaming_form_data/_parser.pyx":271
+      /* "streaming_form_data/_parser.pyx":275
  * 
  *             elif action == ACT_EMIT_BODY:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
  *                     if is_async:
  *                         return self._await_action(self.active_part.adata_received(self._emit_data), chunk, index, buffer_start)
 */
-      __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_self->active_part); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 271, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_self->active_part); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 275, __pyx_L1_error)
       if (__pyx_t_2) {
 
-        /* "streaming_form_data/_parser.pyx":272
+        /* "streaming_form_data/_parser.pyx":276
  *             elif action == ACT_EMIT_BODY:
  *                 if self.active_part:
  *                     if is_async:             # <<<<<<<<<<<<<<
@@ -9439,7 +9440,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
         if (__pyx_v_is_async) {
 
-          /* "streaming_form_data/_parser.pyx":273
+          /* "streaming_form_data/_parser.pyx":277
  *                 if self.active_part:
  *                     if is_async:
  *                         return self._await_action(self.active_part.adata_received(self._emit_data), chunk, index, buffer_start)             # <<<<<<<<<<<<<<
@@ -9456,12 +9457,12 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
             PyObject *__pyx_callargs[2] = {__pyx_t_8, __pyx_v_self->_emit_data};
             __pyx_t_7 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_adata_received, __pyx_callargs+__pyx_t_9, (2-__pyx_t_9) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
             __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
-            if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 273, __pyx_L1_error)
+            if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 277, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_7);
           }
-          __pyx_t_8 = __Pyx_PyLong_FromSize_t(__pyx_v_index); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 273, __pyx_L1_error)
+          __pyx_t_8 = __Pyx_PyLong_FromSize_t(__pyx_v_index); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 277, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_8);
-          __pyx_t_10 = __Pyx_PyLong_FromSize_t(__pyx_v_buffer_start); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 273, __pyx_L1_error)
+          __pyx_t_10 = __Pyx_PyLong_FromSize_t(__pyx_v_buffer_start); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 277, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_9 = 0;
           {
@@ -9471,14 +9472,14 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
             __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
             __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
             __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 273, __pyx_L1_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 277, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_3);
           }
           __pyx_r = __pyx_t_3;
           __pyx_t_3 = 0;
           goto __pyx_L0;
 
-          /* "streaming_form_data/_parser.pyx":272
+          /* "streaming_form_data/_parser.pyx":276
  *             elif action == ACT_EMIT_BODY:
  *                 if self.active_part:
  *                     if is_async:             # <<<<<<<<<<<<<<
@@ -9487,7 +9488,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
         }
 
-        /* "streaming_form_data/_parser.pyx":275
+        /* "streaming_form_data/_parser.pyx":279
  *                         return self._await_action(self.active_part.adata_received(self._emit_data), chunk, index, buffer_start)
  *                     else:
  *                         self.active_part.data_received(self._emit_data)             # <<<<<<<<<<<<<<
@@ -9502,13 +9503,13 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
             PyObject *__pyx_callargs[2] = {__pyx_t_10, __pyx_v_self->_emit_data};
             __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_data_received, __pyx_callargs+__pyx_t_9, (2-__pyx_t_9) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
             __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 275, __pyx_L1_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 279, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_3);
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
         }
 
-        /* "streaming_form_data/_parser.pyx":271
+        /* "streaming_form_data/_parser.pyx":275
  * 
  *             elif action == ACT_EMIT_BODY:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
@@ -9517,7 +9518,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":276
+      /* "streaming_form_data/_parser.pyx":280
  *                     else:
  *                         self.active_part.data_received(self._emit_data)
  *                 self._emit_data = None             # <<<<<<<<<<<<<<
@@ -9530,7 +9531,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
       __Pyx_DECREF(__pyx_v_self->_emit_data);
       __pyx_v_self->_emit_data = ((PyObject*)Py_None);
 
-      /* "streaming_form_data/_parser.pyx":270
+      /* "streaming_form_data/_parser.pyx":274
  *                 break
  * 
  *             elif action == ACT_EMIT_BODY:             # <<<<<<<<<<<<<<
@@ -9540,17 +9541,17 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
       break;
       case __pyx_e_19streaming_form_data_7_parser_ACT_PART_START:
 
-      /* "streaming_form_data/_parser.pyx":279
+      /* "streaming_form_data/_parser.pyx":283
  * 
  *             elif action == ACT_PART_START:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
  *                     if is_async:
  *                         return self._await_action(self.active_part.astart(), chunk, index, buffer_start)
 */
-      __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_self->active_part); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 279, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_self->active_part); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 283, __pyx_L1_error)
       if (__pyx_t_2) {
 
-        /* "streaming_form_data/_parser.pyx":280
+        /* "streaming_form_data/_parser.pyx":284
  *             elif action == ACT_PART_START:
  *                 if self.active_part:
  *                     if is_async:             # <<<<<<<<<<<<<<
@@ -9559,7 +9560,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
         if (__pyx_v_is_async) {
 
-          /* "streaming_form_data/_parser.pyx":281
+          /* "streaming_form_data/_parser.pyx":285
  *                 if self.active_part:
  *                     if is_async:
  *                         return self._await_action(self.active_part.astart(), chunk, index, buffer_start)             # <<<<<<<<<<<<<<
@@ -9576,12 +9577,12 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
             PyObject *__pyx_callargs[2] = {__pyx_t_7, NULL};
             __pyx_t_8 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_astart, __pyx_callargs+__pyx_t_9, (1-__pyx_t_9) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
             __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
-            if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 281, __pyx_L1_error)
+            if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 285, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_8);
           }
-          __pyx_t_7 = __Pyx_PyLong_FromSize_t(__pyx_v_index); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 281, __pyx_L1_error)
+          __pyx_t_7 = __Pyx_PyLong_FromSize_t(__pyx_v_index); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 285, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_7);
-          __pyx_t_6 = __Pyx_PyLong_FromSize_t(__pyx_v_buffer_start); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 281, __pyx_L1_error)
+          __pyx_t_6 = __Pyx_PyLong_FromSize_t(__pyx_v_buffer_start); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 285, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_t_9 = 0;
           {
@@ -9591,14 +9592,14 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
             __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
             __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 281, __pyx_L1_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 285, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_3);
           }
           __pyx_r = __pyx_t_3;
           __pyx_t_3 = 0;
           goto __pyx_L0;
 
-          /* "streaming_form_data/_parser.pyx":280
+          /* "streaming_form_data/_parser.pyx":284
  *             elif action == ACT_PART_START:
  *                 if self.active_part:
  *                     if is_async:             # <<<<<<<<<<<<<<
@@ -9607,7 +9608,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
         }
 
-        /* "streaming_form_data/_parser.pyx":283
+        /* "streaming_form_data/_parser.pyx":287
  *                         return self._await_action(self.active_part.astart(), chunk, index, buffer_start)
  *                     else:
  *                         self.active_part.start()             # <<<<<<<<<<<<<<
@@ -9622,13 +9623,13 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
             PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
             __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_start, __pyx_callargs+__pyx_t_9, (1-__pyx_t_9) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
             __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 283, __pyx_L1_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 287, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_3);
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
         }
 
-        /* "streaming_form_data/_parser.pyx":279
+        /* "streaming_form_data/_parser.pyx":283
  * 
  *             elif action == ACT_PART_START:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
@@ -9637,7 +9638,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":278
+      /* "streaming_form_data/_parser.pyx":282
  *                 self._emit_data = None
  * 
  *             elif action == ACT_PART_START:             # <<<<<<<<<<<<<<
@@ -9647,17 +9648,17 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
       break;
       case __pyx_e_19streaming_form_data_7_parser_ACT_PART_END:
 
-      /* "streaming_form_data/_parser.pyx":286
+      /* "streaming_form_data/_parser.pyx":290
  * 
  *             elif action == ACT_PART_END:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
  *                     if is_async:
  *                         return self._await_action(self.active_part.afinish(), chunk, index, buffer_start)
 */
-      __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_self->active_part); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 286, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_self->active_part); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 290, __pyx_L1_error)
       if (__pyx_t_2) {
 
-        /* "streaming_form_data/_parser.pyx":287
+        /* "streaming_form_data/_parser.pyx":291
  *             elif action == ACT_PART_END:
  *                 if self.active_part:
  *                     if is_async:             # <<<<<<<<<<<<<<
@@ -9666,7 +9667,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
         if (__pyx_v_is_async) {
 
-          /* "streaming_form_data/_parser.pyx":288
+          /* "streaming_form_data/_parser.pyx":292
  *                 if self.active_part:
  *                     if is_async:
  *                         return self._await_action(self.active_part.afinish(), chunk, index, buffer_start)             # <<<<<<<<<<<<<<
@@ -9683,12 +9684,12 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
             PyObject *__pyx_callargs[2] = {__pyx_t_8, NULL};
             __pyx_t_7 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_afinish, __pyx_callargs+__pyx_t_9, (1-__pyx_t_9) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
             __Pyx_XDECREF(__pyx_t_8); __pyx_t_8 = 0;
-            if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 288, __pyx_L1_error)
+            if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 292, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_7);
           }
-          __pyx_t_8 = __Pyx_PyLong_FromSize_t(__pyx_v_index); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 288, __pyx_L1_error)
+          __pyx_t_8 = __Pyx_PyLong_FromSize_t(__pyx_v_index); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 292, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_8);
-          __pyx_t_10 = __Pyx_PyLong_FromSize_t(__pyx_v_buffer_start); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 288, __pyx_L1_error)
+          __pyx_t_10 = __Pyx_PyLong_FromSize_t(__pyx_v_buffer_start); if (unlikely(!__pyx_t_10)) __PYX_ERR(0, 292, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_10);
           __pyx_t_9 = 0;
           {
@@ -9698,14 +9699,14 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
             __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
             __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
             __Pyx_DECREF(__pyx_t_10); __pyx_t_10 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 288, __pyx_L1_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 292, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_3);
           }
           __pyx_r = __pyx_t_3;
           __pyx_t_3 = 0;
           goto __pyx_L0;
 
-          /* "streaming_form_data/_parser.pyx":287
+          /* "streaming_form_data/_parser.pyx":291
  *             elif action == ACT_PART_END:
  *                 if self.active_part:
  *                     if is_async:             # <<<<<<<<<<<<<<
@@ -9714,7 +9715,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
         }
 
-        /* "streaming_form_data/_parser.pyx":290
+        /* "streaming_form_data/_parser.pyx":294
  *                         return self._await_action(self.active_part.afinish(), chunk, index, buffer_start)
  *                     else:
  *                         self.active_part.finish()             # <<<<<<<<<<<<<<
@@ -9729,13 +9730,13 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
             PyObject *__pyx_callargs[2] = {__pyx_t_10, NULL};
             __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_finish, __pyx_callargs+__pyx_t_9, (1-__pyx_t_9) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
             __Pyx_XDECREF(__pyx_t_10); __pyx_t_10 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 290, __pyx_L1_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 294, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_3);
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
         }
 
-        /* "streaming_form_data/_parser.pyx":291
+        /* "streaming_form_data/_parser.pyx":295
  *                     else:
  *                         self.active_part.finish()
  *                     self.active_part = None             # <<<<<<<<<<<<<<
@@ -9748,7 +9749,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
         __Pyx_DECREF(__pyx_v_self->active_part);
         __pyx_v_self->active_part = Py_None;
 
-        /* "streaming_form_data/_parser.pyx":286
+        /* "streaming_form_data/_parser.pyx":290
  * 
  *             elif action == ACT_PART_END:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
@@ -9757,7 +9758,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":285
+      /* "streaming_form_data/_parser.pyx":289
  *                         self.active_part.start()
  * 
  *             elif action == ACT_PART_END:             # <<<<<<<<<<<<<<
@@ -9767,17 +9768,17 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
       break;
       case __pyx_e_19streaming_form_data_7_parser_ACT_ERROR:
 
-      /* "streaming_form_data/_parser.pyx":294
+      /* "streaming_form_data/_parser.pyx":298
  * 
  *             elif action == ACT_ERROR:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
  *                     if is_async:
  *                         return self._await_action(self.active_part.afinish(), chunk, index, buffer_start)
 */
-      __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_self->active_part); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 294, __pyx_L1_error)
+      __pyx_t_2 = __Pyx_PyObject_IsTrue(__pyx_v_self->active_part); if (unlikely((__pyx_t_2 < 0))) __PYX_ERR(0, 298, __pyx_L1_error)
       if (__pyx_t_2) {
 
-        /* "streaming_form_data/_parser.pyx":295
+        /* "streaming_form_data/_parser.pyx":299
  *             elif action == ACT_ERROR:
  *                 if self.active_part:
  *                     if is_async:             # <<<<<<<<<<<<<<
@@ -9786,7 +9787,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
         if (__pyx_v_is_async) {
 
-          /* "streaming_form_data/_parser.pyx":296
+          /* "streaming_form_data/_parser.pyx":300
  *                 if self.active_part:
  *                     if is_async:
  *                         return self._await_action(self.active_part.afinish(), chunk, index, buffer_start)             # <<<<<<<<<<<<<<
@@ -9803,12 +9804,12 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
             PyObject *__pyx_callargs[2] = {__pyx_t_7, NULL};
             __pyx_t_8 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_afinish, __pyx_callargs+__pyx_t_9, (1-__pyx_t_9) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
             __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
-            if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 296, __pyx_L1_error)
+            if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 300, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_8);
           }
-          __pyx_t_7 = __Pyx_PyLong_FromSize_t(__pyx_v_index); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 296, __pyx_L1_error)
+          __pyx_t_7 = __Pyx_PyLong_FromSize_t(__pyx_v_index); if (unlikely(!__pyx_t_7)) __PYX_ERR(0, 300, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_7);
-          __pyx_t_6 = __Pyx_PyLong_FromSize_t(__pyx_v_buffer_start); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 296, __pyx_L1_error)
+          __pyx_t_6 = __Pyx_PyLong_FromSize_t(__pyx_v_buffer_start); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 300, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_t_9 = 0;
           {
@@ -9818,14 +9819,14 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
             __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
             __Pyx_DECREF(__pyx_t_7); __pyx_t_7 = 0;
             __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 296, __pyx_L1_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 300, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_3);
           }
           __pyx_r = __pyx_t_3;
           __pyx_t_3 = 0;
           goto __pyx_L0;
 
-          /* "streaming_form_data/_parser.pyx":295
+          /* "streaming_form_data/_parser.pyx":299
  *             elif action == ACT_ERROR:
  *                 if self.active_part:
  *                     if is_async:             # <<<<<<<<<<<<<<
@@ -9834,7 +9835,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
         }
 
-        /* "streaming_form_data/_parser.pyx":298
+        /* "streaming_form_data/_parser.pyx":302
  *                         return self._await_action(self.active_part.afinish(), chunk, index, buffer_start)
  *                     else:
  *                         self.active_part.finish()             # <<<<<<<<<<<<<<
@@ -9849,13 +9850,13 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
             PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
             __pyx_t_3 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_finish, __pyx_callargs+__pyx_t_9, (1-__pyx_t_9) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
             __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 298, __pyx_L1_error)
+            if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 302, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_3);
           }
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
         }
 
-        /* "streaming_form_data/_parser.pyx":294
+        /* "streaming_form_data/_parser.pyx":298
  * 
  *             elif action == ACT_ERROR:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
@@ -9864,7 +9865,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":299
+      /* "streaming_form_data/_parser.pyx":303
  *                     else:
  *                         self.active_part.finish()
  *                 return self._get_error_code()             # <<<<<<<<<<<<<<
@@ -9872,14 +9873,14 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
  *         return 0
 */
       __Pyx_XDECREF(__pyx_r);
-      __pyx_t_11 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->_get_error_code(__pyx_v_self); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 299, __pyx_L1_error)
-      __pyx_t_3 = __Pyx_PyLong_From_int(__pyx_t_11); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 299, __pyx_L1_error)
+      __pyx_t_11 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->_get_error_code(__pyx_v_self); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 303, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyLong_From_int(__pyx_t_11); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 303, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_3);
       __pyx_r = __pyx_t_3;
       __pyx_t_3 = 0;
       goto __pyx_L0;
 
-      /* "streaming_form_data/_parser.pyx":293
+      /* "streaming_form_data/_parser.pyx":297
  *                     self.active_part = None
  * 
  *             elif action == ACT_ERROR:             # <<<<<<<<<<<<<<
@@ -9893,7 +9894,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
   }
   __pyx_L6_break:;
 
-  /* "streaming_form_data/_parser.pyx":301
+  /* "streaming_form_data/_parser.pyx":305
  *                 return self._get_error_code()
  * 
  *         return 0             # <<<<<<<<<<<<<<
@@ -9905,7 +9906,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
   __pyx_r = __pyx_mstate_global->__pyx_int_0;
   goto __pyx_L0;
 
-  /* "streaming_form_data/_parser.pyx":238
+  /* "streaming_form_data/_parser.pyx":242
  * 
  *     # Combined loop runner (Handles Sync/Async dispatch)
  *     def _run_loop(self, bytes data, bint is_async):             # <<<<<<<<<<<<<<
@@ -9930,7 +9931,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_9_run_loop(str
 }
 static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(__pyx_CoroutineObject *__pyx_generator, CYTHON_UNUSED PyThreadState *__pyx_tstate, PyObject *__pyx_sent_value); /* proto */
 
-/* "streaming_form_data/_parser.pyx":304
+/* "streaming_form_data/_parser.pyx":308
  * 
  *     # Helper for async recursion to keep the loop going after an await
  *     async def _await_action(self, coro, bytes chunk, size_t index, size_t buffer_start):             # <<<<<<<<<<<<<<
@@ -9980,53 +9981,53 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   {
     PyObject ** const __pyx_pyargnames[] = {&__pyx_mstate_global->__pyx_n_u_coro,&__pyx_mstate_global->__pyx_n_u_chunk,&__pyx_mstate_global->__pyx_n_u_index,&__pyx_mstate_global->__pyx_n_u_buffer_start,0};
     const Py_ssize_t __pyx_kwds_len = (__pyx_kwds) ? __Pyx_NumKwargs_FASTCALL(__pyx_kwds) : 0;
-    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 304, __pyx_L3_error)
+    if (unlikely(__pyx_kwds_len) < 0) __PYX_ERR(0, 308, __pyx_L3_error)
     if (__pyx_kwds_len > 0) {
       switch (__pyx_nargs) {
         case  4:
         values[3] = __Pyx_ArgRef_FASTCALL(__pyx_args, 3);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 304, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 308, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  3:
         values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 304, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 308, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  2:
         values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 304, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 308, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  1:
         values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 304, __pyx_L3_error)
+        if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 308, __pyx_L3_error)
         CYTHON_FALLTHROUGH;
         case  0: break;
         default: goto __pyx_L5_argtuple_error;
       }
       const Py_ssize_t kwd_pos_args = __pyx_nargs;
-      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_await_action", 0) < 0) __PYX_ERR(0, 304, __pyx_L3_error)
+      if (__Pyx_ParseKeywords(__pyx_kwds, __pyx_kwvalues, __pyx_pyargnames, 0, values, kwd_pos_args, __pyx_kwds_len, "_await_action", 0) < 0) __PYX_ERR(0, 308, __pyx_L3_error)
       for (Py_ssize_t i = __pyx_nargs; i < 4; i++) {
-        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_await_action", 1, 4, 4, i); __PYX_ERR(0, 304, __pyx_L3_error) }
+        if (unlikely(!values[i])) { __Pyx_RaiseArgtupleInvalid("_await_action", 1, 4, 4, i); __PYX_ERR(0, 308, __pyx_L3_error) }
       }
     } else if (unlikely(__pyx_nargs != 4)) {
       goto __pyx_L5_argtuple_error;
     } else {
       values[0] = __Pyx_ArgRef_FASTCALL(__pyx_args, 0);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 304, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[0])) __PYX_ERR(0, 308, __pyx_L3_error)
       values[1] = __Pyx_ArgRef_FASTCALL(__pyx_args, 1);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 304, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[1])) __PYX_ERR(0, 308, __pyx_L3_error)
       values[2] = __Pyx_ArgRef_FASTCALL(__pyx_args, 2);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 304, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[2])) __PYX_ERR(0, 308, __pyx_L3_error)
       values[3] = __Pyx_ArgRef_FASTCALL(__pyx_args, 3);
-      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 304, __pyx_L3_error)
+      if (!CYTHON_ASSUME_SAFE_MACROS && unlikely(!values[3])) __PYX_ERR(0, 308, __pyx_L3_error)
     }
     __pyx_v_coro = values[0];
     __pyx_v_chunk = ((PyObject*)values[1]);
-    __pyx_v_index = __Pyx_PyLong_As_size_t(values[2]); if (unlikely((__pyx_v_index == (size_t)-1) && PyErr_Occurred())) __PYX_ERR(0, 304, __pyx_L3_error)
-    __pyx_v_buffer_start = __Pyx_PyLong_As_size_t(values[3]); if (unlikely((__pyx_v_buffer_start == (size_t)-1) && PyErr_Occurred())) __PYX_ERR(0, 304, __pyx_L3_error)
+    __pyx_v_index = __Pyx_PyLong_As_size_t(values[2]); if (unlikely((__pyx_v_index == (size_t)-1) && PyErr_Occurred())) __PYX_ERR(0, 308, __pyx_L3_error)
+    __pyx_v_buffer_start = __Pyx_PyLong_As_size_t(values[3]); if (unlikely((__pyx_v_buffer_start == (size_t)-1) && PyErr_Occurred())) __PYX_ERR(0, 308, __pyx_L3_error)
   }
   goto __pyx_L6_skip;
   __pyx_L5_argtuple_error:;
-  __Pyx_RaiseArgtupleInvalid("_await_action", 1, 4, 4, __pyx_nargs); __PYX_ERR(0, 304, __pyx_L3_error)
+  __Pyx_RaiseArgtupleInvalid("_await_action", 1, 4, 4, __pyx_nargs); __PYX_ERR(0, 308, __pyx_L3_error)
   __pyx_L6_skip:;
   goto __pyx_L4_argument_unpacking_done;
   __pyx_L3_error:;
@@ -10037,7 +10038,7 @@ PyObject *__pyx_args, PyObject *__pyx_kwds
   __Pyx_RefNannyFinishContext();
   return NULL;
   __pyx_L4_argument_unpacking_done:;
-  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_chunk), (&PyBytes_Type), 1, "chunk", 1))) __PYX_ERR(0, 304, __pyx_L1_error)
+  if (unlikely(!__Pyx_ArgTypeTest(((PyObject *)__pyx_v_chunk), (&PyBytes_Type), 1, "chunk", 1))) __PYX_ERR(0, 308, __pyx_L1_error)
   __pyx_r = __pyx_pf_19streaming_form_data_7_parser_7_Parser_11_await_action(((struct __pyx_obj_19streaming_form_data_7_parser__Parser *)__pyx_v_self), __pyx_v_coro, __pyx_v_chunk, __pyx_v_index, __pyx_v_buffer_start);
 
   /* function exit code */
@@ -10069,7 +10070,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_11_await_actio
   if (unlikely(!__pyx_cur_scope)) {
     __pyx_cur_scope = ((struct __pyx_obj_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action *)Py_None);
     __Pyx_INCREF(Py_None);
-    __PYX_ERR(0, 304, __pyx_L1_error)
+    __PYX_ERR(0, 308, __pyx_L1_error)
   } else {
     __Pyx_GOTREF((PyObject *)__pyx_cur_scope);
   }
@@ -10085,7 +10086,7 @@ static PyObject *__pyx_pf_19streaming_form_data_7_parser_7_Parser_11_await_actio
   __pyx_cur_scope->__pyx_v_index = __pyx_v_index;
   __pyx_cur_scope->__pyx_v_buffer_start = __pyx_v_buffer_start;
   {
-    __pyx_CoroutineObject *gen = __Pyx_Coroutine_New((__pyx_coroutine_body_t) __pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[4]), (PyObject *) __pyx_cur_scope, __pyx_mstate_global->__pyx_n_u_await_action, __pyx_mstate_global->__pyx_n_u_Parser__await_action, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser); if (unlikely(!gen)) __PYX_ERR(0, 304, __pyx_L1_error)
+    __pyx_CoroutineObject *gen = __Pyx_Coroutine_New((__pyx_coroutine_body_t) __pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[4]), (PyObject *) __pyx_cur_scope, __pyx_mstate_global->__pyx_n_u_await_action, __pyx_mstate_global->__pyx_n_u_Parser__await_action, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser); if (unlikely(!gen)) __PYX_ERR(0, 308, __pyx_L1_error)
     __Pyx_DECREF(__pyx_cur_scope);
     __Pyx_RefNannyFinishContext();
     return (PyObject *) gen;
@@ -10131,10 +10132,10 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
   __pyx_L3_first_run:;
   if (unlikely(__pyx_sent_value != Py_None)) {
     if (unlikely(__pyx_sent_value)) PyErr_SetString(PyExc_TypeError, "can't send non-None value to a just-started coroutine");
-    __PYX_ERR(0, 304, __pyx_L1_error)
+    __PYX_ERR(0, 308, __pyx_L1_error)
   }
 
-  /* "streaming_form_data/_parser.pyx":305
+  /* "streaming_form_data/_parser.pyx":309
  *     # Helper for async recursion to keep the loop going after an await
  *     async def _await_action(self, coro, bytes chunk, size_t index, size_t buffer_start):
  *         await coro             # <<<<<<<<<<<<<<
@@ -10151,16 +10152,16 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
     __pyx_generator->resume_label = 1;
     return __pyx_r;
     __pyx_L4_resume_from_await:;
-    if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 305, __pyx_L1_error)
+    if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 309, __pyx_L1_error)
   } else if (likely(__pyx_t_1 == PYGEN_RETURN)) {
     __Pyx_GOTREF(__pyx_r);
     __Pyx_DECREF(__pyx_r); __pyx_r = 0;
   } else {
     __Pyx_XGOTREF(__pyx_r);
-    __PYX_ERR(0, 305, __pyx_L1_error)
+    __PYX_ERR(0, 309, __pyx_L1_error)
   }
 
-  /* "streaming_form_data/_parser.pyx":306
+  /* "streaming_form_data/_parser.pyx":310
  *     async def _await_action(self, coro, bytes chunk, size_t index, size_t buffer_start):
  *         await coro
  *         self._emit_data = None # Clear data if it was used             # <<<<<<<<<<<<<<
@@ -10173,7 +10174,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
   __Pyx_DECREF(__pyx_cur_scope->__pyx_v_self->_emit_data);
   __pyx_cur_scope->__pyx_v_self->_emit_data = ((PyObject*)Py_None);
 
-  /* "streaming_form_data/_parser.pyx":310
+  /* "streaming_form_data/_parser.pyx":314
  *         # Resume loop
  *         cdef Action action
  *         while True:             # <<<<<<<<<<<<<<
@@ -10182,17 +10183,17 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
 */
   while (1) {
 
-    /* "streaming_form_data/_parser.pyx":311
+    /* "streaming_form_data/_parser.pyx":315
  *         cdef Action action
  *         while True:
  *             action = self._scan(chunk, &index, &buffer_start)             # <<<<<<<<<<<<<<
  * 
  *             if action == ACT_CONTINUE:
 */
-    __pyx_t_2 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_cur_scope->__pyx_v_self->__pyx_vtab)->_scan(__pyx_cur_scope->__pyx_v_self, __pyx_cur_scope->__pyx_v_chunk, (&__pyx_cur_scope->__pyx_v_index), (&__pyx_cur_scope->__pyx_v_buffer_start)); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 311, __pyx_L1_error)
+    __pyx_t_2 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_cur_scope->__pyx_v_self->__pyx_vtab)->_scan(__pyx_cur_scope->__pyx_v_self, __pyx_cur_scope->__pyx_v_chunk, (&__pyx_cur_scope->__pyx_v_index), (&__pyx_cur_scope->__pyx_v_buffer_start)); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 315, __pyx_L1_error)
     __pyx_cur_scope->__pyx_v_action = __pyx_t_2;
 
-    /* "streaming_form_data/_parser.pyx":313
+    /* "streaming_form_data/_parser.pyx":317
  *             action = self._scan(chunk, &index, &buffer_start)
  * 
  *             if action == ACT_CONTINUE:             # <<<<<<<<<<<<<<
@@ -10202,7 +10203,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
     switch (__pyx_cur_scope->__pyx_v_action) {
       case __pyx_e_19streaming_form_data_7_parser_ACT_CONTINUE:
 
-      /* "streaming_form_data/_parser.pyx":314
+      /* "streaming_form_data/_parser.pyx":318
  * 
  *             if action == ACT_CONTINUE:
  *                 continue             # <<<<<<<<<<<<<<
@@ -10211,7 +10212,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
 */
       goto __pyx_L5_continue;
 
-      /* "streaming_form_data/_parser.pyx":313
+      /* "streaming_form_data/_parser.pyx":317
  *             action = self._scan(chunk, &index, &buffer_start)
  * 
  *             if action == ACT_CONTINUE:             # <<<<<<<<<<<<<<
@@ -10221,7 +10222,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
       break;
       case __pyx_e_19streaming_form_data_7_parser_ACT_DONE:
 
-      /* "streaming_form_data/_parser.pyx":316
+      /* "streaming_form_data/_parser.pyx":320
  *                 continue
  *             elif action == ACT_DONE:
  *                 break             # <<<<<<<<<<<<<<
@@ -10230,7 +10231,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
 */
       goto __pyx_L6_break;
 
-      /* "streaming_form_data/_parser.pyx":315
+      /* "streaming_form_data/_parser.pyx":319
  *             if action == ACT_CONTINUE:
  *                 continue
  *             elif action == ACT_DONE:             # <<<<<<<<<<<<<<
@@ -10240,17 +10241,17 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
       break;
       case __pyx_e_19streaming_form_data_7_parser_ACT_EMIT_BODY:
 
-      /* "streaming_form_data/_parser.pyx":318
+      /* "streaming_form_data/_parser.pyx":322
  *                 break
  *             elif action == ACT_EMIT_BODY:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
  *                     await self.active_part.adata_received(self._emit_data)
  *                 self._emit_data = None
 */
-      __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_self->active_part); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 318, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_self->active_part); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 322, __pyx_L1_error)
       if (__pyx_t_3) {
 
-        /* "streaming_form_data/_parser.pyx":319
+        /* "streaming_form_data/_parser.pyx":323
  *             elif action == ACT_EMIT_BODY:
  *                 if self.active_part:
  *                     await self.active_part.adata_received(self._emit_data)             # <<<<<<<<<<<<<<
@@ -10264,7 +10265,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
           PyObject *__pyx_callargs[2] = {__pyx_t_5, __pyx_cur_scope->__pyx_v_self->_emit_data};
           __pyx_t_4 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_adata_received, __pyx_callargs+__pyx_t_6, (2-__pyx_t_6) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 319, __pyx_L1_error)
+          if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 323, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
         }
         __pyx_t_1 = __Pyx_Coroutine_Yield_From(__pyx_generator, __pyx_t_4, &__pyx_r);
@@ -10278,16 +10279,16 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
           __pyx_generator->resume_label = 2;
           return __pyx_r;
           __pyx_L8_resume_from_await:;
-          if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 319, __pyx_L1_error)
+          if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 323, __pyx_L1_error)
         } else if (likely(__pyx_t_1 == PYGEN_RETURN)) {
           __Pyx_GOTREF(__pyx_r);
           __Pyx_DECREF(__pyx_r); __pyx_r = 0;
         } else {
           __Pyx_XGOTREF(__pyx_r);
-          __PYX_ERR(0, 319, __pyx_L1_error)
+          __PYX_ERR(0, 323, __pyx_L1_error)
         }
 
-        /* "streaming_form_data/_parser.pyx":318
+        /* "streaming_form_data/_parser.pyx":322
  *                 break
  *             elif action == ACT_EMIT_BODY:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
@@ -10296,7 +10297,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":320
+      /* "streaming_form_data/_parser.pyx":324
  *                 if self.active_part:
  *                     await self.active_part.adata_received(self._emit_data)
  *                 self._emit_data = None             # <<<<<<<<<<<<<<
@@ -10309,7 +10310,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
       __Pyx_DECREF(__pyx_cur_scope->__pyx_v_self->_emit_data);
       __pyx_cur_scope->__pyx_v_self->_emit_data = ((PyObject*)Py_None);
 
-      /* "streaming_form_data/_parser.pyx":317
+      /* "streaming_form_data/_parser.pyx":321
  *             elif action == ACT_DONE:
  *                 break
  *             elif action == ACT_EMIT_BODY:             # <<<<<<<<<<<<<<
@@ -10319,17 +10320,17 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
       break;
       case __pyx_e_19streaming_form_data_7_parser_ACT_PART_START:
 
-      /* "streaming_form_data/_parser.pyx":322
+      /* "streaming_form_data/_parser.pyx":326
  *                 self._emit_data = None
  *             elif action == ACT_PART_START:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
  *                     await self.active_part.astart()
  *             elif action == ACT_PART_END:
 */
-      __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_self->active_part); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 322, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_self->active_part); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 326, __pyx_L1_error)
       if (__pyx_t_3) {
 
-        /* "streaming_form_data/_parser.pyx":323
+        /* "streaming_form_data/_parser.pyx":327
  *             elif action == ACT_PART_START:
  *                 if self.active_part:
  *                     await self.active_part.astart()             # <<<<<<<<<<<<<<
@@ -10343,7 +10344,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
           PyObject *__pyx_callargs[2] = {__pyx_t_5, NULL};
           __pyx_t_4 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_astart, __pyx_callargs+__pyx_t_6, (1-__pyx_t_6) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 323, __pyx_L1_error)
+          if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 327, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
         }
         __pyx_t_1 = __Pyx_Coroutine_Yield_From(__pyx_generator, __pyx_t_4, &__pyx_r);
@@ -10357,16 +10358,16 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
           __pyx_generator->resume_label = 3;
           return __pyx_r;
           __pyx_L10_resume_from_await:;
-          if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 323, __pyx_L1_error)
+          if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 327, __pyx_L1_error)
         } else if (likely(__pyx_t_1 == PYGEN_RETURN)) {
           __Pyx_GOTREF(__pyx_r);
           __Pyx_DECREF(__pyx_r); __pyx_r = 0;
         } else {
           __Pyx_XGOTREF(__pyx_r);
-          __PYX_ERR(0, 323, __pyx_L1_error)
+          __PYX_ERR(0, 327, __pyx_L1_error)
         }
 
-        /* "streaming_form_data/_parser.pyx":322
+        /* "streaming_form_data/_parser.pyx":326
  *                 self._emit_data = None
  *             elif action == ACT_PART_START:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
@@ -10375,7 +10376,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":321
+      /* "streaming_form_data/_parser.pyx":325
  *                     await self.active_part.adata_received(self._emit_data)
  *                 self._emit_data = None
  *             elif action == ACT_PART_START:             # <<<<<<<<<<<<<<
@@ -10385,101 +10386,22 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
       break;
       case __pyx_e_19streaming_form_data_7_parser_ACT_PART_END:
 
-      /* "streaming_form_data/_parser.pyx":325
- *                     await self.active_part.astart()
- *             elif action == ACT_PART_END:
- *                 if self.active_part:             # <<<<<<<<<<<<<<
- *                     await self.active_part.afinish()
- *                     self.active_part = None
-*/
-      __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_self->active_part); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 325, __pyx_L1_error)
-      if (__pyx_t_3) {
-
-        /* "streaming_form_data/_parser.pyx":326
- *             elif action == ACT_PART_END:
- *                 if self.active_part:
- *                     await self.active_part.afinish()             # <<<<<<<<<<<<<<
- *                     self.active_part = None
- *             elif action == ACT_ERROR:
-*/
-        __pyx_t_5 = __pyx_cur_scope->__pyx_v_self->active_part;
-        __Pyx_INCREF(__pyx_t_5);
-        __pyx_t_6 = 0;
-        {
-          PyObject *__pyx_callargs[2] = {__pyx_t_5, NULL};
-          __pyx_t_4 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_afinish, __pyx_callargs+__pyx_t_6, (1-__pyx_t_6) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
-          __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-          if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 326, __pyx_L1_error)
-          __Pyx_GOTREF(__pyx_t_4);
-        }
-        __pyx_t_1 = __Pyx_Coroutine_Yield_From(__pyx_generator, __pyx_t_4, &__pyx_r);
-        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
-        if (likely(__pyx_t_1 == PYGEN_NEXT)) {
-          __Pyx_GOTREF(__pyx_r);
-          __Pyx_XGIVEREF(__pyx_r);
-          __Pyx_RefNannyFinishContext();
-          __Pyx_Coroutine_ResetAndClearException(__pyx_generator);
-          /* return from generator, awaiting value */
-          __pyx_generator->resume_label = 4;
-          return __pyx_r;
-          __pyx_L12_resume_from_await:;
-          if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 326, __pyx_L1_error)
-        } else if (likely(__pyx_t_1 == PYGEN_RETURN)) {
-          __Pyx_GOTREF(__pyx_r);
-          __Pyx_DECREF(__pyx_r); __pyx_r = 0;
-        } else {
-          __Pyx_XGOTREF(__pyx_r);
-          __PYX_ERR(0, 326, __pyx_L1_error)
-        }
-
-        /* "streaming_form_data/_parser.pyx":327
- *                 if self.active_part:
- *                     await self.active_part.afinish()
- *                     self.active_part = None             # <<<<<<<<<<<<<<
- *             elif action == ACT_ERROR:
- *                 if self.active_part:
-*/
-        __Pyx_INCREF(Py_None);
-        __Pyx_GIVEREF(Py_None);
-        __Pyx_GOTREF(__pyx_cur_scope->__pyx_v_self->active_part);
-        __Pyx_DECREF(__pyx_cur_scope->__pyx_v_self->active_part);
-        __pyx_cur_scope->__pyx_v_self->active_part = Py_None;
-
-        /* "streaming_form_data/_parser.pyx":325
- *                     await self.active_part.astart()
- *             elif action == ACT_PART_END:
- *                 if self.active_part:             # <<<<<<<<<<<<<<
- *                     await self.active_part.afinish()
- *                     self.active_part = None
-*/
-      }
-
-      /* "streaming_form_data/_parser.pyx":324
- *                 if self.active_part:
- *                     await self.active_part.astart()
- *             elif action == ACT_PART_END:             # <<<<<<<<<<<<<<
- *                 if self.active_part:
- *                     await self.active_part.afinish()
-*/
-      break;
-      case __pyx_e_19streaming_form_data_7_parser_ACT_ERROR:
-
       /* "streaming_form_data/_parser.pyx":329
- *                     self.active_part = None
- *             elif action == ACT_ERROR:
+ *                     await self.active_part.astart()
+ *             elif action == ACT_PART_END:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
  *                     await self.active_part.afinish()
- *                 return self._get_error_code()
+ *                     self.active_part = None
 */
       __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_self->active_part); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 329, __pyx_L1_error)
       if (__pyx_t_3) {
 
         /* "streaming_form_data/_parser.pyx":330
- *             elif action == ACT_ERROR:
+ *             elif action == ACT_PART_END:
  *                 if self.active_part:
  *                     await self.active_part.afinish()             # <<<<<<<<<<<<<<
- *                 return self._get_error_code()
- *         return 0
+ *                     self.active_part = None
+ *             elif action == ACT_ERROR:
 */
         __pyx_t_5 = __pyx_cur_scope->__pyx_v_self->active_part;
         __Pyx_INCREF(__pyx_t_5);
@@ -10499,9 +10421,9 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
           __Pyx_RefNannyFinishContext();
           __Pyx_Coroutine_ResetAndClearException(__pyx_generator);
           /* return from generator, awaiting value */
-          __pyx_generator->resume_label = 5;
+          __pyx_generator->resume_label = 4;
           return __pyx_r;
-          __pyx_L14_resume_from_await:;
+          __pyx_L12_resume_from_await:;
           if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 330, __pyx_L1_error)
         } else if (likely(__pyx_t_1 == PYGEN_RETURN)) {
           __Pyx_GOTREF(__pyx_r);
@@ -10511,7 +10433,86 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
           __PYX_ERR(0, 330, __pyx_L1_error)
         }
 
+        /* "streaming_form_data/_parser.pyx":331
+ *                 if self.active_part:
+ *                     await self.active_part.afinish()
+ *                     self.active_part = None             # <<<<<<<<<<<<<<
+ *             elif action == ACT_ERROR:
+ *                 if self.active_part:
+*/
+        __Pyx_INCREF(Py_None);
+        __Pyx_GIVEREF(Py_None);
+        __Pyx_GOTREF(__pyx_cur_scope->__pyx_v_self->active_part);
+        __Pyx_DECREF(__pyx_cur_scope->__pyx_v_self->active_part);
+        __pyx_cur_scope->__pyx_v_self->active_part = Py_None;
+
         /* "streaming_form_data/_parser.pyx":329
+ *                     await self.active_part.astart()
+ *             elif action == ACT_PART_END:
+ *                 if self.active_part:             # <<<<<<<<<<<<<<
+ *                     await self.active_part.afinish()
+ *                     self.active_part = None
+*/
+      }
+
+      /* "streaming_form_data/_parser.pyx":328
+ *                 if self.active_part:
+ *                     await self.active_part.astart()
+ *             elif action == ACT_PART_END:             # <<<<<<<<<<<<<<
+ *                 if self.active_part:
+ *                     await self.active_part.afinish()
+*/
+      break;
+      case __pyx_e_19streaming_form_data_7_parser_ACT_ERROR:
+
+      /* "streaming_form_data/_parser.pyx":333
+ *                     self.active_part = None
+ *             elif action == ACT_ERROR:
+ *                 if self.active_part:             # <<<<<<<<<<<<<<
+ *                     await self.active_part.afinish()
+ *                 return self._get_error_code()
+*/
+      __pyx_t_3 = __Pyx_PyObject_IsTrue(__pyx_cur_scope->__pyx_v_self->active_part); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 333, __pyx_L1_error)
+      if (__pyx_t_3) {
+
+        /* "streaming_form_data/_parser.pyx":334
+ *             elif action == ACT_ERROR:
+ *                 if self.active_part:
+ *                     await self.active_part.afinish()             # <<<<<<<<<<<<<<
+ *                 return self._get_error_code()
+ *         return 0
+*/
+        __pyx_t_5 = __pyx_cur_scope->__pyx_v_self->active_part;
+        __Pyx_INCREF(__pyx_t_5);
+        __pyx_t_6 = 0;
+        {
+          PyObject *__pyx_callargs[2] = {__pyx_t_5, NULL};
+          __pyx_t_4 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_afinish, __pyx_callargs+__pyx_t_6, (1-__pyx_t_6) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
+          __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
+          if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 334, __pyx_L1_error)
+          __Pyx_GOTREF(__pyx_t_4);
+        }
+        __pyx_t_1 = __Pyx_Coroutine_Yield_From(__pyx_generator, __pyx_t_4, &__pyx_r);
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+        if (likely(__pyx_t_1 == PYGEN_NEXT)) {
+          __Pyx_GOTREF(__pyx_r);
+          __Pyx_XGIVEREF(__pyx_r);
+          __Pyx_RefNannyFinishContext();
+          __Pyx_Coroutine_ResetAndClearException(__pyx_generator);
+          /* return from generator, awaiting value */
+          __pyx_generator->resume_label = 5;
+          return __pyx_r;
+          __pyx_L14_resume_from_await:;
+          if (unlikely(!__pyx_sent_value)) __PYX_ERR(0, 334, __pyx_L1_error)
+        } else if (likely(__pyx_t_1 == PYGEN_RETURN)) {
+          __Pyx_GOTREF(__pyx_r);
+          __Pyx_DECREF(__pyx_r); __pyx_r = 0;
+        } else {
+          __Pyx_XGOTREF(__pyx_r);
+          __PYX_ERR(0, 334, __pyx_L1_error)
+        }
+
+        /* "streaming_form_data/_parser.pyx":333
  *                     self.active_part = None
  *             elif action == ACT_ERROR:
  *                 if self.active_part:             # <<<<<<<<<<<<<<
@@ -10520,7 +10521,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":331
+      /* "streaming_form_data/_parser.pyx":335
  *                 if self.active_part:
  *                     await self.active_part.afinish()
  *                 return self._get_error_code()             # <<<<<<<<<<<<<<
@@ -10528,14 +10529,14 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
  * 
 */
       __Pyx_XDECREF(__pyx_r);
-      __pyx_t_7 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_cur_scope->__pyx_v_self->__pyx_vtab)->_get_error_code(__pyx_cur_scope->__pyx_v_self); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 331, __pyx_L1_error)
-      __pyx_t_4 = __Pyx_PyLong_From_int(__pyx_t_7); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 331, __pyx_L1_error)
+      __pyx_t_7 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_cur_scope->__pyx_v_self->__pyx_vtab)->_get_error_code(__pyx_cur_scope->__pyx_v_self); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 335, __pyx_L1_error)
+      __pyx_t_4 = __Pyx_PyLong_From_int(__pyx_t_7); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 335, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
       __pyx_r = __pyx_t_4;
       __pyx_t_4 = 0;
       goto __pyx_L0;
 
-      /* "streaming_form_data/_parser.pyx":328
+      /* "streaming_form_data/_parser.pyx":332
  *                     await self.active_part.afinish()
  *                     self.active_part = None
  *             elif action == ACT_ERROR:             # <<<<<<<<<<<<<<
@@ -10549,7 +10550,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
   }
   __pyx_L6_break:;
 
-  /* "streaming_form_data/_parser.pyx":332
+  /* "streaming_form_data/_parser.pyx":336
  *                     await self.active_part.afinish()
  *                 return self._get_error_code()
  *         return 0             # <<<<<<<<<<<<<<
@@ -10562,7 +10563,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
   goto __pyx_L0;
   CYTHON_MAYBE_UNUSED_VAR(__pyx_cur_scope);
 
-  /* "streaming_form_data/_parser.pyx":304
+  /* "streaming_form_data/_parser.pyx":308
  * 
  *     # Helper for async recursion to keep the loop going after an await
  *     async def _await_action(self, coro, bytes chunk, size_t index, size_t buffer_start):             # <<<<<<<<<<<<<<
@@ -10589,7 +10590,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":334
+/* "streaming_form_data/_parser.pyx":338
  *         return 0
  * 
  *     cdef int _get_error_code(self):             # <<<<<<<<<<<<<<
@@ -10600,7 +10601,7 @@ static PyObject *__pyx_gb_19streaming_form_data_7_parser_7_Parser_13generator4(_
 static int __pyx_f_19streaming_form_data_7_parser_7_Parser__get_error_code(struct __pyx_obj_19streaming_form_data_7_parser__Parser *__pyx_v_self) {
   int __pyx_r;
 
-  /* "streaming_form_data/_parser.pyx":335
+  /* "streaming_form_data/_parser.pyx":339
  * 
  *     cdef int _get_error_code(self):
  *         return self._error_code             # <<<<<<<<<<<<<<
@@ -10610,7 +10611,7 @@ static int __pyx_f_19streaming_form_data_7_parser_7_Parser__get_error_code(struc
   __pyx_r = __pyx_v_self->_error_code;
   goto __pyx_L0;
 
-  /* "streaming_form_data/_parser.pyx":334
+  /* "streaming_form_data/_parser.pyx":338
  *         return 0
  * 
  *     cdef int _get_error_code(self):             # <<<<<<<<<<<<<<
@@ -10623,7 +10624,7 @@ static int __pyx_f_19streaming_form_data_7_parser_7_Parser__get_error_code(struc
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":340
+/* "streaming_form_data/_parser.pyx":344
  * 
  *     # The core state machine
  *     cdef Action _scan(self, bytes chunk, size_t *index_ptr, size_t *buffer_start_ptr):             # <<<<<<<<<<<<<<
@@ -10667,7 +10668,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("_scan", 0);
 
-  /* "streaming_form_data/_parser.pyx":346
+  /* "streaming_form_data/_parser.pyx":350
  *         cdef const Byte *chunk_ptr
  * 
  *         chunk_ptr = chunk             # <<<<<<<<<<<<<<
@@ -10676,12 +10677,12 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
   if (unlikely(__pyx_v_chunk == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "expected bytes, NoneType found");
-    __PYX_ERR(0, 346, __pyx_L1_error)
+    __PYX_ERR(0, 350, __pyx_L1_error)
   }
-  __pyx_t_1 = __Pyx_PyBytes_AsUString(__pyx_v_chunk); if (unlikely((!__pyx_t_1) && PyErr_Occurred())) __PYX_ERR(0, 346, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyBytes_AsUString(__pyx_v_chunk); if (unlikely((!__pyx_t_1) && PyErr_Occurred())) __PYX_ERR(0, 350, __pyx_L1_error)
   __pyx_v_chunk_ptr = __pyx_t_1;
 
-  /* "streaming_form_data/_parser.pyx":347
+  /* "streaming_form_data/_parser.pyx":351
  * 
  *         chunk_ptr = chunk
  *         chunk_len = len(chunk)             # <<<<<<<<<<<<<<
@@ -10690,12 +10691,12 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
   if (unlikely(__pyx_v_chunk == Py_None)) {
     PyErr_SetString(PyExc_TypeError, "object of type 'NoneType' has no len()");
-    __PYX_ERR(0, 347, __pyx_L1_error)
+    __PYX_ERR(0, 351, __pyx_L1_error)
   }
-  __pyx_t_2 = __Pyx_PyBytes_GET_SIZE(__pyx_v_chunk); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(0, 347, __pyx_L1_error)
+  __pyx_t_2 = __Pyx_PyBytes_GET_SIZE(__pyx_v_chunk); if (unlikely(__pyx_t_2 == ((Py_ssize_t)-1))) __PYX_ERR(0, 351, __pyx_L1_error)
   __pyx_v_chunk_len = __pyx_t_2;
 
-  /* "streaming_form_data/_parser.pyx":349
+  /* "streaming_form_data/_parser.pyx":353
  *         chunk_len = len(chunk)
  * 
  *         buffer_start = buffer_start_ptr[0]             # <<<<<<<<<<<<<<
@@ -10704,7 +10705,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
   __pyx_v_buffer_start = (__pyx_v_buffer_start_ptr[0]);
 
-  /* "streaming_form_data/_parser.pyx":350
+  /* "streaming_form_data/_parser.pyx":354
  * 
  *         buffer_start = buffer_start_ptr[0]
  *         idx = index_ptr[0]             # <<<<<<<<<<<<<<
@@ -10713,7 +10714,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
   __pyx_v_idx = (__pyx_v_index_ptr[0]);
 
-  /* "streaming_form_data/_parser.pyx":352
+  /* "streaming_form_data/_parser.pyx":356
  *         idx = index_ptr[0]
  * 
  *         while idx < chunk_len:             # <<<<<<<<<<<<<<
@@ -10724,7 +10725,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
     __pyx_t_3 = (__pyx_v_idx < __pyx_v_chunk_len);
     if (!__pyx_t_3) break;
 
-    /* "streaming_form_data/_parser.pyx":353
+    /* "streaming_form_data/_parser.pyx":357
  * 
  *         while idx < chunk_len:
  *             byte = chunk_ptr[idx]             # <<<<<<<<<<<<<<
@@ -10733,7 +10734,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     __pyx_v_byte = (__pyx_v_chunk_ptr[__pyx_v_idx]);
 
-    /* "streaming_form_data/_parser.pyx":355
+    /* "streaming_form_data/_parser.pyx":359
  *             byte = chunk_ptr[idx]
  * 
  *             if self.state == ParserState.PS_START:             # <<<<<<<<<<<<<<
@@ -10743,7 +10744,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
     switch (__pyx_v_self->state) {
       case __pyx_e_19streaming_form_data_7_parser_PS_START:
 
-      /* "streaming_form_data/_parser.pyx":356
+      /* "streaming_form_data/_parser.pyx":360
  * 
  *             if self.state == ParserState.PS_START:
  *                 if byte == c_hyphen:             # <<<<<<<<<<<<<<
@@ -10753,7 +10754,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_t_3 = (__pyx_v_byte == __pyx_v_19streaming_form_data_7_parser_c_hyphen);
       if (__pyx_t_3) {
 
-        /* "streaming_form_data/_parser.pyx":357
+        /* "streaming_form_data/_parser.pyx":361
  *             if self.state == ParserState.PS_START:
  *                 if byte == c_hyphen:
  *                     buffer_start = idx             # <<<<<<<<<<<<<<
@@ -10762,7 +10763,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_buffer_start = __pyx_v_idx;
 
-        /* "streaming_form_data/_parser.pyx":358
+        /* "streaming_form_data/_parser.pyx":362
  *                 if byte == c_hyphen:
  *                     buffer_start = idx
  *                     self.state = ParserState.PS_STARTING_BOUNDARY             # <<<<<<<<<<<<<<
@@ -10771,7 +10772,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_STARTING_BOUNDARY;
 
-        /* "streaming_form_data/_parser.pyx":356
+        /* "streaming_form_data/_parser.pyx":360
  * 
  *             if self.state == ParserState.PS_START:
  *                 if byte == c_hyphen:             # <<<<<<<<<<<<<<
@@ -10781,7 +10782,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         goto __pyx_L5;
       }
 
-      /* "streaming_form_data/_parser.pyx":359
+      /* "streaming_form_data/_parser.pyx":363
  *                     buffer_start = idx
  *                     self.state = ParserState.PS_STARTING_BOUNDARY
  *                 elif byte == c_cr:             # <<<<<<<<<<<<<<
@@ -10791,7 +10792,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_t_3 = (__pyx_v_byte == __pyx_v_19streaming_form_data_7_parser_c_cr);
       if (__pyx_t_3) {
 
-        /* "streaming_form_data/_parser.pyx":360
+        /* "streaming_form_data/_parser.pyx":364
  *                     self.state = ParserState.PS_STARTING_BOUNDARY
  *                 elif byte == c_cr:
  *                     self.state = ParserState.PS_START_CR             # <<<<<<<<<<<<<<
@@ -10800,7 +10801,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_START_CR;
 
-        /* "streaming_form_data/_parser.pyx":359
+        /* "streaming_form_data/_parser.pyx":363
  *                     buffer_start = idx
  *                     self.state = ParserState.PS_STARTING_BOUNDARY
  *                 elif byte == c_cr:             # <<<<<<<<<<<<<<
@@ -10810,7 +10811,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         goto __pyx_L5;
       }
 
-      /* "streaming_form_data/_parser.pyx":362
+      /* "streaming_form_data/_parser.pyx":366
  *                     self.state = ParserState.PS_START_CR
  *                 else:
  *                     self.mark_error()             # <<<<<<<<<<<<<<
@@ -10818,11 +10819,11 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
  *                     index_ptr[0] = idx + 1
 */
       /*else*/ {
-        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 362, __pyx_L1_error)
+        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 366, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "streaming_form_data/_parser.pyx":363
+        /* "streaming_form_data/_parser.pyx":367
  *                 else:
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.Delimiting + 1             # <<<<<<<<<<<<<<
@@ -10831,7 +10832,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_Delimiting + 1);
 
-        /* "streaming_form_data/_parser.pyx":364
+        /* "streaming_form_data/_parser.pyx":368
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.Delimiting + 1
  *                     index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -10840,7 +10841,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-        /* "streaming_form_data/_parser.pyx":365
+        /* "streaming_form_data/_parser.pyx":369
  *                     self._error_code = ErrorGroup.Delimiting + 1
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -10849,7 +10850,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-        /* "streaming_form_data/_parser.pyx":366
+        /* "streaming_form_data/_parser.pyx":370
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start
  *                     return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -10861,7 +10862,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       }
       __pyx_L5:;
 
-      /* "streaming_form_data/_parser.pyx":355
+      /* "streaming_form_data/_parser.pyx":359
  *             byte = chunk_ptr[idx]
  * 
  *             if self.state == ParserState.PS_START:             # <<<<<<<<<<<<<<
@@ -10871,7 +10872,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       break;
       case __pyx_e_19streaming_form_data_7_parser_PS_START_CR:
 
-      /* "streaming_form_data/_parser.pyx":369
+      /* "streaming_form_data/_parser.pyx":373
  * 
  *             elif self.state == ParserState.PS_START_CR:
  *                 if byte == c_lf:             # <<<<<<<<<<<<<<
@@ -10881,7 +10882,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_t_3 = (__pyx_v_byte == __pyx_v_19streaming_form_data_7_parser_c_lf);
       if (__pyx_t_3) {
 
-        /* "streaming_form_data/_parser.pyx":370
+        /* "streaming_form_data/_parser.pyx":374
  *             elif self.state == ParserState.PS_START_CR:
  *                 if byte == c_lf:
  *                     self.state = ParserState.PS_START             # <<<<<<<<<<<<<<
@@ -10890,7 +10891,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_START;
 
-        /* "streaming_form_data/_parser.pyx":369
+        /* "streaming_form_data/_parser.pyx":373
  * 
  *             elif self.state == ParserState.PS_START_CR:
  *                 if byte == c_lf:             # <<<<<<<<<<<<<<
@@ -10900,7 +10901,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         goto __pyx_L6;
       }
 
-      /* "streaming_form_data/_parser.pyx":372
+      /* "streaming_form_data/_parser.pyx":376
  *                     self.state = ParserState.PS_START
  *                 else:
  *                     self.mark_error()             # <<<<<<<<<<<<<<
@@ -10908,11 +10909,11 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
  *                     index_ptr[0] = idx + 1
 */
       /*else*/ {
-        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 372, __pyx_L1_error)
+        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 376, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "streaming_form_data/_parser.pyx":373
+        /* "streaming_form_data/_parser.pyx":377
  *                 else:
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.Delimiting + 4             # <<<<<<<<<<<<<<
@@ -10921,7 +10922,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_Delimiting + 4);
 
-        /* "streaming_form_data/_parser.pyx":374
+        /* "streaming_form_data/_parser.pyx":378
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.Delimiting + 4
  *                     index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -10930,7 +10931,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-        /* "streaming_form_data/_parser.pyx":375
+        /* "streaming_form_data/_parser.pyx":379
  *                     self._error_code = ErrorGroup.Delimiting + 4
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -10939,7 +10940,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-        /* "streaming_form_data/_parser.pyx":376
+        /* "streaming_form_data/_parser.pyx":380
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start
  *                     return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -10951,7 +10952,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       }
       __pyx_L6:;
 
-      /* "streaming_form_data/_parser.pyx":368
+      /* "streaming_form_data/_parser.pyx":372
  *                     return ACT_ERROR
  * 
  *             elif self.state == ParserState.PS_START_CR:             # <<<<<<<<<<<<<<
@@ -10961,7 +10962,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       break;
       case __pyx_e_19streaming_form_data_7_parser_PS_STARTING_BOUNDARY:
 
-      /* "streaming_form_data/_parser.pyx":379
+      /* "streaming_form_data/_parser.pyx":383
  * 
  *             elif self.state == ParserState.PS_STARTING_BOUNDARY:
  *                 if byte != c_hyphen:             # <<<<<<<<<<<<<<
@@ -10971,18 +10972,18 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_t_3 = (__pyx_v_byte != __pyx_v_19streaming_form_data_7_parser_c_hyphen);
       if (__pyx_t_3) {
 
-        /* "streaming_form_data/_parser.pyx":380
+        /* "streaming_form_data/_parser.pyx":384
  *             elif self.state == ParserState.PS_STARTING_BOUNDARY:
  *                 if byte != c_hyphen:
  *                     self.mark_error()             # <<<<<<<<<<<<<<
  *                     self._error_code = ErrorGroup.Delimiting + 2
  *                     index_ptr[0] = idx + 1
 */
-        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 380, __pyx_L1_error)
+        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 384, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "streaming_form_data/_parser.pyx":381
+        /* "streaming_form_data/_parser.pyx":385
  *                 if byte != c_hyphen:
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.Delimiting + 2             # <<<<<<<<<<<<<<
@@ -10991,7 +10992,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_Delimiting + 2);
 
-        /* "streaming_form_data/_parser.pyx":382
+        /* "streaming_form_data/_parser.pyx":386
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.Delimiting + 2
  *                     index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -11000,7 +11001,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-        /* "streaming_form_data/_parser.pyx":383
+        /* "streaming_form_data/_parser.pyx":387
  *                     self._error_code = ErrorGroup.Delimiting + 2
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -11009,7 +11010,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-        /* "streaming_form_data/_parser.pyx":384
+        /* "streaming_form_data/_parser.pyx":388
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start
  *                     return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -11019,7 +11020,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_ERROR;
         goto __pyx_L0;
 
-        /* "streaming_form_data/_parser.pyx":379
+        /* "streaming_form_data/_parser.pyx":383
  * 
  *             elif self.state == ParserState.PS_STARTING_BOUNDARY:
  *                 if byte != c_hyphen:             # <<<<<<<<<<<<<<
@@ -11028,7 +11029,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":385
+      /* "streaming_form_data/_parser.pyx":389
  *                     buffer_start_ptr[0] = buffer_start
  *                     return ACT_ERROR
  *                 self.state = ParserState.PS_READING_BOUNDARY             # <<<<<<<<<<<<<<
@@ -11037,7 +11038,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_READING_BOUNDARY;
 
-      /* "streaming_form_data/_parser.pyx":378
+      /* "streaming_form_data/_parser.pyx":382
  *                     return ACT_ERROR
  * 
  *             elif self.state == ParserState.PS_STARTING_BOUNDARY:             # <<<<<<<<<<<<<<
@@ -11047,7 +11048,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       break;
       case __pyx_e_19streaming_form_data_7_parser_PS_READING_BOUNDARY:
 
-      /* "streaming_form_data/_parser.pyx":388
+      /* "streaming_form_data/_parser.pyx":392
  * 
  *             elif self.state == ParserState.PS_READING_BOUNDARY:
  *                 if byte == c_cr:             # <<<<<<<<<<<<<<
@@ -11057,7 +11058,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_t_3 = (__pyx_v_byte == __pyx_v_19streaming_form_data_7_parser_c_cr);
       if (__pyx_t_3) {
 
-        /* "streaming_form_data/_parser.pyx":389
+        /* "streaming_form_data/_parser.pyx":393
  *             elif self.state == ParserState.PS_READING_BOUNDARY:
  *                 if byte == c_cr:
  *                     self.state = ParserState.PS_ENDING_BOUNDARY             # <<<<<<<<<<<<<<
@@ -11066,7 +11067,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_ENDING_BOUNDARY;
 
-        /* "streaming_form_data/_parser.pyx":388
+        /* "streaming_form_data/_parser.pyx":392
  * 
  *             elif self.state == ParserState.PS_READING_BOUNDARY:
  *                 if byte == c_cr:             # <<<<<<<<<<<<<<
@@ -11075,7 +11076,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":387
+      /* "streaming_form_data/_parser.pyx":391
  *                 self.state = ParserState.PS_READING_BOUNDARY
  * 
  *             elif self.state == ParserState.PS_READING_BOUNDARY:             # <<<<<<<<<<<<<<
@@ -11085,7 +11086,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       break;
       case __pyx_e_19streaming_form_data_7_parser_PS_ENDING_BOUNDARY:
 
-      /* "streaming_form_data/_parser.pyx":392
+      /* "streaming_form_data/_parser.pyx":396
  * 
  *             elif self.state == ParserState.PS_ENDING_BOUNDARY:
  *                 if byte != c_lf:             # <<<<<<<<<<<<<<
@@ -11095,18 +11096,18 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_t_3 = (__pyx_v_byte != __pyx_v_19streaming_form_data_7_parser_c_lf);
       if (__pyx_t_3) {
 
-        /* "streaming_form_data/_parser.pyx":393
+        /* "streaming_form_data/_parser.pyx":397
  *             elif self.state == ParserState.PS_ENDING_BOUNDARY:
  *                 if byte != c_lf:
  *                     self.mark_error()             # <<<<<<<<<<<<<<
  *                     self._error_code = ErrorGroup.Delimiting + 3
  *                     index_ptr[0] = idx + 1
 */
-        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 393, __pyx_L1_error)
+        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 397, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "streaming_form_data/_parser.pyx":394
+        /* "streaming_form_data/_parser.pyx":398
  *                 if byte != c_lf:
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.Delimiting + 3             # <<<<<<<<<<<<<<
@@ -11115,7 +11116,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_Delimiting + 3);
 
-        /* "streaming_form_data/_parser.pyx":395
+        /* "streaming_form_data/_parser.pyx":399
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.Delimiting + 3
  *                     index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -11124,7 +11125,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-        /* "streaming_form_data/_parser.pyx":396
+        /* "streaming_form_data/_parser.pyx":400
  *                     self._error_code = ErrorGroup.Delimiting + 3
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -11133,7 +11134,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-        /* "streaming_form_data/_parser.pyx":397
+        /* "streaming_form_data/_parser.pyx":401
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start
  *                     return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -11143,7 +11144,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_ERROR;
         goto __pyx_L0;
 
-        /* "streaming_form_data/_parser.pyx":392
+        /* "streaming_form_data/_parser.pyx":396
  * 
  *             elif self.state == ParserState.PS_ENDING_BOUNDARY:
  *                 if byte != c_lf:             # <<<<<<<<<<<<<<
@@ -11152,7 +11153,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":400
+      /* "streaming_form_data/_parser.pyx":404
  * 
  *                 # ensure we have read a valid boundary delimiter
  *                 boundary_candidate = b'\r\n' + chunk[buffer_start: idx + 1]             # <<<<<<<<<<<<<<
@@ -11161,27 +11162,27 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       if (unlikely(__pyx_v_chunk == Py_None)) {
         PyErr_SetString(PyExc_TypeError, "'NoneType' object is not subscriptable");
-        __PYX_ERR(0, 400, __pyx_L1_error)
+        __PYX_ERR(0, 404, __pyx_L1_error)
       }
-      __pyx_t_4 = PySequence_GetSlice(__pyx_v_chunk, __pyx_v_buffer_start, (__pyx_v_idx + 1)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 400, __pyx_L1_error)
+      __pyx_t_4 = PySequence_GetSlice(__pyx_v_chunk, __pyx_v_buffer_start, (__pyx_v_idx + 1)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 404, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
-      __pyx_t_5 = PyNumber_Add(__pyx_mstate_global->__pyx_kp_b__2, __pyx_t_4); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 400, __pyx_L1_error)
+      __pyx_t_5 = PyNumber_Add(__pyx_mstate_global->__pyx_kp_b__2, __pyx_t_4); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 404, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
       __Pyx_XDECREF_SET(__pyx_v_boundary_candidate, ((PyObject*)__pyx_t_5));
       __pyx_t_5 = 0;
 
-      /* "streaming_form_data/_parser.pyx":402
+      /* "streaming_form_data/_parser.pyx":406
  *                 boundary_candidate = b'\r\n' + chunk[buffer_start: idx + 1]
  * 
  *                 if boundary_candidate == self.delimiter_finder.target:             # <<<<<<<<<<<<<<
  *                     buffer_start = idx + 1
  *                     self.state = ParserState.PS_READING_HEADER
 */
-      __pyx_t_3 = (__Pyx_PyBytes_Equals(__pyx_v_boundary_candidate, __pyx_v_self->delimiter_finder->target, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 402, __pyx_L1_error)
+      __pyx_t_3 = (__Pyx_PyBytes_Equals(__pyx_v_boundary_candidate, __pyx_v_self->delimiter_finder->target, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 406, __pyx_L1_error)
       if (__pyx_t_3) {
 
-        /* "streaming_form_data/_parser.pyx":403
+        /* "streaming_form_data/_parser.pyx":407
  * 
  *                 if boundary_candidate == self.delimiter_finder.target:
  *                     buffer_start = idx + 1             # <<<<<<<<<<<<<<
@@ -11190,7 +11191,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_buffer_start = (__pyx_v_idx + 1);
 
-        /* "streaming_form_data/_parser.pyx":404
+        /* "streaming_form_data/_parser.pyx":408
  *                 if boundary_candidate == self.delimiter_finder.target:
  *                     buffer_start = idx + 1
  *                     self.state = ParserState.PS_READING_HEADER             # <<<<<<<<<<<<<<
@@ -11199,7 +11200,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_READING_HEADER;
 
-        /* "streaming_form_data/_parser.pyx":402
+        /* "streaming_form_data/_parser.pyx":406
  *                 boundary_candidate = b'\r\n' + chunk[buffer_start: idx + 1]
  * 
  *                 if boundary_candidate == self.delimiter_finder.target:             # <<<<<<<<<<<<<<
@@ -11209,7 +11210,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         goto __pyx_L10;
       }
 
-      /* "streaming_form_data/_parser.pyx":405
+      /* "streaming_form_data/_parser.pyx":409
  *                     buffer_start = idx + 1
  *                     self.state = ParserState.PS_READING_HEADER
  *                 elif chunk[buffer_start: idx + 1].startswith(self.ender_finder.target[2:]):             # <<<<<<<<<<<<<<
@@ -11218,22 +11219,22 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       if (unlikely(__pyx_v_chunk == Py_None)) {
         PyErr_SetString(PyExc_TypeError, "'NoneType' object is not subscriptable");
-        __PYX_ERR(0, 405, __pyx_L1_error)
+        __PYX_ERR(0, 409, __pyx_L1_error)
       }
-      __pyx_t_5 = PySequence_GetSlice(__pyx_v_chunk, __pyx_v_buffer_start, (__pyx_v_idx + 1)); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 405, __pyx_L1_error)
+      __pyx_t_5 = PySequence_GetSlice(__pyx_v_chunk, __pyx_v_buffer_start, (__pyx_v_idx + 1)); if (unlikely(!__pyx_t_5)) __PYX_ERR(0, 409, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_5);
       if (unlikely(__pyx_v_self->ender_finder->target == Py_None)) {
         PyErr_SetString(PyExc_TypeError, "'NoneType' object is not subscriptable");
-        __PYX_ERR(0, 405, __pyx_L1_error)
+        __PYX_ERR(0, 409, __pyx_L1_error)
       }
-      __pyx_t_4 = PySequence_GetSlice(__pyx_v_self->ender_finder->target, 2, PY_SSIZE_T_MAX); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 405, __pyx_L1_error)
+      __pyx_t_4 = PySequence_GetSlice(__pyx_v_self->ender_finder->target, 2, PY_SSIZE_T_MAX); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 409, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
-      __pyx_t_3 = __Pyx_PyBytes_Tailmatch(__pyx_t_5, __pyx_t_4, 0, PY_SSIZE_T_MAX, -1); if (unlikely(__pyx_t_3 == ((int)-1))) __PYX_ERR(0, 405, __pyx_L1_error)
+      __pyx_t_3 = __Pyx_PyBytes_Tailmatch(__pyx_t_5, __pyx_t_4, 0, PY_SSIZE_T_MAX, -1); if (unlikely(__pyx_t_3 == ((int)-1))) __PYX_ERR(0, 409, __pyx_L1_error)
       __Pyx_DECREF(__pyx_t_5); __pyx_t_5 = 0;
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
       if (__pyx_t_3) {
 
-        /* "streaming_form_data/_parser.pyx":409
+        /* "streaming_form_data/_parser.pyx":413
  *                     # self.ender_finder.target is \r\n--{boundary}--
  *                     # Without the leading \r\n, the end boundary pattern is --{boundary}--
  *                     buffer_start = idx + 1             # <<<<<<<<<<<<<<
@@ -11242,7 +11243,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_buffer_start = (__pyx_v_idx + 1);
 
-        /* "streaming_form_data/_parser.pyx":410
+        /* "streaming_form_data/_parser.pyx":414
  *                     # Without the leading \r\n, the end boundary pattern is --{boundary}--
  *                     buffer_start = idx + 1
  *                     self.state = ParserState.PS_END             # <<<<<<<<<<<<<<
@@ -11251,7 +11252,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_END;
 
-        /* "streaming_form_data/_parser.pyx":405
+        /* "streaming_form_data/_parser.pyx":409
  *                     buffer_start = idx + 1
  *                     self.state = ParserState.PS_READING_HEADER
  *                 elif chunk[buffer_start: idx + 1].startswith(self.ender_finder.target[2:]):             # <<<<<<<<<<<<<<
@@ -11261,7 +11262,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         goto __pyx_L10;
       }
 
-      /* "streaming_form_data/_parser.pyx":412
+      /* "streaming_form_data/_parser.pyx":416
  *                     self.state = ParserState.PS_END
  *                 else:
  *                     self.mark_error()             # <<<<<<<<<<<<<<
@@ -11269,11 +11270,11 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
  *                     index_ptr[0] = idx + 1
 */
       /*else*/ {
-        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 412, __pyx_L1_error)
+        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 416, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "streaming_form_data/_parser.pyx":413
+        /* "streaming_form_data/_parser.pyx":417
  *                 else:
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.Delimiting + 5             # <<<<<<<<<<<<<<
@@ -11282,7 +11283,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_Delimiting + 5);
 
-        /* "streaming_form_data/_parser.pyx":414
+        /* "streaming_form_data/_parser.pyx":418
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.Delimiting + 5
  *                     index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -11291,7 +11292,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-        /* "streaming_form_data/_parser.pyx":415
+        /* "streaming_form_data/_parser.pyx":419
  *                     self._error_code = ErrorGroup.Delimiting + 5
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -11300,7 +11301,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-        /* "streaming_form_data/_parser.pyx":416
+        /* "streaming_form_data/_parser.pyx":420
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start
  *                     return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -11312,7 +11313,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       }
       __pyx_L10:;
 
-      /* "streaming_form_data/_parser.pyx":391
+      /* "streaming_form_data/_parser.pyx":395
  *                     self.state = ParserState.PS_ENDING_BOUNDARY
  * 
  *             elif self.state == ParserState.PS_ENDING_BOUNDARY:             # <<<<<<<<<<<<<<
@@ -11322,35 +11323,104 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       break;
       case __pyx_e_19streaming_form_data_7_parser_PS_READING_HEADER:
 
-      /* "streaming_form_data/_parser.pyx":418
+      /* "streaming_form_data/_parser.pyx":422
  *                     return ACT_ERROR
  *             elif self.state == ParserState.PS_READING_HEADER:
  *                 if byte == c_cr:             # <<<<<<<<<<<<<<
  *                     self.state = ParserState.PS_ENDING_HEADER
- * 
+ *                 elif idx + 1 - buffer_start > MAX_HEADER_LINE:
 */
       __pyx_t_3 = (__pyx_v_byte == __pyx_v_19streaming_form_data_7_parser_c_cr);
       if (__pyx_t_3) {
 
-        /* "streaming_form_data/_parser.pyx":419
+        /* "streaming_form_data/_parser.pyx":423
  *             elif self.state == ParserState.PS_READING_HEADER:
  *                 if byte == c_cr:
  *                     self.state = ParserState.PS_ENDING_HEADER             # <<<<<<<<<<<<<<
- * 
- *             elif self.state == ParserState.PS_ENDING_HEADER:
+ *                 elif idx + 1 - buffer_start > MAX_HEADER_LINE:
+ *                     # parsing a very long header line can take a long time,
 */
         __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_ENDING_HEADER;
 
-        /* "streaming_form_data/_parser.pyx":418
+        /* "streaming_form_data/_parser.pyx":422
  *                     return ACT_ERROR
  *             elif self.state == ParserState.PS_READING_HEADER:
  *                 if byte == c_cr:             # <<<<<<<<<<<<<<
  *                     self.state = ParserState.PS_ENDING_HEADER
- * 
+ *                 elif idx + 1 - buffer_start > MAX_HEADER_LINE:
 */
+        goto __pyx_L11;
       }
 
-      /* "streaming_form_data/_parser.pyx":417
+      /* "streaming_form_data/_parser.pyx":424
+ *                 if byte == c_cr:
+ *                     self.state = ParserState.PS_ENDING_HEADER
+ *                 elif idx + 1 - buffer_start > MAX_HEADER_LINE:             # <<<<<<<<<<<<<<
+ *                     # parsing a very long header line can take a long time,
+ *                     # so refuse part header lines past MAX_HEADER_LINE bytes
+*/
+      __pyx_t_3 = (((__pyx_v_idx + 1) - __pyx_v_buffer_start) > __pyx_v_19streaming_form_data_7_parser_MAX_HEADER_LINE);
+      if (__pyx_t_3) {
+
+        /* "streaming_form_data/_parser.pyx":427
+ *                     # parsing a very long header line can take a long time,
+ *                     # so refuse part header lines past MAX_HEADER_LINE bytes
+ *                     self.mark_error()             # <<<<<<<<<<<<<<
+ *                     self._error_code = ErrorGroup.PartHeaders + 3
+ *                     index_ptr[0] = idx + 1
+*/
+        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 427, __pyx_L1_error)
+        __Pyx_GOTREF(__pyx_t_4);
+        __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
+
+        /* "streaming_form_data/_parser.pyx":428
+ *                     # so refuse part header lines past MAX_HEADER_LINE bytes
+ *                     self.mark_error()
+ *                     self._error_code = ErrorGroup.PartHeaders + 3             # <<<<<<<<<<<<<<
+ *                     index_ptr[0] = idx + 1
+ *                     buffer_start_ptr[0] = buffer_start
+*/
+        __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_PartHeaders + 3);
+
+        /* "streaming_form_data/_parser.pyx":429
+ *                     self.mark_error()
+ *                     self._error_code = ErrorGroup.PartHeaders + 3
+ *                     index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
+ *                     buffer_start_ptr[0] = buffer_start
+ *                     return ACT_ERROR
+*/
+        (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
+
+        /* "streaming_form_data/_parser.pyx":430
+ *                     self._error_code = ErrorGroup.PartHeaders + 3
+ *                     index_ptr[0] = idx + 1
+ *                     buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
+ *                     return ACT_ERROR
+ * 
+*/
+        (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
+
+        /* "streaming_form_data/_parser.pyx":431
+ *                     index_ptr[0] = idx + 1
+ *                     buffer_start_ptr[0] = buffer_start
+ *                     return ACT_ERROR             # <<<<<<<<<<<<<<
+ * 
+ *             elif self.state == ParserState.PS_ENDING_HEADER:
+*/
+        __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_ERROR;
+        goto __pyx_L0;
+
+        /* "streaming_form_data/_parser.pyx":424
+ *                 if byte == c_cr:
+ *                     self.state = ParserState.PS_ENDING_HEADER
+ *                 elif idx + 1 - buffer_start > MAX_HEADER_LINE:             # <<<<<<<<<<<<<<
+ *                     # parsing a very long header line can take a long time,
+ *                     # so refuse part header lines past MAX_HEADER_LINE bytes
+*/
+      }
+      __pyx_L11:;
+
+      /* "streaming_form_data/_parser.pyx":421
  *                     buffer_start_ptr[0] = buffer_start
  *                     return ACT_ERROR
  *             elif self.state == ParserState.PS_READING_HEADER:             # <<<<<<<<<<<<<<
@@ -11360,7 +11430,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       break;
       case __pyx_e_19streaming_form_data_7_parser_PS_ENDING_HEADER:
 
-      /* "streaming_form_data/_parser.pyx":422
+      /* "streaming_form_data/_parser.pyx":434
  * 
  *             elif self.state == ParserState.PS_ENDING_HEADER:
  *                 if byte != c_lf:             # <<<<<<<<<<<<<<
@@ -11370,18 +11440,18 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_t_3 = (__pyx_v_byte != __pyx_v_19streaming_form_data_7_parser_c_lf);
       if (__pyx_t_3) {
 
-        /* "streaming_form_data/_parser.pyx":423
+        /* "streaming_form_data/_parser.pyx":435
  *             elif self.state == ParserState.PS_ENDING_HEADER:
  *                 if byte != c_lf:
  *                     self.mark_error()             # <<<<<<<<<<<<<<
  *                     self._error_code = ErrorGroup.PartHeaders + 1
  *                     index_ptr[0] = idx + 1
 */
-        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 423, __pyx_L1_error)
+        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 435, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "streaming_form_data/_parser.pyx":424
+        /* "streaming_form_data/_parser.pyx":436
  *                 if byte != c_lf:
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.PartHeaders + 1             # <<<<<<<<<<<<<<
@@ -11390,7 +11460,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_PartHeaders + 1);
 
-        /* "streaming_form_data/_parser.pyx":425
+        /* "streaming_form_data/_parser.pyx":437
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.PartHeaders + 1
  *                     index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -11399,7 +11469,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-        /* "streaming_form_data/_parser.pyx":426
+        /* "streaming_form_data/_parser.pyx":438
  *                     self._error_code = ErrorGroup.PartHeaders + 1
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -11408,7 +11478,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-        /* "streaming_form_data/_parser.pyx":427
+        /* "streaming_form_data/_parser.pyx":439
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start
  *                     return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -11418,7 +11488,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_ERROR;
         goto __pyx_L0;
 
-        /* "streaming_form_data/_parser.pyx":422
+        /* "streaming_form_data/_parser.pyx":434
  * 
  *             elif self.state == ParserState.PS_ENDING_HEADER:
  *                 if byte != c_lf:             # <<<<<<<<<<<<<<
@@ -11427,7 +11497,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":429
+      /* "streaming_form_data/_parser.pyx":441
  *                     return ACT_ERROR
  * 
  *                 message = Parser(policy=HTTP).parsestr(             # <<<<<<<<<<<<<<
@@ -11435,9 +11505,9 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
  *                 )
 */
       __pyx_t_7 = NULL;
-      __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_Parser); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 429, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_8, __pyx_mstate_global->__pyx_n_u_Parser); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 441, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_8);
-      __Pyx_GetModuleGlobalName(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_HTTP); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 429, __pyx_L1_error)
+      __Pyx_GetModuleGlobalName(__pyx_t_9, __pyx_mstate_global->__pyx_n_u_HTTP); if (unlikely(!__pyx_t_9)) __PYX_ERR(0, 441, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_9);
       __pyx_t_10 = 1;
       #if CYTHON_UNPACK_METHODS
@@ -11453,21 +11523,21 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       #endif
       {
         PyObject *__pyx_callargs[2 + ((CYTHON_VECTORCALL) ? 1 : 0)] = {__pyx_t_7, NULL};
-        __pyx_t_11 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 429, __pyx_L1_error)
+        __pyx_t_11 = __Pyx_MakeVectorcallBuilderKwds(1); if (unlikely(!__pyx_t_11)) __PYX_ERR(0, 441, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_11);
-        if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_policy, __pyx_t_9, __pyx_t_11, __pyx_callargs+1, 0) < 0) __PYX_ERR(0, 429, __pyx_L1_error)
+        if (__Pyx_VectorcallBuilder_AddArg(__pyx_mstate_global->__pyx_n_u_policy, __pyx_t_9, __pyx_t_11, __pyx_callargs+1, 0) < 0) __PYX_ERR(0, 441, __pyx_L1_error)
         __pyx_t_6 = __Pyx_Object_Vectorcall_CallFromBuilder(__pyx_t_8, __pyx_callargs+__pyx_t_10, (1-__pyx_t_10) | (__pyx_t_10*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET), __pyx_t_11);
         __Pyx_XDECREF(__pyx_t_7); __pyx_t_7 = 0;
         __Pyx_DECREF(__pyx_t_9); __pyx_t_9 = 0;
         __Pyx_DECREF(__pyx_t_11); __pyx_t_11 = 0;
         __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 429, __pyx_L1_error)
+        if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 441, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
       }
       __pyx_t_5 = __pyx_t_6;
       __Pyx_INCREF(__pyx_t_5);
 
-      /* "streaming_form_data/_parser.pyx":430
+      /* "streaming_form_data/_parser.pyx":442
  * 
  *                 message = Parser(policy=HTTP).parsestr(
  *                     chunk[buffer_start: idx + 1].decode('utf-8')             # <<<<<<<<<<<<<<
@@ -11476,9 +11546,9 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       if (unlikely(__pyx_v_chunk == Py_None)) {
         PyErr_SetString(PyExc_TypeError, "'NoneType' object is not subscriptable");
-        __PYX_ERR(0, 430, __pyx_L1_error)
+        __PYX_ERR(0, 442, __pyx_L1_error)
       }
-      __pyx_t_8 = __Pyx_decode_bytes(__pyx_v_chunk, __pyx_v_buffer_start, (__pyx_v_idx + 1), NULL, NULL, PyUnicode_DecodeUTF8); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 430, __pyx_L1_error)
+      __pyx_t_8 = __Pyx_decode_bytes(__pyx_v_chunk, __pyx_v_buffer_start, (__pyx_v_idx + 1), NULL, NULL, PyUnicode_DecodeUTF8); if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 442, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_8);
       __pyx_t_10 = 0;
       {
@@ -11487,23 +11557,23 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
         __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
         __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
-        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 429, __pyx_L1_error)
+        if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 441, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
       }
       __Pyx_XDECREF_SET(__pyx_v_message, __pyx_t_4);
       __pyx_t_4 = 0;
 
-      /* "streaming_form_data/_parser.pyx":433
+      /* "streaming_form_data/_parser.pyx":445
  *                 )
  * 
  *                 if 'content-disposition' in message:             # <<<<<<<<<<<<<<
  *                     if not message.get_content_disposition() == 'form-data':
  *                         self.mark_error()
 */
-      __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_kp_u_content_disposition, __pyx_v_message, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 433, __pyx_L1_error)
+      __pyx_t_3 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_kp_u_content_disposition, __pyx_v_message, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 445, __pyx_L1_error)
       if (__pyx_t_3) {
 
-        /* "streaming_form_data/_parser.pyx":434
+        /* "streaming_form_data/_parser.pyx":446
  * 
  *                 if 'content-disposition' in message:
  *                     if not message.get_content_disposition() == 'form-data':             # <<<<<<<<<<<<<<
@@ -11517,26 +11587,26 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           PyObject *__pyx_callargs[2] = {__pyx_t_6, NULL};
           __pyx_t_4 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_get_content_disposition, __pyx_callargs+__pyx_t_10, (1-__pyx_t_10) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
-          if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 434, __pyx_L1_error)
+          if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 446, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
         }
-        __pyx_t_3 = (__Pyx_PyUnicode_Equals(__pyx_t_4, __pyx_mstate_global->__pyx_kp_u_form_data, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 434, __pyx_L1_error)
+        __pyx_t_3 = (__Pyx_PyUnicode_Equals(__pyx_t_4, __pyx_mstate_global->__pyx_kp_u_form_data, Py_EQ)); if (unlikely((__pyx_t_3 < 0))) __PYX_ERR(0, 446, __pyx_L1_error)
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
         __pyx_t_12 = (!__pyx_t_3);
         if (__pyx_t_12) {
 
-          /* "streaming_form_data/_parser.pyx":435
+          /* "streaming_form_data/_parser.pyx":447
  *                 if 'content-disposition' in message:
  *                     if not message.get_content_disposition() == 'form-data':
  *                         self.mark_error()             # <<<<<<<<<<<<<<
  *                         self._error_code = ErrorGroup.PartHeaders + 1
  *                         index_ptr[0] = idx + 1
 */
-          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 435, __pyx_L1_error)
+          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 447, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-          /* "streaming_form_data/_parser.pyx":436
+          /* "streaming_form_data/_parser.pyx":448
  *                     if not message.get_content_disposition() == 'form-data':
  *                         self.mark_error()
  *                         self._error_code = ErrorGroup.PartHeaders + 1             # <<<<<<<<<<<<<<
@@ -11545,7 +11615,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_PartHeaders + 1);
 
-          /* "streaming_form_data/_parser.pyx":437
+          /* "streaming_form_data/_parser.pyx":449
  *                         self.mark_error()
  *                         self._error_code = ErrorGroup.PartHeaders + 1
  *                         index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -11554,7 +11624,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-          /* "streaming_form_data/_parser.pyx":438
+          /* "streaming_form_data/_parser.pyx":450
  *                         self._error_code = ErrorGroup.PartHeaders + 1
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -11563,7 +11633,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-          /* "streaming_form_data/_parser.pyx":439
+          /* "streaming_form_data/_parser.pyx":451
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start
  *                         return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -11573,7 +11643,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_ERROR;
           goto __pyx_L0;
 
-          /* "streaming_form_data/_parser.pyx":434
+          /* "streaming_form_data/_parser.pyx":446
  * 
  *                 if 'content-disposition' in message:
  *                     if not message.get_content_disposition() == 'form-data':             # <<<<<<<<<<<<<<
@@ -11582,22 +11652,22 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         }
 
-        /* "streaming_form_data/_parser.pyx":441
+        /* "streaming_form_data/_parser.pyx":453
  *                         return ACT_ERROR
  * 
  *                     params = message['content-disposition'].params             # <<<<<<<<<<<<<<
  *                     name = params.get('name')
  * 
 */
-        __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_v_message, __pyx_mstate_global->__pyx_kp_u_content_disposition); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 441, __pyx_L1_error)
+        __pyx_t_4 = __Pyx_PyObject_Dict_GetItem(__pyx_v_message, __pyx_mstate_global->__pyx_kp_u_content_disposition); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 453, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
-        __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_params); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 441, __pyx_L1_error)
+        __pyx_t_6 = __Pyx_PyObject_GetAttrStr(__pyx_t_4, __pyx_mstate_global->__pyx_n_u_params); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 453, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_6);
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
         __Pyx_XDECREF_SET(__pyx_v_params, __pyx_t_6);
         __pyx_t_6 = 0;
 
-        /* "streaming_form_data/_parser.pyx":442
+        /* "streaming_form_data/_parser.pyx":454
  * 
  *                     params = message['content-disposition'].params
  *                     name = params.get('name')             # <<<<<<<<<<<<<<
@@ -11611,38 +11681,38 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           PyObject *__pyx_callargs[2] = {__pyx_t_4, __pyx_mstate_global->__pyx_n_u_name};
           __pyx_t_6 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_10, (2-__pyx_t_10) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
           __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-          if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 442, __pyx_L1_error)
+          if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 454, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_6);
         }
         __Pyx_XDECREF_SET(__pyx_v_name, __pyx_t_6);
         __pyx_t_6 = 0;
 
-        /* "streaming_form_data/_parser.pyx":444
+        /* "streaming_form_data/_parser.pyx":456
  *                     name = params.get('name')
  * 
  *                     if name:             # <<<<<<<<<<<<<<
  *                         part = self._part_for(name, exact=False)
  *                         if part is None:
 */
-        __pyx_t_12 = __Pyx_PyObject_IsTrue(__pyx_v_name); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 444, __pyx_L1_error)
+        __pyx_t_12 = __Pyx_PyObject_IsTrue(__pyx_v_name); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 456, __pyx_L1_error)
         if (__pyx_t_12) {
 
-          /* "streaming_form_data/_parser.pyx":445
+          /* "streaming_form_data/_parser.pyx":457
  * 
  *                     if name:
  *                         part = self._part_for(name, exact=False)             # <<<<<<<<<<<<<<
  *                         if part is None:
  *                             part = self.default_part
 */
-          if (!(likely(PyUnicode_CheckExact(__pyx_v_name))||((__pyx_v_name) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_v_name))) __PYX_ERR(0, 445, __pyx_L1_error)
+          if (!(likely(PyUnicode_CheckExact(__pyx_v_name))||((__pyx_v_name) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_v_name))) __PYX_ERR(0, 457, __pyx_L1_error)
           __pyx_t_13.__pyx_n = 1;
           __pyx_t_13.exact = 0;
-          __pyx_t_6 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->_part_for(__pyx_v_self, ((PyObject*)__pyx_v_name), &__pyx_t_13); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 445, __pyx_L1_error)
+          __pyx_t_6 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->_part_for(__pyx_v_self, ((PyObject*)__pyx_v_name), &__pyx_t_13); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 457, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_6);
           __pyx_v_part = __pyx_t_6;
           __pyx_t_6 = 0;
 
-          /* "streaming_form_data/_parser.pyx":446
+          /* "streaming_form_data/_parser.pyx":458
  *                     if name:
  *                         part = self._part_for(name, exact=False)
  *                         if part is None:             # <<<<<<<<<<<<<<
@@ -11652,7 +11722,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           __pyx_t_12 = (__pyx_v_part == Py_None);
           if (__pyx_t_12) {
 
-            /* "streaming_form_data/_parser.pyx":447
+            /* "streaming_form_data/_parser.pyx":459
  *                         part = self._part_for(name, exact=False)
  *                         if part is None:
  *                             part = self.default_part             # <<<<<<<<<<<<<<
@@ -11664,7 +11734,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
             __Pyx_DECREF_SET(__pyx_v_part, __pyx_t_6);
             __pyx_t_6 = 0;
 
-            /* "streaming_form_data/_parser.pyx":448
+            /* "streaming_form_data/_parser.pyx":460
  *                         if part is None:
  *                             part = self.default_part
  *                             if self.strict:             # <<<<<<<<<<<<<<
@@ -11673,7 +11743,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
             if (__pyx_v_self->strict) {
 
-              /* "streaming_form_data/_parser.pyx":449
+              /* "streaming_form_data/_parser.pyx":461
  *                             part = self.default_part
  *                             if self.strict:
  *                                 self.unexpected_part_name = name             # <<<<<<<<<<<<<<
@@ -11682,25 +11752,25 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
               __pyx_t_6 = __pyx_v_name;
               __Pyx_INCREF(__pyx_t_6);
-              if (!(likely(PyUnicode_CheckExact(__pyx_t_6))||((__pyx_t_6) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_6))) __PYX_ERR(0, 449, __pyx_L1_error)
+              if (!(likely(PyUnicode_CheckExact(__pyx_t_6))||((__pyx_t_6) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_6))) __PYX_ERR(0, 461, __pyx_L1_error)
               __Pyx_GIVEREF(__pyx_t_6);
               __Pyx_GOTREF(__pyx_v_self->unexpected_part_name);
               __Pyx_DECREF(__pyx_v_self->unexpected_part_name);
               __pyx_v_self->unexpected_part_name = ((PyObject*)__pyx_t_6);
               __pyx_t_6 = 0;
 
-              /* "streaming_form_data/_parser.pyx":450
+              /* "streaming_form_data/_parser.pyx":462
  *                             if self.strict:
  *                                 self.unexpected_part_name = name
  *                                 self.mark_error()             # <<<<<<<<<<<<<<
  *                                 self._error_code = ErrorGroup.UnexpectedPart
  *                                 index_ptr[0] = idx + 1
 */
-              __pyx_t_6 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 450, __pyx_L1_error)
+              __pyx_t_6 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 462, __pyx_L1_error)
               __Pyx_GOTREF(__pyx_t_6);
               __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
 
-              /* "streaming_form_data/_parser.pyx":451
+              /* "streaming_form_data/_parser.pyx":463
  *                                 self.unexpected_part_name = name
  *                                 self.mark_error()
  *                                 self._error_code = ErrorGroup.UnexpectedPart             # <<<<<<<<<<<<<<
@@ -11709,7 +11779,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
               __pyx_v_self->_error_code = __pyx_e_19streaming_form_data_7_parser_UnexpectedPart;
 
-              /* "streaming_form_data/_parser.pyx":452
+              /* "streaming_form_data/_parser.pyx":464
  *                                 self.mark_error()
  *                                 self._error_code = ErrorGroup.UnexpectedPart
  *                                 index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -11718,7 +11788,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
               (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-              /* "streaming_form_data/_parser.pyx":453
+              /* "streaming_form_data/_parser.pyx":465
  *                                 self._error_code = ErrorGroup.UnexpectedPart
  *                                 index_ptr[0] = idx + 1
  *                                 buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -11727,7 +11797,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
               (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-              /* "streaming_form_data/_parser.pyx":454
+              /* "streaming_form_data/_parser.pyx":466
  *                                 index_ptr[0] = idx + 1
  *                                 buffer_start_ptr[0] = buffer_start
  *                                 return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -11737,7 +11807,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
               __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_ERROR;
               goto __pyx_L0;
 
-              /* "streaming_form_data/_parser.pyx":448
+              /* "streaming_form_data/_parser.pyx":460
  *                         if part is None:
  *                             part = self.default_part
  *                             if self.strict:             # <<<<<<<<<<<<<<
@@ -11746,7 +11816,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
             }
 
-            /* "streaming_form_data/_parser.pyx":446
+            /* "streaming_form_data/_parser.pyx":458
  *                     if name:
  *                         part = self._part_for(name, exact=False)
  *                         if part is None:             # <<<<<<<<<<<<<<
@@ -11755,7 +11825,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           }
 
-          /* "streaming_form_data/_parser.pyx":456
+          /* "streaming_form_data/_parser.pyx":468
  *                                 return ACT_ERROR
  * 
  *                         self._set_active_part(part, params.get('filename'))             # <<<<<<<<<<<<<<
@@ -11769,16 +11839,16 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
             PyObject *__pyx_callargs[2] = {__pyx_t_4, __pyx_mstate_global->__pyx_n_u_filename};
             __pyx_t_6 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_get, __pyx_callargs+__pyx_t_10, (2-__pyx_t_10) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
             __Pyx_XDECREF(__pyx_t_4); __pyx_t_4 = 0;
-            if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 456, __pyx_L1_error)
+            if (unlikely(!__pyx_t_6)) __PYX_ERR(0, 468, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_6);
           }
-          if (!(likely(PyUnicode_CheckExact(__pyx_t_6))||((__pyx_t_6) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_6))) __PYX_ERR(0, 456, __pyx_L1_error)
-          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->_set_active_part(__pyx_v_self, __pyx_v_part, ((PyObject*)__pyx_t_6)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 456, __pyx_L1_error)
+          if (!(likely(PyUnicode_CheckExact(__pyx_t_6))||((__pyx_t_6) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_6))) __PYX_ERR(0, 468, __pyx_L1_error)
+          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->_set_active_part(__pyx_v_self, __pyx_v_part, ((PyObject*)__pyx_t_6)); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 468, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
           __Pyx_DECREF(__pyx_t_6); __pyx_t_6 = 0;
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-          /* "streaming_form_data/_parser.pyx":457
+          /* "streaming_form_data/_parser.pyx":469
  * 
  *                         self._set_active_part(part, params.get('filename'))
  *                         buffer_start = idx + 1             # <<<<<<<<<<<<<<
@@ -11787,7 +11857,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_buffer_start = (__pyx_v_idx + 1);
 
-          /* "streaming_form_data/_parser.pyx":458
+          /* "streaming_form_data/_parser.pyx":470
  *                         self._set_active_part(part, params.get('filename'))
  *                         buffer_start = idx + 1
  *                         self.state = ParserState.PS_ENDED_HEADER             # <<<<<<<<<<<<<<
@@ -11796,7 +11866,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_ENDED_HEADER;
 
-          /* "streaming_form_data/_parser.pyx":459
+          /* "streaming_form_data/_parser.pyx":471
  *                         buffer_start = idx + 1
  *                         self.state = ParserState.PS_ENDED_HEADER
  *                         index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -11805,7 +11875,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-          /* "streaming_form_data/_parser.pyx":460
+          /* "streaming_form_data/_parser.pyx":472
  *                         self.state = ParserState.PS_ENDED_HEADER
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -11814,7 +11884,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-          /* "streaming_form_data/_parser.pyx":461
+          /* "streaming_form_data/_parser.pyx":473
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start
  *                         return ACT_PART_START             # <<<<<<<<<<<<<<
@@ -11824,7 +11894,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_PART_START;
           goto __pyx_L0;
 
-          /* "streaming_form_data/_parser.pyx":444
+          /* "streaming_form_data/_parser.pyx":456
  *                     name = params.get('name')
  * 
  *                     if name:             # <<<<<<<<<<<<<<
@@ -11833,7 +11903,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         }
 
-        /* "streaming_form_data/_parser.pyx":433
+        /* "streaming_form_data/_parser.pyx":445
  *                 )
  * 
  *                 if 'content-disposition' in message:             # <<<<<<<<<<<<<<
@@ -11843,27 +11913,27 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         goto __pyx_L13;
       }
 
-      /* "streaming_form_data/_parser.pyx":463
+      /* "streaming_form_data/_parser.pyx":475
  *                         return ACT_PART_START
  * 
  *                 elif 'content-type' in message:             # <<<<<<<<<<<<<<
  *                     if self.active_part:
  *                         self.active_part.set_multipart_content_type(
 */
-      __pyx_t_12 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_kp_u_content_type, __pyx_v_message, Py_EQ)); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 463, __pyx_L1_error)
+      __pyx_t_12 = (__Pyx_PySequence_ContainsTF(__pyx_mstate_global->__pyx_kp_u_content_type, __pyx_v_message, Py_EQ)); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 475, __pyx_L1_error)
       if (__pyx_t_12) {
 
-        /* "streaming_form_data/_parser.pyx":464
+        /* "streaming_form_data/_parser.pyx":476
  * 
  *                 elif 'content-type' in message:
  *                     if self.active_part:             # <<<<<<<<<<<<<<
  *                         self.active_part.set_multipart_content_type(
  *                             message.get_content_type()
 */
-        __pyx_t_12 = __Pyx_PyObject_IsTrue(__pyx_v_self->active_part); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 464, __pyx_L1_error)
+        __pyx_t_12 = __Pyx_PyObject_IsTrue(__pyx_v_self->active_part); if (unlikely((__pyx_t_12 < 0))) __PYX_ERR(0, 476, __pyx_L1_error)
         if (__pyx_t_12) {
 
-          /* "streaming_form_data/_parser.pyx":465
+          /* "streaming_form_data/_parser.pyx":477
  *                 elif 'content-type' in message:
  *                     if self.active_part:
  *                         self.active_part.set_multipart_content_type(             # <<<<<<<<<<<<<<
@@ -11873,7 +11943,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           __pyx_t_6 = __pyx_v_self->active_part;
           __Pyx_INCREF(__pyx_t_6);
 
-          /* "streaming_form_data/_parser.pyx":466
+          /* "streaming_form_data/_parser.pyx":478
  *                     if self.active_part:
  *                         self.active_part.set_multipart_content_type(
  *                             message.get_content_type()             # <<<<<<<<<<<<<<
@@ -11887,7 +11957,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
             PyObject *__pyx_callargs[2] = {__pyx_t_5, NULL};
             __pyx_t_8 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_get_content_type, __pyx_callargs+__pyx_t_10, (1-__pyx_t_10) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
             __Pyx_XDECREF(__pyx_t_5); __pyx_t_5 = 0;
-            if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 466, __pyx_L1_error)
+            if (unlikely(!__pyx_t_8)) __PYX_ERR(0, 478, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_8);
           }
           __pyx_t_10 = 0;
@@ -11896,12 +11966,12 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
             __pyx_t_4 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_set_multipart_content_type, __pyx_callargs+__pyx_t_10, (2-__pyx_t_10) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
             __Pyx_XDECREF(__pyx_t_6); __pyx_t_6 = 0;
             __Pyx_DECREF(__pyx_t_8); __pyx_t_8 = 0;
-            if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 465, __pyx_L1_error)
+            if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 477, __pyx_L1_error)
             __Pyx_GOTREF(__pyx_t_4);
           }
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-          /* "streaming_form_data/_parser.pyx":464
+          /* "streaming_form_data/_parser.pyx":476
  * 
  *                 elif 'content-type' in message:
  *                     if self.active_part:             # <<<<<<<<<<<<<<
@@ -11910,7 +11980,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         }
 
-        /* "streaming_form_data/_parser.pyx":463
+        /* "streaming_form_data/_parser.pyx":475
  *                         return ACT_PART_START
  * 
  *                 elif 'content-type' in message:             # <<<<<<<<<<<<<<
@@ -11920,7 +11990,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       }
       __pyx_L13:;
 
-      /* "streaming_form_data/_parser.pyx":469
+      /* "streaming_form_data/_parser.pyx":481
  *                         )
  * 
  *                 buffer_start = idx + 1             # <<<<<<<<<<<<<<
@@ -11929,7 +11999,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       __pyx_v_buffer_start = (__pyx_v_idx + 1);
 
-      /* "streaming_form_data/_parser.pyx":471
+      /* "streaming_form_data/_parser.pyx":483
  *                 buffer_start = idx + 1
  * 
  *                 self.state = ParserState.PS_ENDED_HEADER             # <<<<<<<<<<<<<<
@@ -11938,8 +12008,8 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_ENDED_HEADER;
 
-      /* "streaming_form_data/_parser.pyx":421
- *                     self.state = ParserState.PS_ENDING_HEADER
+      /* "streaming_form_data/_parser.pyx":433
+ *                     return ACT_ERROR
  * 
  *             elif self.state == ParserState.PS_ENDING_HEADER:             # <<<<<<<<<<<<<<
  *                 if byte != c_lf:
@@ -11948,7 +12018,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       break;
       case __pyx_e_19streaming_form_data_7_parser_PS_ENDED_HEADER:
 
-      /* "streaming_form_data/_parser.pyx":473
+      /* "streaming_form_data/_parser.pyx":485
  *                 self.state = ParserState.PS_ENDED_HEADER
  *             elif self.state == ParserState.PS_ENDED_HEADER:
  *                 if byte == c_cr:             # <<<<<<<<<<<<<<
@@ -11958,7 +12028,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_t_12 = (__pyx_v_byte == __pyx_v_19streaming_form_data_7_parser_c_cr);
       if (__pyx_t_12) {
 
-        /* "streaming_form_data/_parser.pyx":474
+        /* "streaming_form_data/_parser.pyx":486
  *             elif self.state == ParserState.PS_ENDED_HEADER:
  *                 if byte == c_cr:
  *                     self.state = ParserState.PS_ENDING_ALL_HEADERS             # <<<<<<<<<<<<<<
@@ -11967,7 +12037,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_ENDING_ALL_HEADERS;
 
-        /* "streaming_form_data/_parser.pyx":473
+        /* "streaming_form_data/_parser.pyx":485
  *                 self.state = ParserState.PS_ENDED_HEADER
  *             elif self.state == ParserState.PS_ENDED_HEADER:
  *                 if byte == c_cr:             # <<<<<<<<<<<<<<
@@ -11977,7 +12047,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         goto __pyx_L19;
       }
 
-      /* "streaming_form_data/_parser.pyx":476
+      /* "streaming_form_data/_parser.pyx":488
  *                     self.state = ParserState.PS_ENDING_ALL_HEADERS
  *                 else:
  *                     self.state = ParserState.PS_READING_HEADER             # <<<<<<<<<<<<<<
@@ -11989,7 +12059,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       }
       __pyx_L19:;
 
-      /* "streaming_form_data/_parser.pyx":472
+      /* "streaming_form_data/_parser.pyx":484
  * 
  *                 self.state = ParserState.PS_ENDED_HEADER
  *             elif self.state == ParserState.PS_ENDED_HEADER:             # <<<<<<<<<<<<<<
@@ -11999,7 +12069,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       break;
       case __pyx_e_19streaming_form_data_7_parser_PS_ENDING_ALL_HEADERS:
 
-      /* "streaming_form_data/_parser.pyx":479
+      /* "streaming_form_data/_parser.pyx":491
  * 
  *             elif self.state == ParserState.PS_ENDING_ALL_HEADERS:
  *                 if byte != c_lf:             # <<<<<<<<<<<<<<
@@ -12009,18 +12079,18 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_t_12 = (__pyx_v_byte != __pyx_v_19streaming_form_data_7_parser_c_lf);
       if (__pyx_t_12) {
 
-        /* "streaming_form_data/_parser.pyx":480
+        /* "streaming_form_data/_parser.pyx":492
  *             elif self.state == ParserState.PS_ENDING_ALL_HEADERS:
  *                 if byte != c_lf:
  *                     self.mark_error()             # <<<<<<<<<<<<<<
  *                     self._error_code = ErrorGroup.PartHeaders + 2
  *                     index_ptr[0] = idx + 1
 */
-        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 480, __pyx_L1_error)
+        __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 492, __pyx_L1_error)
         __Pyx_GOTREF(__pyx_t_4);
         __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-        /* "streaming_form_data/_parser.pyx":481
+        /* "streaming_form_data/_parser.pyx":493
  *                 if byte != c_lf:
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.PartHeaders + 2             # <<<<<<<<<<<<<<
@@ -12029,7 +12099,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_PartHeaders + 2);
 
-        /* "streaming_form_data/_parser.pyx":482
+        /* "streaming_form_data/_parser.pyx":494
  *                     self.mark_error()
  *                     self._error_code = ErrorGroup.PartHeaders + 2
  *                     index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -12038,7 +12108,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-        /* "streaming_form_data/_parser.pyx":483
+        /* "streaming_form_data/_parser.pyx":495
  *                     self._error_code = ErrorGroup.PartHeaders + 2
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -12047,7 +12117,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-        /* "streaming_form_data/_parser.pyx":484
+        /* "streaming_form_data/_parser.pyx":496
  *                     index_ptr[0] = idx + 1
  *                     buffer_start_ptr[0] = buffer_start
  *                     return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -12057,7 +12127,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_ERROR;
         goto __pyx_L0;
 
-        /* "streaming_form_data/_parser.pyx":479
+        /* "streaming_form_data/_parser.pyx":491
  * 
  *             elif self.state == ParserState.PS_ENDING_ALL_HEADERS:
  *                 if byte != c_lf:             # <<<<<<<<<<<<<<
@@ -12066,7 +12136,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":486
+      /* "streaming_form_data/_parser.pyx":498
  *                     return ACT_ERROR
  * 
  *                 buffer_start = idx + 1             # <<<<<<<<<<<<<<
@@ -12075,7 +12145,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       __pyx_v_buffer_start = (__pyx_v_idx + 1);
 
-      /* "streaming_form_data/_parser.pyx":487
+      /* "streaming_form_data/_parser.pyx":499
  * 
  *                 buffer_start = idx + 1
  *                 self.state = ParserState.PS_READING_BODY             # <<<<<<<<<<<<<<
@@ -12084,7 +12154,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_READING_BODY;
 
-      /* "streaming_form_data/_parser.pyx":478
+      /* "streaming_form_data/_parser.pyx":490
  *                     self.state = ParserState.PS_READING_HEADER
  * 
  *             elif self.state == ParserState.PS_ENDING_ALL_HEADERS:             # <<<<<<<<<<<<<<
@@ -12094,39 +12164,39 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       break;
       case __pyx_e_19streaming_form_data_7_parser_PS_READING_BODY:
 
-      /* "streaming_form_data/_parser.pyx":490
+      /* "streaming_form_data/_parser.pyx":502
  * 
  *             elif self.state == ParserState.PS_READING_BODY:
  *                 self.delimiter_finder.feed(byte)             # <<<<<<<<<<<<<<
  *                 self.ender_finder.feed(byte)
  * 
 */
-      __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->feed(__pyx_v_self->delimiter_finder, __pyx_v_byte, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 490, __pyx_L1_error)
+      __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->feed(__pyx_v_self->delimiter_finder, __pyx_v_byte, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 502, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "streaming_form_data/_parser.pyx":491
+      /* "streaming_form_data/_parser.pyx":503
  *             elif self.state == ParserState.PS_READING_BODY:
  *                 self.delimiter_finder.feed(byte)
  *                 self.ender_finder.feed(byte)             # <<<<<<<<<<<<<<
  * 
  *                 if self.delimiter_finder.found():
 */
-      __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->feed(__pyx_v_self->ender_finder, __pyx_v_byte, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 491, __pyx_L1_error)
+      __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->feed(__pyx_v_self->ender_finder, __pyx_v_byte, 0); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 503, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
       __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-      /* "streaming_form_data/_parser.pyx":493
+      /* "streaming_form_data/_parser.pyx":505
  *                 self.ender_finder.feed(byte)
  * 
  *                 if self.delimiter_finder.found():             # <<<<<<<<<<<<<<
  *                     self.state = ParserState.PS_READING_HEADER
  * 
 */
-      __pyx_t_12 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->found(__pyx_v_self->delimiter_finder, 0); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 493, __pyx_L1_error)
+      __pyx_t_12 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->found(__pyx_v_self->delimiter_finder, 0); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 505, __pyx_L1_error)
       if (__pyx_t_12) {
 
-        /* "streaming_form_data/_parser.pyx":494
+        /* "streaming_form_data/_parser.pyx":506
  * 
  *                 if self.delimiter_finder.found():
  *                     self.state = ParserState.PS_READING_HEADER             # <<<<<<<<<<<<<<
@@ -12135,7 +12205,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_READING_HEADER;
 
-        /* "streaming_form_data/_parser.pyx":496
+        /* "streaming_form_data/_parser.pyx":508
  *                     self.state = ParserState.PS_READING_HEADER
  * 
  *                     if idx + 1 < self.delimiter_length:             # <<<<<<<<<<<<<<
@@ -12145,18 +12215,18 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         __pyx_t_12 = ((__pyx_v_idx + 1) < __pyx_v_self->delimiter_length);
         if (__pyx_t_12) {
 
-          /* "streaming_form_data/_parser.pyx":497
+          /* "streaming_form_data/_parser.pyx":509
  * 
  *                     if idx + 1 < self.delimiter_length:
  *                         self.mark_error()             # <<<<<<<<<<<<<<
  *                         self._error_code = ErrorGroup.Internal + 1
  *                         index_ptr[0] = idx + 1
 */
-          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 497, __pyx_L1_error)
+          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 509, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-          /* "streaming_form_data/_parser.pyx":498
+          /* "streaming_form_data/_parser.pyx":510
  *                     if idx + 1 < self.delimiter_length:
  *                         self.mark_error()
  *                         self._error_code = ErrorGroup.Internal + 1             # <<<<<<<<<<<<<<
@@ -12165,7 +12235,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_Internal + 1);
 
-          /* "streaming_form_data/_parser.pyx":499
+          /* "streaming_form_data/_parser.pyx":511
  *                         self.mark_error()
  *                         self._error_code = ErrorGroup.Internal + 1
  *                         index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -12174,7 +12244,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-          /* "streaming_form_data/_parser.pyx":500
+          /* "streaming_form_data/_parser.pyx":512
  *                         self._error_code = ErrorGroup.Internal + 1
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -12183,7 +12253,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-          /* "streaming_form_data/_parser.pyx":501
+          /* "streaming_form_data/_parser.pyx":513
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start
  *                         return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -12193,7 +12263,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_ERROR;
           goto __pyx_L0;
 
-          /* "streaming_form_data/_parser.pyx":496
+          /* "streaming_form_data/_parser.pyx":508
  *                     self.state = ParserState.PS_READING_HEADER
  * 
  *                     if idx + 1 < self.delimiter_length:             # <<<<<<<<<<<<<<
@@ -12202,7 +12272,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         }
 
-        /* "streaming_form_data/_parser.pyx":503
+        /* "streaming_form_data/_parser.pyx":515
  *                         return ACT_ERROR
  * 
  *                     match_start = idx + 1 - self.delimiter_length             # <<<<<<<<<<<<<<
@@ -12211,7 +12281,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_match_start = ((__pyx_v_idx + 1) - __pyx_v_self->delimiter_length);
 
-        /* "streaming_form_data/_parser.pyx":505
+        /* "streaming_form_data/_parser.pyx":517
  *                     match_start = idx + 1 - self.delimiter_length
  * 
  *                     if match_start >= buffer_start:             # <<<<<<<<<<<<<<
@@ -12221,7 +12291,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         __pyx_t_12 = (__pyx_v_match_start >= __pyx_v_buffer_start);
         if (__pyx_t_12) {
 
-          /* "streaming_form_data/_parser.pyx":506
+          /* "streaming_form_data/_parser.pyx":518
  * 
  *                     if match_start >= buffer_start:
  *                         self._emit_data = chunk[buffer_start: match_start]             # <<<<<<<<<<<<<<
@@ -12230,9 +12300,9 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           if (unlikely(__pyx_v_chunk == Py_None)) {
             PyErr_SetString(PyExc_TypeError, "'NoneType' object is not subscriptable");
-            __PYX_ERR(0, 506, __pyx_L1_error)
+            __PYX_ERR(0, 518, __pyx_L1_error)
           }
-          __pyx_t_4 = PySequence_GetSlice(__pyx_v_chunk, __pyx_v_buffer_start, __pyx_v_match_start); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 506, __pyx_L1_error)
+          __pyx_t_4 = PySequence_GetSlice(__pyx_v_chunk, __pyx_v_buffer_start, __pyx_v_match_start); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 518, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
           __Pyx_GIVEREF(__pyx_t_4);
           __Pyx_GOTREF(__pyx_v_self->_emit_data);
@@ -12240,18 +12310,18 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           __pyx_v_self->_emit_data = ((PyObject*)__pyx_t_4);
           __pyx_t_4 = 0;
 
-          /* "streaming_form_data/_parser.pyx":507
+          /* "streaming_form_data/_parser.pyx":519
  *                     if match_start >= buffer_start:
  *                         self._emit_data = chunk[buffer_start: match_start]
  *                         self.delimiter_finder.reset()             # <<<<<<<<<<<<<<
  *                         buffer_start = idx + 1
  *                         index_ptr[0] = idx + 1
 */
-          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->reset(__pyx_v_self->delimiter_finder); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 507, __pyx_L1_error)
+          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->reset(__pyx_v_self->delimiter_finder); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 519, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-          /* "streaming_form_data/_parser.pyx":508
+          /* "streaming_form_data/_parser.pyx":520
  *                         self._emit_data = chunk[buffer_start: match_start]
  *                         self.delimiter_finder.reset()
  *                         buffer_start = idx + 1             # <<<<<<<<<<<<<<
@@ -12260,7 +12330,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_buffer_start = (__pyx_v_idx + 1);
 
-          /* "streaming_form_data/_parser.pyx":509
+          /* "streaming_form_data/_parser.pyx":521
  *                         self.delimiter_finder.reset()
  *                         buffer_start = idx + 1
  *                         index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -12269,7 +12339,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-          /* "streaming_form_data/_parser.pyx":510
+          /* "streaming_form_data/_parser.pyx":522
  *                         buffer_start = idx + 1
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -12278,7 +12348,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-          /* "streaming_form_data/_parser.pyx":511
+          /* "streaming_form_data/_parser.pyx":523
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start
  *                         self._pending_finish = True             # <<<<<<<<<<<<<<
@@ -12287,7 +12357,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_self->_pending_finish = 1;
 
-          /* "streaming_form_data/_parser.pyx":512
+          /* "streaming_form_data/_parser.pyx":524
  *                         buffer_start_ptr[0] = buffer_start
  *                         self._pending_finish = True
  *                         return ACT_EMIT_BODY             # <<<<<<<<<<<<<<
@@ -12297,7 +12367,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_EMIT_BODY;
           goto __pyx_L0;
 
-          /* "streaming_form_data/_parser.pyx":505
+          /* "streaming_form_data/_parser.pyx":517
  *                     match_start = idx + 1 - self.delimiter_length
  * 
  *                     if match_start >= buffer_start:             # <<<<<<<<<<<<<<
@@ -12306,7 +12376,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         }
 
-        /* "streaming_form_data/_parser.pyx":514
+        /* "streaming_form_data/_parser.pyx":526
  *                         return ACT_EMIT_BODY
  *                     else:
  *                         self.delimiter_finder.reset()             # <<<<<<<<<<<<<<
@@ -12314,11 +12384,11 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
  *                         self._pending_finish = True
 */
         /*else*/ {
-          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->reset(__pyx_v_self->delimiter_finder); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 514, __pyx_L1_error)
+          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->reset(__pyx_v_self->delimiter_finder); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 526, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-          /* "streaming_form_data/_parser.pyx":515
+          /* "streaming_form_data/_parser.pyx":527
  *                     else:
  *                         self.delimiter_finder.reset()
  *                         buffer_start = idx + 1             # <<<<<<<<<<<<<<
@@ -12327,7 +12397,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_buffer_start = (__pyx_v_idx + 1);
 
-          /* "streaming_form_data/_parser.pyx":516
+          /* "streaming_form_data/_parser.pyx":528
  *                         self.delimiter_finder.reset()
  *                         buffer_start = idx + 1
  *                         self._pending_finish = True             # <<<<<<<<<<<<<<
@@ -12336,7 +12406,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_self->_pending_finish = 1;
 
-          /* "streaming_form_data/_parser.pyx":517
+          /* "streaming_form_data/_parser.pyx":529
  *                         buffer_start = idx + 1
  *                         self._pending_finish = True
  *                         index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -12345,7 +12415,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-          /* "streaming_form_data/_parser.pyx":518
+          /* "streaming_form_data/_parser.pyx":530
  *                         self._pending_finish = True
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -12354,7 +12424,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-          /* "streaming_form_data/_parser.pyx":519
+          /* "streaming_form_data/_parser.pyx":531
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start
  *                         return ACT_PART_END             # <<<<<<<<<<<<<<
@@ -12365,7 +12435,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           goto __pyx_L0;
         }
 
-        /* "streaming_form_data/_parser.pyx":493
+        /* "streaming_form_data/_parser.pyx":505
  *                 self.ender_finder.feed(byte)
  * 
  *                 if self.delimiter_finder.found():             # <<<<<<<<<<<<<<
@@ -12374,17 +12444,17 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":521
+      /* "streaming_form_data/_parser.pyx":533
  *                         return ACT_PART_END
  * 
  *                 elif self.ender_finder.found():             # <<<<<<<<<<<<<<
  *                     self.state = ParserState.PS_END
  * 
 */
-      __pyx_t_12 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->found(__pyx_v_self->ender_finder, 0); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 521, __pyx_L1_error)
+      __pyx_t_12 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->found(__pyx_v_self->ender_finder, 0); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 533, __pyx_L1_error)
       if (__pyx_t_12) {
 
-        /* "streaming_form_data/_parser.pyx":522
+        /* "streaming_form_data/_parser.pyx":534
  * 
  *                 elif self.ender_finder.found():
  *                     self.state = ParserState.PS_END             # <<<<<<<<<<<<<<
@@ -12393,7 +12463,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_END;
 
-        /* "streaming_form_data/_parser.pyx":524
+        /* "streaming_form_data/_parser.pyx":536
  *                     self.state = ParserState.PS_END
  * 
  *                     if idx + 1 < self.ender_length:             # <<<<<<<<<<<<<<
@@ -12403,18 +12473,18 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         __pyx_t_12 = ((__pyx_v_idx + 1) < __pyx_v_self->ender_length);
         if (__pyx_t_12) {
 
-          /* "streaming_form_data/_parser.pyx":525
+          /* "streaming_form_data/_parser.pyx":537
  * 
  *                     if idx + 1 < self.ender_length:
  *                         self.mark_error()             # <<<<<<<<<<<<<<
  *                         self._error_code = ErrorGroup.Internal + 3
  *                         index_ptr[0] = idx + 1
 */
-          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 525, __pyx_L1_error)
+          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 537, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-          /* "streaming_form_data/_parser.pyx":526
+          /* "streaming_form_data/_parser.pyx":538
  *                     if idx + 1 < self.ender_length:
  *                         self.mark_error()
  *                         self._error_code = ErrorGroup.Internal + 3             # <<<<<<<<<<<<<<
@@ -12423,7 +12493,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_Internal + 3);
 
-          /* "streaming_form_data/_parser.pyx":527
+          /* "streaming_form_data/_parser.pyx":539
  *                         self.mark_error()
  *                         self._error_code = ErrorGroup.Internal + 3
  *                         index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -12432,7 +12502,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-          /* "streaming_form_data/_parser.pyx":528
+          /* "streaming_form_data/_parser.pyx":540
  *                         self._error_code = ErrorGroup.Internal + 3
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -12441,7 +12511,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-          /* "streaming_form_data/_parser.pyx":529
+          /* "streaming_form_data/_parser.pyx":541
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start
  *                         return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -12451,7 +12521,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_ERROR;
           goto __pyx_L0;
 
-          /* "streaming_form_data/_parser.pyx":524
+          /* "streaming_form_data/_parser.pyx":536
  *                     self.state = ParserState.PS_END
  * 
  *                     if idx + 1 < self.ender_length:             # <<<<<<<<<<<<<<
@@ -12460,7 +12530,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         }
 
-        /* "streaming_form_data/_parser.pyx":531
+        /* "streaming_form_data/_parser.pyx":543
  *                         return ACT_ERROR
  * 
  *                     match_start = idx + 1 - self.ender_length             # <<<<<<<<<<<<<<
@@ -12469,7 +12539,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         __pyx_v_match_start = ((__pyx_v_idx + 1) - __pyx_v_self->ender_length);
 
-        /* "streaming_form_data/_parser.pyx":533
+        /* "streaming_form_data/_parser.pyx":545
  *                     match_start = idx + 1 - self.ender_length
  * 
  *                     if match_start >= buffer_start:             # <<<<<<<<<<<<<<
@@ -12479,7 +12549,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         __pyx_t_12 = (__pyx_v_match_start >= __pyx_v_buffer_start);
         if (__pyx_t_12) {
 
-          /* "streaming_form_data/_parser.pyx":534
+          /* "streaming_form_data/_parser.pyx":546
  * 
  *                     if match_start >= buffer_start:
  *                         self._emit_data = chunk[buffer_start: match_start]             # <<<<<<<<<<<<<<
@@ -12488,9 +12558,9 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           if (unlikely(__pyx_v_chunk == Py_None)) {
             PyErr_SetString(PyExc_TypeError, "'NoneType' object is not subscriptable");
-            __PYX_ERR(0, 534, __pyx_L1_error)
+            __PYX_ERR(0, 546, __pyx_L1_error)
           }
-          __pyx_t_4 = PySequence_GetSlice(__pyx_v_chunk, __pyx_v_buffer_start, __pyx_v_match_start); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 534, __pyx_L1_error)
+          __pyx_t_4 = PySequence_GetSlice(__pyx_v_chunk, __pyx_v_buffer_start, __pyx_v_match_start); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 546, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
           __Pyx_GIVEREF(__pyx_t_4);
           __Pyx_GOTREF(__pyx_v_self->_emit_data);
@@ -12498,18 +12568,18 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           __pyx_v_self->_emit_data = ((PyObject*)__pyx_t_4);
           __pyx_t_4 = 0;
 
-          /* "streaming_form_data/_parser.pyx":535
+          /* "streaming_form_data/_parser.pyx":547
  *                     if match_start >= buffer_start:
  *                         self._emit_data = chunk[buffer_start: match_start]
  *                         self.ender_finder.reset()             # <<<<<<<<<<<<<<
  *                         buffer_start = idx + 1
  *                         index_ptr[0] = idx + 1
 */
-          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->reset(__pyx_v_self->ender_finder); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 535, __pyx_L1_error)
+          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->reset(__pyx_v_self->ender_finder); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 547, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-          /* "streaming_form_data/_parser.pyx":536
+          /* "streaming_form_data/_parser.pyx":548
  *                         self._emit_data = chunk[buffer_start: match_start]
  *                         self.ender_finder.reset()
  *                         buffer_start = idx + 1             # <<<<<<<<<<<<<<
@@ -12518,7 +12588,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_buffer_start = (__pyx_v_idx + 1);
 
-          /* "streaming_form_data/_parser.pyx":537
+          /* "streaming_form_data/_parser.pyx":549
  *                         self.ender_finder.reset()
  *                         buffer_start = idx + 1
  *                         index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -12527,7 +12597,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-          /* "streaming_form_data/_parser.pyx":538
+          /* "streaming_form_data/_parser.pyx":550
  *                         buffer_start = idx + 1
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -12536,7 +12606,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-          /* "streaming_form_data/_parser.pyx":539
+          /* "streaming_form_data/_parser.pyx":551
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start
  *                         self._pending_finish = True             # <<<<<<<<<<<<<<
@@ -12545,7 +12615,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_self->_pending_finish = 1;
 
-          /* "streaming_form_data/_parser.pyx":540
+          /* "streaming_form_data/_parser.pyx":552
  *                         buffer_start_ptr[0] = buffer_start
  *                         self._pending_finish = True
  *                         return ACT_EMIT_BODY             # <<<<<<<<<<<<<<
@@ -12555,7 +12625,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_EMIT_BODY;
           goto __pyx_L0;
 
-          /* "streaming_form_data/_parser.pyx":533
+          /* "streaming_form_data/_parser.pyx":545
  *                     match_start = idx + 1 - self.ender_length
  * 
  *                     if match_start >= buffer_start:             # <<<<<<<<<<<<<<
@@ -12564,7 +12634,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
         }
 
-        /* "streaming_form_data/_parser.pyx":542
+        /* "streaming_form_data/_parser.pyx":554
  *                         return ACT_EMIT_BODY
  *                     else:
  *                         self.ender_finder.reset()             # <<<<<<<<<<<<<<
@@ -12572,11 +12642,11 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
  *                         self._pending_finish = True
 */
         /*else*/ {
-          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->reset(__pyx_v_self->ender_finder); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 542, __pyx_L1_error)
+          __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->reset(__pyx_v_self->ender_finder); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 554, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_4);
           __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-          /* "streaming_form_data/_parser.pyx":543
+          /* "streaming_form_data/_parser.pyx":555
  *                     else:
  *                         self.ender_finder.reset()
  *                         buffer_start = idx + 1             # <<<<<<<<<<<<<<
@@ -12585,7 +12655,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_buffer_start = (__pyx_v_idx + 1);
 
-          /* "streaming_form_data/_parser.pyx":544
+          /* "streaming_form_data/_parser.pyx":556
  *                         self.ender_finder.reset()
  *                         buffer_start = idx + 1
  *                         self._pending_finish = True             # <<<<<<<<<<<<<<
@@ -12594,7 +12664,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_self->_pending_finish = 1;
 
-          /* "streaming_form_data/_parser.pyx":545
+          /* "streaming_form_data/_parser.pyx":557
  *                         buffer_start = idx + 1
  *                         self._pending_finish = True
  *                         index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -12603,7 +12673,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-          /* "streaming_form_data/_parser.pyx":546
+          /* "streaming_form_data/_parser.pyx":558
  *                         self._pending_finish = True
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -12612,7 +12682,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-          /* "streaming_form_data/_parser.pyx":547
+          /* "streaming_form_data/_parser.pyx":559
  *                         index_ptr[0] = idx + 1
  *                         buffer_start_ptr[0] = buffer_start
  *                         return ACT_PART_END             # <<<<<<<<<<<<<<
@@ -12623,7 +12693,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
           goto __pyx_L0;
         }
 
-        /* "streaming_form_data/_parser.pyx":521
+        /* "streaming_form_data/_parser.pyx":533
  *                         return ACT_PART_END
  * 
  *                 elif self.ender_finder.found():             # <<<<<<<<<<<<<<
@@ -12632,7 +12702,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       }
 
-      /* "streaming_form_data/_parser.pyx":555
+      /* "streaming_form_data/_parser.pyx":567
  *                     # middle of a potential delimiter.
  * 
  *                     if self.delimiter_finder.inactive():             # <<<<<<<<<<<<<<
@@ -12640,20 +12710,20 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
  *                             chunk_ptr, idx + 1, chunk_len - 1
 */
       /*else*/ {
-        __pyx_t_12 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->inactive(__pyx_v_self->delimiter_finder, 0); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 555, __pyx_L1_error)
+        __pyx_t_12 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->inactive(__pyx_v_self->delimiter_finder, 0); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 567, __pyx_L1_error)
         if (__pyx_t_12) {
 
-          /* "streaming_form_data/_parser.pyx":556
+          /* "streaming_form_data/_parser.pyx":568
  * 
  *                     if self.delimiter_finder.inactive():
  *                         skip_count = self.rewind_fast_forward(             # <<<<<<<<<<<<<<
  *                             chunk_ptr, idx + 1, chunk_len - 1
  *                         )
 */
-          __pyx_t_10 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->rewind_fast_forward(__pyx_v_self, __pyx_v_chunk_ptr, (__pyx_v_idx + 1), (__pyx_v_chunk_len - 1)); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 556, __pyx_L1_error)
+          __pyx_t_10 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->rewind_fast_forward(__pyx_v_self, __pyx_v_chunk_ptr, (__pyx_v_idx + 1), (__pyx_v_chunk_len - 1)); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 568, __pyx_L1_error)
           __pyx_v_skip_count = __pyx_t_10;
 
-          /* "streaming_form_data/_parser.pyx":559
+          /* "streaming_form_data/_parser.pyx":571
  *                             chunk_ptr, idx + 1, chunk_len - 1
  *                         )
  *                         idx += skip_count             # <<<<<<<<<<<<<<
@@ -12662,7 +12732,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
           __pyx_v_idx = (__pyx_v_idx + __pyx_v_skip_count);
 
-          /* "streaming_form_data/_parser.pyx":555
+          /* "streaming_form_data/_parser.pyx":567
  *                     # middle of a potential delimiter.
  * 
  *                     if self.delimiter_finder.inactive():             # <<<<<<<<<<<<<<
@@ -12672,7 +12742,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
         }
       }
 
-      /* "streaming_form_data/_parser.pyx":489
+      /* "streaming_form_data/_parser.pyx":501
  *                 self.state = ParserState.PS_READING_BODY
  * 
  *             elif self.state == ParserState.PS_READING_BODY:             # <<<<<<<<<<<<<<
@@ -12683,7 +12753,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       default: break;
     }
 
-    /* "streaming_form_data/_parser.pyx":561
+    /* "streaming_form_data/_parser.pyx":573
  *                         idx += skip_count
  * 
  *             if self._pending_finish:             # <<<<<<<<<<<<<<
@@ -12692,7 +12762,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     if (__pyx_v_self->_pending_finish) {
 
-      /* "streaming_form_data/_parser.pyx":562
+      /* "streaming_form_data/_parser.pyx":574
  * 
  *             if self._pending_finish:
  *                  self._pending_finish = False             # <<<<<<<<<<<<<<
@@ -12701,7 +12771,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       __pyx_v_self->_pending_finish = 0;
 
-      /* "streaming_form_data/_parser.pyx":563
+      /* "streaming_form_data/_parser.pyx":575
  *             if self._pending_finish:
  *                  self._pending_finish = False
  *                  index_ptr[0] = idx             # <<<<<<<<<<<<<<
@@ -12710,7 +12780,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       (__pyx_v_index_ptr[0]) = __pyx_v_idx;
 
-      /* "streaming_form_data/_parser.pyx":564
+      /* "streaming_form_data/_parser.pyx":576
  *                  self._pending_finish = False
  *                  index_ptr[0] = idx
  *                  buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -12719,7 +12789,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-      /* "streaming_form_data/_parser.pyx":565
+      /* "streaming_form_data/_parser.pyx":577
  *                  index_ptr[0] = idx
  *                  buffer_start_ptr[0] = buffer_start
  *                  return ACT_PART_END             # <<<<<<<<<<<<<<
@@ -12729,7 +12799,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_PART_END;
       goto __pyx_L0;
 
-      /* "streaming_form_data/_parser.pyx":561
+      /* "streaming_form_data/_parser.pyx":573
  *                         idx += skip_count
  * 
  *             if self._pending_finish:             # <<<<<<<<<<<<<<
@@ -12738,7 +12808,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     }
 
-    /* "streaming_form_data/_parser.pyx":567
+    /* "streaming_form_data/_parser.pyx":579
  *                  return ACT_PART_END
  * 
  *             elif self.state == ParserState.PS_END:             # <<<<<<<<<<<<<<
@@ -12748,7 +12818,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
     __pyx_t_12 = (__pyx_v_self->state == __pyx_e_19streaming_form_data_7_parser_PS_END);
     if (__pyx_t_12) {
 
-      /* "streaming_form_data/_parser.pyx":568
+      /* "streaming_form_data/_parser.pyx":580
  * 
  *             elif self.state == ParserState.PS_END:
  *                 index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -12757,7 +12827,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-      /* "streaming_form_data/_parser.pyx":569
+      /* "streaming_form_data/_parser.pyx":581
  *             elif self.state == ParserState.PS_END:
  *                 index_ptr[0] = idx + 1
  *                 buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -12766,7 +12836,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-      /* "streaming_form_data/_parser.pyx":570
+      /* "streaming_form_data/_parser.pyx":582
  *                 index_ptr[0] = idx + 1
  *                 buffer_start_ptr[0] = buffer_start
  *                 return ACT_DONE             # <<<<<<<<<<<<<<
@@ -12776,7 +12846,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_DONE;
       goto __pyx_L0;
 
-      /* "streaming_form_data/_parser.pyx":567
+      /* "streaming_form_data/_parser.pyx":579
  *                  return ACT_PART_END
  * 
  *             elif self.state == ParserState.PS_END:             # <<<<<<<<<<<<<<
@@ -12785,7 +12855,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     }
 
-    /* "streaming_form_data/_parser.pyx":572
+    /* "streaming_form_data/_parser.pyx":584
  *                 return ACT_DONE
  * 
  *             elif self.state == ParserState.PS_ERROR:             # <<<<<<<<<<<<<<
@@ -12795,7 +12865,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
     __pyx_t_12 = (__pyx_v_self->state == __pyx_e_19streaming_form_data_7_parser_PS_ERROR);
     if (__pyx_t_12) {
 
-      /* "streaming_form_data/_parser.pyx":573
+      /* "streaming_form_data/_parser.pyx":585
  * 
  *             elif self.state == ParserState.PS_ERROR:
  *                 self._error_code = ErrorGroup.Internal + 5             # <<<<<<<<<<<<<<
@@ -12804,7 +12874,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_Internal + 5);
 
-      /* "streaming_form_data/_parser.pyx":574
+      /* "streaming_form_data/_parser.pyx":586
  *             elif self.state == ParserState.PS_ERROR:
  *                 self._error_code = ErrorGroup.Internal + 5
  *                 index_ptr[0] = idx + 1             # <<<<<<<<<<<<<<
@@ -12813,7 +12883,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       (__pyx_v_index_ptr[0]) = (__pyx_v_idx + 1);
 
-      /* "streaming_form_data/_parser.pyx":575
+      /* "streaming_form_data/_parser.pyx":587
  *                 self._error_code = ErrorGroup.Internal + 5
  *                 index_ptr[0] = idx + 1
  *                 buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -12822,7 +12892,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-      /* "streaming_form_data/_parser.pyx":576
+      /* "streaming_form_data/_parser.pyx":588
  *                 index_ptr[0] = idx + 1
  *                 buffer_start_ptr[0] = buffer_start
  *                 return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -12832,7 +12902,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_ERROR;
       goto __pyx_L0;
 
-      /* "streaming_form_data/_parser.pyx":572
+      /* "streaming_form_data/_parser.pyx":584
  *                 return ACT_DONE
  * 
  *             elif self.state == ParserState.PS_ERROR:             # <<<<<<<<<<<<<<
@@ -12841,7 +12911,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     }
 
-    /* "streaming_form_data/_parser.pyx":578
+    /* "streaming_form_data/_parser.pyx":590
  *                 return ACT_ERROR
  * 
  *             idx += 1             # <<<<<<<<<<<<<<
@@ -12851,7 +12921,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
     __pyx_v_idx = (__pyx_v_idx + 1);
   }
 
-  /* "streaming_form_data/_parser.pyx":580
+  /* "streaming_form_data/_parser.pyx":592
  *             idx += 1
  * 
  *         if idx != chunk_len:             # <<<<<<<<<<<<<<
@@ -12861,18 +12931,18 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
   __pyx_t_12 = (__pyx_v_idx != __pyx_v_chunk_len);
   if (__pyx_t_12) {
 
-    /* "streaming_form_data/_parser.pyx":581
+    /* "streaming_form_data/_parser.pyx":593
  * 
  *         if idx != chunk_len:
  *             self.mark_error()             # <<<<<<<<<<<<<<
  *             self._error_code = ErrorGroup.Internal + 6
  *             index_ptr[0] = idx
 */
-    __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 581, __pyx_L1_error)
+    __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 593, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-    /* "streaming_form_data/_parser.pyx":582
+    /* "streaming_form_data/_parser.pyx":594
  *         if idx != chunk_len:
  *             self.mark_error()
  *             self._error_code = ErrorGroup.Internal + 6             # <<<<<<<<<<<<<<
@@ -12881,7 +12951,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_Internal + 6);
 
-    /* "streaming_form_data/_parser.pyx":583
+    /* "streaming_form_data/_parser.pyx":595
  *             self.mark_error()
  *             self._error_code = ErrorGroup.Internal + 6
  *             index_ptr[0] = idx             # <<<<<<<<<<<<<<
@@ -12890,7 +12960,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     (__pyx_v_index_ptr[0]) = __pyx_v_idx;
 
-    /* "streaming_form_data/_parser.pyx":584
+    /* "streaming_form_data/_parser.pyx":596
  *             self._error_code = ErrorGroup.Internal + 6
  *             index_ptr[0] = idx
  *             buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -12899,7 +12969,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-    /* "streaming_form_data/_parser.pyx":585
+    /* "streaming_form_data/_parser.pyx":597
  *             index_ptr[0] = idx
  *             buffer_start_ptr[0] = buffer_start
  *             return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -12909,7 +12979,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
     __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_ERROR;
     goto __pyx_L0;
 
-    /* "streaming_form_data/_parser.pyx":580
+    /* "streaming_form_data/_parser.pyx":592
  *             idx += 1
  * 
  *         if idx != chunk_len:             # <<<<<<<<<<<<<<
@@ -12918,7 +12988,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
   }
 
-  /* "streaming_form_data/_parser.pyx":587
+  /* "streaming_form_data/_parser.pyx":599
  *             return ACT_ERROR
  * 
  *         if buffer_start > chunk_len:             # <<<<<<<<<<<<<<
@@ -12928,18 +12998,18 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
   __pyx_t_12 = (__pyx_v_buffer_start > __pyx_v_chunk_len);
   if (__pyx_t_12) {
 
-    /* "streaming_form_data/_parser.pyx":588
+    /* "streaming_form_data/_parser.pyx":600
  * 
  *         if buffer_start > chunk_len:
  *             self.mark_error()             # <<<<<<<<<<<<<<
  *             self._error_code = ErrorGroup.Internal + 7
  *             index_ptr[0] = idx
 */
-    __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 588, __pyx_L1_error)
+    __pyx_t_4 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser__Parser *)__pyx_v_self->__pyx_vtab)->mark_error(__pyx_v_self); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 600, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
     __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-    /* "streaming_form_data/_parser.pyx":589
+    /* "streaming_form_data/_parser.pyx":601
  *         if buffer_start > chunk_len:
  *             self.mark_error()
  *             self._error_code = ErrorGroup.Internal + 7             # <<<<<<<<<<<<<<
@@ -12948,7 +13018,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     __pyx_v_self->_error_code = (__pyx_e_19streaming_form_data_7_parser_Internal + 7);
 
-    /* "streaming_form_data/_parser.pyx":590
+    /* "streaming_form_data/_parser.pyx":602
  *             self.mark_error()
  *             self._error_code = ErrorGroup.Internal + 7
  *             index_ptr[0] = idx             # <<<<<<<<<<<<<<
@@ -12957,7 +13027,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     (__pyx_v_index_ptr[0]) = __pyx_v_idx;
 
-    /* "streaming_form_data/_parser.pyx":591
+    /* "streaming_form_data/_parser.pyx":603
  *             self._error_code = ErrorGroup.Internal + 7
  *             index_ptr[0] = idx
  *             buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -12966,7 +13036,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-    /* "streaming_form_data/_parser.pyx":592
+    /* "streaming_form_data/_parser.pyx":604
  *             index_ptr[0] = idx
  *             buffer_start_ptr[0] = buffer_start
  *             return ACT_ERROR             # <<<<<<<<<<<<<<
@@ -12976,7 +13046,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
     __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_ERROR;
     goto __pyx_L0;
 
-    /* "streaming_form_data/_parser.pyx":587
+    /* "streaming_form_data/_parser.pyx":599
  *             return ACT_ERROR
  * 
  *         if buffer_start > chunk_len:             # <<<<<<<<<<<<<<
@@ -12985,7 +13055,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
   }
 
-  /* "streaming_form_data/_parser.pyx":594
+  /* "streaming_form_data/_parser.pyx":606
  *             return ACT_ERROR
  * 
  *         if self.state == ParserState.PS_READING_BODY:             # <<<<<<<<<<<<<<
@@ -12995,25 +13065,25 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
   __pyx_t_12 = (__pyx_v_self->state == __pyx_e_19streaming_form_data_7_parser_PS_READING_BODY);
   if (__pyx_t_12) {
 
-    /* "streaming_form_data/_parser.pyx":597
+    /* "streaming_form_data/_parser.pyx":609
  *             matched_length = max(
  *                 self.delimiter_finder.matched_length(),
  *                 self.ender_finder.matched_length()             # <<<<<<<<<<<<<<
  *             )
  *             match_start = idx - matched_length
 */
-    __pyx_t_10 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->matched_length(__pyx_v_self->ender_finder); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 597, __pyx_L1_error)
+    __pyx_t_10 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->matched_length(__pyx_v_self->ender_finder); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 609, __pyx_L1_error)
 
-    /* "streaming_form_data/_parser.pyx":596
+    /* "streaming_form_data/_parser.pyx":608
  *         if self.state == ParserState.PS_READING_BODY:
  *             matched_length = max(
  *                 self.delimiter_finder.matched_length(),             # <<<<<<<<<<<<<<
  *                 self.ender_finder.matched_length()
  *             )
 */
-    __pyx_t_14 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->matched_length(__pyx_v_self->delimiter_finder); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 596, __pyx_L1_error)
+    __pyx_t_14 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->matched_length(__pyx_v_self->delimiter_finder); if (unlikely(PyErr_Occurred())) __PYX_ERR(0, 608, __pyx_L1_error)
 
-    /* "streaming_form_data/_parser.pyx":597
+    /* "streaming_form_data/_parser.pyx":609
  *             matched_length = max(
  *                 self.delimiter_finder.matched_length(),
  *                 self.ender_finder.matched_length()             # <<<<<<<<<<<<<<
@@ -13028,7 +13098,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
     }
     __pyx_v_matched_length = __pyx_t_15;
 
-    /* "streaming_form_data/_parser.pyx":599
+    /* "streaming_form_data/_parser.pyx":611
  *                 self.ender_finder.matched_length()
  *             )
  *             match_start = idx - matched_length             # <<<<<<<<<<<<<<
@@ -13037,7 +13107,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     __pyx_v_match_start = (__pyx_v_idx - __pyx_v_matched_length);
 
-    /* "streaming_form_data/_parser.pyx":601
+    /* "streaming_form_data/_parser.pyx":613
  *             match_start = idx - matched_length
  * 
  *             if match_start >= buffer_start + c_min_file_body_chunk_size:             # <<<<<<<<<<<<<<
@@ -13047,7 +13117,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
     __pyx_t_12 = (__pyx_v_match_start >= (__pyx_v_buffer_start + __pyx_v_19streaming_form_data_7_parser_c_min_file_body_chunk_size));
     if (__pyx_t_12) {
 
-      /* "streaming_form_data/_parser.pyx":602
+      /* "streaming_form_data/_parser.pyx":614
  * 
  *             if match_start >= buffer_start + c_min_file_body_chunk_size:
  *                 self._emit_data = chunk[buffer_start: match_start]             # <<<<<<<<<<<<<<
@@ -13056,9 +13126,9 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       if (unlikely(__pyx_v_chunk == Py_None)) {
         PyErr_SetString(PyExc_TypeError, "'NoneType' object is not subscriptable");
-        __PYX_ERR(0, 602, __pyx_L1_error)
+        __PYX_ERR(0, 614, __pyx_L1_error)
       }
-      __pyx_t_4 = PySequence_GetSlice(__pyx_v_chunk, __pyx_v_buffer_start, __pyx_v_match_start); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 602, __pyx_L1_error)
+      __pyx_t_4 = PySequence_GetSlice(__pyx_v_chunk, __pyx_v_buffer_start, __pyx_v_match_start); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 614, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_4);
       __Pyx_GIVEREF(__pyx_t_4);
       __Pyx_GOTREF(__pyx_v_self->_emit_data);
@@ -13066,7 +13136,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_v_self->_emit_data = ((PyObject*)__pyx_t_4);
       __pyx_t_4 = 0;
 
-      /* "streaming_form_data/_parser.pyx":603
+      /* "streaming_form_data/_parser.pyx":615
  *             if match_start >= buffer_start + c_min_file_body_chunk_size:
  *                 self._emit_data = chunk[buffer_start: match_start]
  *                 buffer_start = match_start             # <<<<<<<<<<<<<<
@@ -13075,7 +13145,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       __pyx_v_buffer_start = __pyx_v_match_start;
 
-      /* "streaming_form_data/_parser.pyx":604
+      /* "streaming_form_data/_parser.pyx":616
  *                 self._emit_data = chunk[buffer_start: match_start]
  *                 buffer_start = match_start
  *                 index_ptr[0] = idx             # <<<<<<<<<<<<<<
@@ -13084,7 +13154,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       (__pyx_v_index_ptr[0]) = __pyx_v_idx;
 
-      /* "streaming_form_data/_parser.pyx":605
+      /* "streaming_form_data/_parser.pyx":617
  *                 buffer_start = match_start
  *                 index_ptr[0] = idx
  *                 buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -13093,7 +13163,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
       (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-      /* "streaming_form_data/_parser.pyx":606
+      /* "streaming_form_data/_parser.pyx":618
  *                 index_ptr[0] = idx
  *                 buffer_start_ptr[0] = buffer_start
  *                 return ACT_EMIT_BODY             # <<<<<<<<<<<<<<
@@ -13103,7 +13173,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
       __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_EMIT_BODY;
       goto __pyx_L0;
 
-      /* "streaming_form_data/_parser.pyx":601
+      /* "streaming_form_data/_parser.pyx":613
  *             match_start = idx - matched_length
  * 
  *             if match_start >= buffer_start + c_min_file_body_chunk_size:             # <<<<<<<<<<<<<<
@@ -13112,7 +13182,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     }
 
-    /* "streaming_form_data/_parser.pyx":594
+    /* "streaming_form_data/_parser.pyx":606
  *             return ACT_ERROR
  * 
  *         if self.state == ParserState.PS_READING_BODY:             # <<<<<<<<<<<<<<
@@ -13121,7 +13191,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
   }
 
-  /* "streaming_form_data/_parser.pyx":608
+  /* "streaming_form_data/_parser.pyx":620
  *                 return ACT_EMIT_BODY
  * 
  *         if idx - buffer_start > 0:             # <<<<<<<<<<<<<<
@@ -13131,7 +13201,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
   __pyx_t_12 = ((__pyx_v_idx - __pyx_v_buffer_start) > 0);
   if (__pyx_t_12) {
 
-    /* "streaming_form_data/_parser.pyx":609
+    /* "streaming_form_data/_parser.pyx":621
  * 
  *         if idx - buffer_start > 0:
  *             self._leftover_buffer = chunk[buffer_start: idx]             # <<<<<<<<<<<<<<
@@ -13140,9 +13210,9 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     if (unlikely(__pyx_v_chunk == Py_None)) {
       PyErr_SetString(PyExc_TypeError, "'NoneType' object is not subscriptable");
-      __PYX_ERR(0, 609, __pyx_L1_error)
+      __PYX_ERR(0, 621, __pyx_L1_error)
     }
-    __pyx_t_4 = PySequence_GetSlice(__pyx_v_chunk, __pyx_v_buffer_start, __pyx_v_idx); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 609, __pyx_L1_error)
+    __pyx_t_4 = PySequence_GetSlice(__pyx_v_chunk, __pyx_v_buffer_start, __pyx_v_idx); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 621, __pyx_L1_error)
     __Pyx_GOTREF(__pyx_t_4);
     __Pyx_GIVEREF(__pyx_t_4);
     __Pyx_GOTREF(__pyx_v_self->_leftover_buffer);
@@ -13150,7 +13220,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
     __pyx_v_self->_leftover_buffer = ((PyObject*)__pyx_t_4);
     __pyx_t_4 = 0;
 
-    /* "streaming_form_data/_parser.pyx":608
+    /* "streaming_form_data/_parser.pyx":620
  *                 return ACT_EMIT_BODY
  * 
  *         if idx - buffer_start > 0:             # <<<<<<<<<<<<<<
@@ -13159,7 +13229,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
   }
 
-  /* "streaming_form_data/_parser.pyx":611
+  /* "streaming_form_data/_parser.pyx":623
  *             self._leftover_buffer = chunk[buffer_start: idx]
  * 
  *         if self._pending_finish:             # <<<<<<<<<<<<<<
@@ -13168,7 +13238,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
   if (__pyx_v_self->_pending_finish) {
 
-    /* "streaming_form_data/_parser.pyx":612
+    /* "streaming_form_data/_parser.pyx":624
  * 
  *         if self._pending_finish:
  *              self._pending_finish = False             # <<<<<<<<<<<<<<
@@ -13177,7 +13247,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     __pyx_v_self->_pending_finish = 0;
 
-    /* "streaming_form_data/_parser.pyx":613
+    /* "streaming_form_data/_parser.pyx":625
  *         if self._pending_finish:
  *              self._pending_finish = False
  *              return ACT_PART_END             # <<<<<<<<<<<<<<
@@ -13187,7 +13257,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
     __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_PART_END;
     goto __pyx_L0;
 
-    /* "streaming_form_data/_parser.pyx":611
+    /* "streaming_form_data/_parser.pyx":623
  *             self._leftover_buffer = chunk[buffer_start: idx]
  * 
  *         if self._pending_finish:             # <<<<<<<<<<<<<<
@@ -13196,7 +13266,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
   }
 
-  /* "streaming_form_data/_parser.pyx":615
+  /* "streaming_form_data/_parser.pyx":627
  *              return ACT_PART_END
  * 
  *         if self._emit_data is not None:             # <<<<<<<<<<<<<<
@@ -13206,7 +13276,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
   __pyx_t_12 = (__pyx_v_self->_emit_data != ((PyObject*)Py_None));
   if (__pyx_t_12) {
 
-    /* "streaming_form_data/_parser.pyx":616
+    /* "streaming_form_data/_parser.pyx":628
  * 
  *         if self._emit_data is not None:
  *              index_ptr[0] = idx             # <<<<<<<<<<<<<<
@@ -13215,7 +13285,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     (__pyx_v_index_ptr[0]) = __pyx_v_idx;
 
-    /* "streaming_form_data/_parser.pyx":617
+    /* "streaming_form_data/_parser.pyx":629
  *         if self._emit_data is not None:
  *              index_ptr[0] = idx
  *              buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -13224,7 +13294,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
     (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-    /* "streaming_form_data/_parser.pyx":618
+    /* "streaming_form_data/_parser.pyx":630
  *              index_ptr[0] = idx
  *              buffer_start_ptr[0] = buffer_start
  *              return ACT_EMIT_BODY             # <<<<<<<<<<<<<<
@@ -13234,7 +13304,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
     __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_EMIT_BODY;
     goto __pyx_L0;
 
-    /* "streaming_form_data/_parser.pyx":615
+    /* "streaming_form_data/_parser.pyx":627
  *              return ACT_PART_END
  * 
  *         if self._emit_data is not None:             # <<<<<<<<<<<<<<
@@ -13243,7 +13313,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
   }
 
-  /* "streaming_form_data/_parser.pyx":620
+  /* "streaming_form_data/_parser.pyx":632
  *              return ACT_EMIT_BODY
  * 
  *         index_ptr[0] = idx             # <<<<<<<<<<<<<<
@@ -13252,7 +13322,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
   (__pyx_v_index_ptr[0]) = __pyx_v_idx;
 
-  /* "streaming_form_data/_parser.pyx":621
+  /* "streaming_form_data/_parser.pyx":633
  * 
  *         index_ptr[0] = idx
  *         buffer_start_ptr[0] = buffer_start             # <<<<<<<<<<<<<<
@@ -13261,7 +13331,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
 */
   (__pyx_v_buffer_start_ptr[0]) = __pyx_v_buffer_start;
 
-  /* "streaming_form_data/_parser.pyx":622
+  /* "streaming_form_data/_parser.pyx":634
  *         index_ptr[0] = idx
  *         buffer_start_ptr[0] = buffer_start
  *         return ACT_DONE             # <<<<<<<<<<<<<<
@@ -13271,7 +13341,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
   __pyx_r = __pyx_e_19streaming_form_data_7_parser_ACT_DONE;
   goto __pyx_L0;
 
-  /* "streaming_form_data/_parser.pyx":340
+  /* "streaming_form_data/_parser.pyx":344
  * 
  *     # The core state machine
  *     cdef Action _scan(self, bytes chunk, size_t *index_ptr, size_t *buffer_start_ptr):             # <<<<<<<<<<<<<<
@@ -13300,7 +13370,7 @@ static enum __pyx_t_19streaming_form_data_7_parser_Action __pyx_f_19streaming_fo
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":629
+/* "streaming_form_data/_parser.pyx":641
  *     # update Finder object states.
  * 
  *     cdef size_t rewind_fast_forward(             # <<<<<<<<<<<<<<
@@ -13322,7 +13392,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("rewind_fast_forward", 0);
 
-  /* "streaming_form_data/_parser.pyx":637
+  /* "streaming_form_data/_parser.pyx":649
  * 
  *         # we need at least 4 characters in buffer
  *         if pos_first + 3 > pos_last:             # <<<<<<<<<<<<<<
@@ -13332,7 +13402,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
   __pyx_t_1 = ((__pyx_v_pos_first + 3) > __pyx_v_pos_last);
   if (__pyx_t_1) {
 
-    /* "streaming_form_data/_parser.pyx":638
+    /* "streaming_form_data/_parser.pyx":650
  *         # we need at least 4 characters in buffer
  *         if pos_first + 3 > pos_last:
  *             return 0             # <<<<<<<<<<<<<<
@@ -13342,7 +13412,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
     __pyx_r = 0;
     goto __pyx_L0;
 
-    /* "streaming_form_data/_parser.pyx":637
+    /* "streaming_form_data/_parser.pyx":649
  * 
  *         # we need at least 4 characters in buffer
  *         if pos_first + 3 > pos_last:             # <<<<<<<<<<<<<<
@@ -13351,7 +13421,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
   }
 
-  /* "streaming_form_data/_parser.pyx":642
+  /* "streaming_form_data/_parser.pyx":654
  *         # calculate pointer to the first character of the buffer and the
  *         # pointer to a character after the end of the buffer
  *         ptr = chunk_ptr + pos_first + 3             # <<<<<<<<<<<<<<
@@ -13360,7 +13430,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
   __pyx_v_ptr = ((__pyx_v_chunk_ptr + __pyx_v_pos_first) + 3);
 
-  /* "streaming_form_data/_parser.pyx":643
+  /* "streaming_form_data/_parser.pyx":655
  *         # pointer to a character after the end of the buffer
  *         ptr = chunk_ptr + pos_first + 3
  *         ptr_end = chunk_ptr + pos_last + 1             # <<<<<<<<<<<<<<
@@ -13369,7 +13439,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
   __pyx_v_ptr_end = ((__pyx_v_chunk_ptr + __pyx_v_pos_last) + 1);
 
-  /* "streaming_form_data/_parser.pyx":644
+  /* "streaming_form_data/_parser.pyx":656
  *         ptr = chunk_ptr + pos_first + 3
  *         ptr_end = chunk_ptr + pos_last + 1
  *         skipped = 0             # <<<<<<<<<<<<<<
@@ -13378,7 +13448,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
   __pyx_v_skipped = 0;
 
-  /* "streaming_form_data/_parser.pyx":651
+  /* "streaming_form_data/_parser.pyx":663
  *         # is found.
  * 
  *         while True:             # <<<<<<<<<<<<<<
@@ -13387,7 +13457,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
   while (1) {
 
-    /* "streaming_form_data/_parser.pyx":652
+    /* "streaming_form_data/_parser.pyx":664
  * 
  *         while True:
  *             if ptr >= ptr_end:             # <<<<<<<<<<<<<<
@@ -13397,7 +13467,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
     __pyx_t_1 = (__pyx_v_ptr >= __pyx_v_ptr_end);
     if (__pyx_t_1) {
 
-      /* "streaming_form_data/_parser.pyx":655
+      /* "streaming_form_data/_parser.pyx":667
  *                 # normalize pointer value because we could jump few characters
  *                 # past the buffer end
  *                 ptr = ptr_end - 1             # <<<<<<<<<<<<<<
@@ -13406,7 +13476,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
       __pyx_v_ptr = (__pyx_v_ptr_end - 1);
 
-      /* "streaming_form_data/_parser.pyx":660
+      /* "streaming_form_data/_parser.pyx":672
  *                 # keep up to 3 characters in the buffer until next chunk
  *                 # guess we will skip all characters in the buffer
  *                 skipped = pos_last - pos_first + 1             # <<<<<<<<<<<<<<
@@ -13415,7 +13485,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
       __pyx_v_skipped = ((__pyx_v_pos_last - __pyx_v_pos_first) + 1);
 
-      /* "streaming_form_data/_parser.pyx":662
+      /* "streaming_form_data/_parser.pyx":674
  *                 skipped = pos_last - pos_first + 1
  * 
  *                 if ptr[0] == c_cr:             # <<<<<<<<<<<<<<
@@ -13425,7 +13495,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
       __pyx_t_1 = ((__pyx_v_ptr[0]) == __pyx_v_19streaming_form_data_7_parser_c_cr);
       if (__pyx_t_1) {
 
-        /* "streaming_form_data/_parser.pyx":663
+        /* "streaming_form_data/_parser.pyx":675
  * 
  *                 if ptr[0] == c_cr:
  *                     skipped = skipped - 1             # <<<<<<<<<<<<<<
@@ -13434,7 +13504,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
         __pyx_v_skipped = (__pyx_v_skipped - 1);
 
-        /* "streaming_form_data/_parser.pyx":662
+        /* "streaming_form_data/_parser.pyx":674
  *                 skipped = pos_last - pos_first + 1
  * 
  *                 if ptr[0] == c_cr:             # <<<<<<<<<<<<<<
@@ -13444,7 +13514,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
         goto __pyx_L7;
       }
 
-      /* "streaming_form_data/_parser.pyx":664
+      /* "streaming_form_data/_parser.pyx":676
  *                 if ptr[0] == c_cr:
  *                     skipped = skipped - 1
  *                 elif ptr[0] == c_lf and ptr[-1] == c_cr:             # <<<<<<<<<<<<<<
@@ -13462,7 +13532,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
       __pyx_L8_bool_binop_done:;
       if (__pyx_t_1) {
 
-        /* "streaming_form_data/_parser.pyx":665
+        /* "streaming_form_data/_parser.pyx":677
  *                     skipped = skipped - 1
  *                 elif ptr[0] == c_lf and ptr[-1] == c_cr:
  *                     skipped = skipped - 2             # <<<<<<<<<<<<<<
@@ -13471,7 +13541,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
         __pyx_v_skipped = (__pyx_v_skipped - 2);
 
-        /* "streaming_form_data/_parser.pyx":664
+        /* "streaming_form_data/_parser.pyx":676
  *                 if ptr[0] == c_cr:
  *                     skipped = skipped - 1
  *                 elif ptr[0] == c_lf and ptr[-1] == c_cr:             # <<<<<<<<<<<<<<
@@ -13481,7 +13551,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
         goto __pyx_L7;
       }
 
-      /* "streaming_form_data/_parser.pyx":667
+      /* "streaming_form_data/_parser.pyx":679
  *                     skipped = skipped - 2
  *                 elif (
  *                     ptr[0] == c_hyphen             # <<<<<<<<<<<<<<
@@ -13495,7 +13565,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
         goto __pyx_L10_bool_binop_done;
       }
 
-      /* "streaming_form_data/_parser.pyx":668
+      /* "streaming_form_data/_parser.pyx":680
  *                 elif (
  *                     ptr[0] == c_hyphen
  *                     and ptr[-1] == c_lf             # <<<<<<<<<<<<<<
@@ -13509,7 +13579,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
         goto __pyx_L10_bool_binop_done;
       }
 
-      /* "streaming_form_data/_parser.pyx":669
+      /* "streaming_form_data/_parser.pyx":681
  *                     ptr[0] == c_hyphen
  *                     and ptr[-1] == c_lf
  *                     and ptr[-2] == c_cr             # <<<<<<<<<<<<<<
@@ -13520,7 +13590,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
       __pyx_t_1 = __pyx_t_2;
       __pyx_L10_bool_binop_done:;
 
-      /* "streaming_form_data/_parser.pyx":666
+      /* "streaming_form_data/_parser.pyx":678
  *                 elif ptr[0] == c_lf and ptr[-1] == c_cr:
  *                     skipped = skipped - 2
  *                 elif (             # <<<<<<<<<<<<<<
@@ -13529,7 +13599,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
       if (__pyx_t_1) {
 
-        /* "streaming_form_data/_parser.pyx":671
+        /* "streaming_form_data/_parser.pyx":683
  *                     and ptr[-2] == c_cr
  *                 ):
  *                     skipped = skipped - 3             # <<<<<<<<<<<<<<
@@ -13538,7 +13608,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
         __pyx_v_skipped = (__pyx_v_skipped - 3);
 
-        /* "streaming_form_data/_parser.pyx":666
+        /* "streaming_form_data/_parser.pyx":678
  *                 elif ptr[0] == c_lf and ptr[-1] == c_cr:
  *                     skipped = skipped - 2
  *                 elif (             # <<<<<<<<<<<<<<
@@ -13548,7 +13618,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
       }
       __pyx_L7:;
 
-      /* "streaming_form_data/_parser.pyx":672
+      /* "streaming_form_data/_parser.pyx":684
  *                 ):
  *                     skipped = skipped - 3
  *                 break             # <<<<<<<<<<<<<<
@@ -13557,7 +13627,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
       goto __pyx_L5_break;
 
-      /* "streaming_form_data/_parser.pyx":652
+      /* "streaming_form_data/_parser.pyx":664
  * 
  *         while True:
  *             if ptr >= ptr_end:             # <<<<<<<<<<<<<<
@@ -13566,7 +13636,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
     }
 
-    /* "streaming_form_data/_parser.pyx":674
+    /* "streaming_form_data/_parser.pyx":686
  *                 break
  * 
  *             if ptr[0] != c_hyphen:             # <<<<<<<<<<<<<<
@@ -13576,7 +13646,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
     __pyx_t_1 = ((__pyx_v_ptr[0]) != __pyx_v_19streaming_form_data_7_parser_c_hyphen);
     if (__pyx_t_1) {
 
-      /* "streaming_form_data/_parser.pyx":675
+      /* "streaming_form_data/_parser.pyx":687
  * 
  *             if ptr[0] != c_hyphen:
  *                 ptr += 2             # <<<<<<<<<<<<<<
@@ -13585,7 +13655,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
       __pyx_v_ptr = (__pyx_v_ptr + 2);
 
-      /* "streaming_form_data/_parser.pyx":674
+      /* "streaming_form_data/_parser.pyx":686
  *                 break
  * 
  *             if ptr[0] != c_hyphen:             # <<<<<<<<<<<<<<
@@ -13595,7 +13665,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
       goto __pyx_L13;
     }
 
-    /* "streaming_form_data/_parser.pyx":677
+    /* "streaming_form_data/_parser.pyx":689
  *                 ptr += 2
  *             else:
  *                 if ptr[-1] != c_hyphen:             # <<<<<<<<<<<<<<
@@ -13606,7 +13676,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
       __pyx_t_1 = ((__pyx_v_ptr[-1L]) != __pyx_v_19streaming_form_data_7_parser_c_hyphen);
       if (__pyx_t_1) {
 
-        /* "streaming_form_data/_parser.pyx":678
+        /* "streaming_form_data/_parser.pyx":690
  *             else:
  *                 if ptr[-1] != c_hyphen:
  *                     ptr += 1             # <<<<<<<<<<<<<<
@@ -13615,7 +13685,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
         __pyx_v_ptr = (__pyx_v_ptr + 1);
 
-        /* "streaming_form_data/_parser.pyx":677
+        /* "streaming_form_data/_parser.pyx":689
  *                 ptr += 2
  *             else:
  *                 if ptr[-1] != c_hyphen:             # <<<<<<<<<<<<<<
@@ -13625,7 +13695,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
         goto __pyx_L14;
       }
 
-      /* "streaming_form_data/_parser.pyx":680
+      /* "streaming_form_data/_parser.pyx":692
  *                     ptr += 1
  *                 else:
  *                     if ptr[-2] == c_lf and ptr[-3] == c_cr:             # <<<<<<<<<<<<<<
@@ -13644,117 +13714,117 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
         __pyx_L16_bool_binop_done:;
         if (__pyx_t_1) {
 
-          /* "streaming_form_data/_parser.pyx":681
+          /* "streaming_form_data/_parser.pyx":693
  *                 else:
  *                     if ptr[-2] == c_lf and ptr[-3] == c_cr:
  *                         self.delimiter_finder.reset()             # <<<<<<<<<<<<<<
  *                         self.delimiter_finder.feed(c_cr)
  *                         self.delimiter_finder.feed(c_lf)
 */
-          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->reset(__pyx_v_self->delimiter_finder); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 681, __pyx_L1_error)
+          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->reset(__pyx_v_self->delimiter_finder); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 693, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "streaming_form_data/_parser.pyx":682
+          /* "streaming_form_data/_parser.pyx":694
  *                     if ptr[-2] == c_lf and ptr[-3] == c_cr:
  *                         self.delimiter_finder.reset()
  *                         self.delimiter_finder.feed(c_cr)             # <<<<<<<<<<<<<<
  *                         self.delimiter_finder.feed(c_lf)
  *                         self.delimiter_finder.feed(c_hyphen)
 */
-          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->feed(__pyx_v_self->delimiter_finder, __pyx_v_19streaming_form_data_7_parser_c_cr, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 682, __pyx_L1_error)
+          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->feed(__pyx_v_self->delimiter_finder, __pyx_v_19streaming_form_data_7_parser_c_cr, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 694, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "streaming_form_data/_parser.pyx":683
+          /* "streaming_form_data/_parser.pyx":695
  *                         self.delimiter_finder.reset()
  *                         self.delimiter_finder.feed(c_cr)
  *                         self.delimiter_finder.feed(c_lf)             # <<<<<<<<<<<<<<
  *                         self.delimiter_finder.feed(c_hyphen)
  *                         self.delimiter_finder.feed(c_hyphen)
 */
-          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->feed(__pyx_v_self->delimiter_finder, __pyx_v_19streaming_form_data_7_parser_c_lf, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 683, __pyx_L1_error)
+          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->feed(__pyx_v_self->delimiter_finder, __pyx_v_19streaming_form_data_7_parser_c_lf, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 695, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "streaming_form_data/_parser.pyx":684
+          /* "streaming_form_data/_parser.pyx":696
  *                         self.delimiter_finder.feed(c_cr)
  *                         self.delimiter_finder.feed(c_lf)
  *                         self.delimiter_finder.feed(c_hyphen)             # <<<<<<<<<<<<<<
  *                         self.delimiter_finder.feed(c_hyphen)
  * 
 */
-          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->feed(__pyx_v_self->delimiter_finder, __pyx_v_19streaming_form_data_7_parser_c_hyphen, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 684, __pyx_L1_error)
+          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->feed(__pyx_v_self->delimiter_finder, __pyx_v_19streaming_form_data_7_parser_c_hyphen, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 696, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "streaming_form_data/_parser.pyx":685
+          /* "streaming_form_data/_parser.pyx":697
  *                         self.delimiter_finder.feed(c_lf)
  *                         self.delimiter_finder.feed(c_hyphen)
  *                         self.delimiter_finder.feed(c_hyphen)             # <<<<<<<<<<<<<<
  * 
  *                         self.ender_finder.reset()
 */
-          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->feed(__pyx_v_self->delimiter_finder, __pyx_v_19streaming_form_data_7_parser_c_hyphen, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 685, __pyx_L1_error)
+          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->delimiter_finder->__pyx_vtab)->feed(__pyx_v_self->delimiter_finder, __pyx_v_19streaming_form_data_7_parser_c_hyphen, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 697, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "streaming_form_data/_parser.pyx":687
+          /* "streaming_form_data/_parser.pyx":699
  *                         self.delimiter_finder.feed(c_hyphen)
  * 
  *                         self.ender_finder.reset()             # <<<<<<<<<<<<<<
  *                         self.ender_finder.feed(c_cr)
  *                         self.ender_finder.feed(c_lf)
 */
-          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->reset(__pyx_v_self->ender_finder); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 687, __pyx_L1_error)
+          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->reset(__pyx_v_self->ender_finder); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 699, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "streaming_form_data/_parser.pyx":688
+          /* "streaming_form_data/_parser.pyx":700
  * 
  *                         self.ender_finder.reset()
  *                         self.ender_finder.feed(c_cr)             # <<<<<<<<<<<<<<
  *                         self.ender_finder.feed(c_lf)
  *                         self.ender_finder.feed(c_hyphen)
 */
-          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->feed(__pyx_v_self->ender_finder, __pyx_v_19streaming_form_data_7_parser_c_cr, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 688, __pyx_L1_error)
+          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->feed(__pyx_v_self->ender_finder, __pyx_v_19streaming_form_data_7_parser_c_cr, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 700, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "streaming_form_data/_parser.pyx":689
+          /* "streaming_form_data/_parser.pyx":701
  *                         self.ender_finder.reset()
  *                         self.ender_finder.feed(c_cr)
  *                         self.ender_finder.feed(c_lf)             # <<<<<<<<<<<<<<
  *                         self.ender_finder.feed(c_hyphen)
  *                         self.ender_finder.feed(c_hyphen)
 */
-          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->feed(__pyx_v_self->ender_finder, __pyx_v_19streaming_form_data_7_parser_c_lf, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 689, __pyx_L1_error)
+          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->feed(__pyx_v_self->ender_finder, __pyx_v_19streaming_form_data_7_parser_c_lf, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 701, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "streaming_form_data/_parser.pyx":690
+          /* "streaming_form_data/_parser.pyx":702
  *                         self.ender_finder.feed(c_cr)
  *                         self.ender_finder.feed(c_lf)
  *                         self.ender_finder.feed(c_hyphen)             # <<<<<<<<<<<<<<
  *                         self.ender_finder.feed(c_hyphen)
  * 
 */
-          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->feed(__pyx_v_self->ender_finder, __pyx_v_19streaming_form_data_7_parser_c_hyphen, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 690, __pyx_L1_error)
+          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->feed(__pyx_v_self->ender_finder, __pyx_v_19streaming_form_data_7_parser_c_hyphen, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 702, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "streaming_form_data/_parser.pyx":691
+          /* "streaming_form_data/_parser.pyx":703
  *                         self.ender_finder.feed(c_lf)
  *                         self.ender_finder.feed(c_hyphen)
  *                         self.ender_finder.feed(c_hyphen)             # <<<<<<<<<<<<<<
  * 
  *                         skipped = (ptr - chunk_ptr) - pos_first + 1
 */
-          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->feed(__pyx_v_self->ender_finder, __pyx_v_19streaming_form_data_7_parser_c_hyphen, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 691, __pyx_L1_error)
+          __pyx_t_3 = ((struct __pyx_vtabstruct_19streaming_form_data_7_parser_Finder *)__pyx_v_self->ender_finder->__pyx_vtab)->feed(__pyx_v_self->ender_finder, __pyx_v_19streaming_form_data_7_parser_c_hyphen, 0); if (unlikely(!__pyx_t_3)) __PYX_ERR(0, 703, __pyx_L1_error)
           __Pyx_GOTREF(__pyx_t_3);
           __Pyx_DECREF(__pyx_t_3); __pyx_t_3 = 0;
 
-          /* "streaming_form_data/_parser.pyx":693
+          /* "streaming_form_data/_parser.pyx":705
  *                         self.ender_finder.feed(c_hyphen)
  * 
  *                         skipped = (ptr - chunk_ptr) - pos_first + 1             # <<<<<<<<<<<<<<
@@ -13763,7 +13833,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
           __pyx_v_skipped = (((__pyx_v_ptr - __pyx_v_chunk_ptr) - __pyx_v_pos_first) + 1);
 
-          /* "streaming_form_data/_parser.pyx":695
+          /* "streaming_form_data/_parser.pyx":707
  *                         skipped = (ptr - chunk_ptr) - pos_first + 1
  * 
  *                         break             # <<<<<<<<<<<<<<
@@ -13772,7 +13842,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
           goto __pyx_L5_break;
 
-          /* "streaming_form_data/_parser.pyx":680
+          /* "streaming_form_data/_parser.pyx":692
  *                     ptr += 1
  *                 else:
  *                     if ptr[-2] == c_lf and ptr[-3] == c_cr:             # <<<<<<<<<<<<<<
@@ -13781,7 +13851,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
 */
         }
 
-        /* "streaming_form_data/_parser.pyx":696
+        /* "streaming_form_data/_parser.pyx":708
  * 
  *                         break
  *                     ptr += 4             # <<<<<<<<<<<<<<
@@ -13796,7 +13866,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
   }
   __pyx_L5_break:;
 
-  /* "streaming_form_data/_parser.pyx":698
+  /* "streaming_form_data/_parser.pyx":710
  *                     ptr += 4
  * 
  *         return skipped             # <<<<<<<<<<<<<<
@@ -13806,7 +13876,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
   __pyx_r = __pyx_v_skipped;
   goto __pyx_L0;
 
-  /* "streaming_form_data/_parser.pyx":629
+  /* "streaming_form_data/_parser.pyx":641
  *     # update Finder object states.
  * 
  *     cdef size_t rewind_fast_forward(             # <<<<<<<<<<<<<<
@@ -13824,7 +13894,7 @@ static size_t __pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forwar
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":700
+/* "streaming_form_data/_parser.pyx":712
  *         return skipped
  * 
  *     cdef mark_error(self):             # <<<<<<<<<<<<<<
@@ -13844,7 +13914,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser_mark_error(stru
   int __pyx_clineno = 0;
   __Pyx_RefNannySetupContext("mark_error", 0);
 
-  /* "streaming_form_data/_parser.pyx":701
+  /* "streaming_form_data/_parser.pyx":713
  * 
  *     cdef mark_error(self):
  *         self.state = ParserState.PS_ERROR             # <<<<<<<<<<<<<<
@@ -13853,17 +13923,17 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser_mark_error(stru
 */
   __pyx_v_self->state = __pyx_e_19streaming_form_data_7_parser_PS_ERROR;
 
-  /* "streaming_form_data/_parser.pyx":703
+  /* "streaming_form_data/_parser.pyx":715
  *         self.state = ParserState.PS_ERROR
  * 
  *         if self.active_part:             # <<<<<<<<<<<<<<
  *             self.active_part.finish()
  * 
 */
-  __pyx_t_1 = __Pyx_PyObject_IsTrue(__pyx_v_self->active_part); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 703, __pyx_L1_error)
+  __pyx_t_1 = __Pyx_PyObject_IsTrue(__pyx_v_self->active_part); if (unlikely((__pyx_t_1 < 0))) __PYX_ERR(0, 715, __pyx_L1_error)
   if (__pyx_t_1) {
 
-    /* "streaming_form_data/_parser.pyx":704
+    /* "streaming_form_data/_parser.pyx":716
  * 
  *         if self.active_part:
  *             self.active_part.finish()             # <<<<<<<<<<<<<<
@@ -13877,12 +13947,12 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser_mark_error(stru
       PyObject *__pyx_callargs[2] = {__pyx_t_3, NULL};
       __pyx_t_2 = __Pyx_PyObject_FastCallMethod(__pyx_mstate_global->__pyx_n_u_finish, __pyx_callargs+__pyx_t_4, (1-__pyx_t_4) | (1*__Pyx_PY_VECTORCALL_ARGUMENTS_OFFSET));
       __Pyx_XDECREF(__pyx_t_3); __pyx_t_3 = 0;
-      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 704, __pyx_L1_error)
+      if (unlikely(!__pyx_t_2)) __PYX_ERR(0, 716, __pyx_L1_error)
       __Pyx_GOTREF(__pyx_t_2);
     }
     __Pyx_DECREF(__pyx_t_2); __pyx_t_2 = 0;
 
-    /* "streaming_form_data/_parser.pyx":703
+    /* "streaming_form_data/_parser.pyx":715
  *         self.state = ParserState.PS_ERROR
  * 
  *         if self.active_part:             # <<<<<<<<<<<<<<
@@ -13891,7 +13961,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser_mark_error(stru
 */
   }
 
-  /* "streaming_form_data/_parser.pyx":700
+  /* "streaming_form_data/_parser.pyx":712
  *         return skipped
  * 
  *     cdef mark_error(self):             # <<<<<<<<<<<<<<
@@ -13913,7 +13983,7 @@ static PyObject *__pyx_f_19streaming_form_data_7_parser_7_Parser_mark_error(stru
   return __pyx_r;
 }
 
-/* "streaming_form_data/_parser.pyx":185
+/* "streaming_form_data/_parser.pyx":189
  * 
  *     cdef bint strict
  *     cdef public str unexpected_part_name             # <<<<<<<<<<<<<<
@@ -13977,7 +14047,7 @@ static int __pyx_pf_19streaming_form_data_7_parser_7_Parser_20unexpected_part_na
   __Pyx_RefNannySetupContext("__set__", 0);
   __pyx_t_1 = __pyx_v_value;
   __Pyx_INCREF(__pyx_t_1);
-  if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 185, __pyx_L1_error)
+  if (!(likely(PyUnicode_CheckExact(__pyx_t_1))||((__pyx_t_1) == Py_None) || __Pyx_RaiseUnexpectedTypeError("str", __pyx_t_1))) __PYX_ERR(0, 189, __pyx_L1_error)
   __Pyx_GIVEREF(__pyx_t_1);
   __Pyx_GOTREF(__pyx_v_self->unexpected_part_name);
   __Pyx_DECREF(__pyx_v_self->unexpected_part_name);
@@ -17362,43 +17432,43 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   __pyx_vtable_19streaming_form_data_7_parser_Finder.found = (int (*)(struct __pyx_obj_19streaming_form_data_7_parser_Finder *, int __pyx_skip_dispatch))__pyx_f_19streaming_form_data_7_parser_6Finder_found;
   __pyx_vtable_19streaming_form_data_7_parser_Finder.matched_length = (size_t (*)(struct __pyx_obj_19streaming_form_data_7_parser_Finder *))__pyx_f_19streaming_form_data_7_parser_6Finder_matched_length;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser_Finder_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder)) __PYX_ERR(0, 46, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser_Finder_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder) < 0) __PYX_ERR(0, 46, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser_Finder_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder)) __PYX_ERR(0, 50, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser_Finder_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder) < 0) __PYX_ERR(0, 50, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder = &__pyx_type_19streaming_form_data_7_parser_Finder;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder) < 0) __PYX_ERR(0, 46, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder) < 0) __PYX_ERR(0, 50, __pyx_L1_error)
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder->tp_dictoffset && __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder->tp_getattro == PyObject_GenericGetAttr)) {
     __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder->tp_getattro = PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder, __pyx_vtabptr_19streaming_form_data_7_parser_Finder) < 0) __PYX_ERR(0, 46, __pyx_L1_error)
-  if (__Pyx_MergeVtables(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder) < 0) __PYX_ERR(0, 46, __pyx_L1_error)
-  if (PyObject_SetAttr(__pyx_m, __pyx_mstate_global->__pyx_n_u_Finder, (PyObject *) __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder) < 0) __PYX_ERR(0, 46, __pyx_L1_error)
-  if (__Pyx_setup_reduce((PyObject *) __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder) < 0) __PYX_ERR(0, 46, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder, __pyx_vtabptr_19streaming_form_data_7_parser_Finder) < 0) __PYX_ERR(0, 50, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder) < 0) __PYX_ERR(0, 50, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_mstate_global->__pyx_n_u_Finder, (PyObject *) __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder) < 0) __PYX_ERR(0, 50, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Finder) < 0) __PYX_ERR(0, 50, __pyx_L1_error)
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser_Part_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part)) __PYX_ERR(0, 103, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser_Part_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part) < 0) __PYX_ERR(0, 103, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser_Part_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part)) __PYX_ERR(0, 107, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser_Part_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part) < 0) __PYX_ERR(0, 107, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part = &__pyx_type_19streaming_form_data_7_parser_Part;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part) < 0) __PYX_ERR(0, 103, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part) < 0) __PYX_ERR(0, 107, __pyx_L1_error)
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part->tp_dictoffset && __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part->tp_getattro == PyObject_GenericGetAttr)) {
     __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part->tp_getattro = PyObject_GenericGetAttr;
   }
   #endif
-  if (PyObject_SetAttr(__pyx_m, __pyx_mstate_global->__pyx_n_u_Part, (PyObject *) __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part) < 0) __PYX_ERR(0, 103, __pyx_L1_error)
-  if (__Pyx_setup_reduce((PyObject *) __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part) < 0) __PYX_ERR(0, 103, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_mstate_global->__pyx_n_u_Part, (PyObject *) __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part) < 0) __PYX_ERR(0, 107, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser_Part) < 0) __PYX_ERR(0, 107, __pyx_L1_error)
   __pyx_vtabptr_19streaming_form_data_7_parser__Parser = &__pyx_vtable_19streaming_form_data_7_parser__Parser;
   __pyx_vtable_19streaming_form_data_7_parser__Parser._set_active_part = (PyObject *(*)(struct __pyx_obj_19streaming_form_data_7_parser__Parser *, PyObject *, PyObject *))__pyx_f_19streaming_form_data_7_parser_7_Parser__set_active_part;
   __pyx_vtable_19streaming_form_data_7_parser__Parser._part_for = (PyObject *(*)(struct __pyx_obj_19streaming_form_data_7_parser__Parser *, PyObject *, struct __pyx_opt_args_19streaming_form_data_7_parser_7_Parser__part_for *__pyx_optional_args))__pyx_f_19streaming_form_data_7_parser_7_Parser__part_for;
@@ -17407,35 +17477,35 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   __pyx_vtable_19streaming_form_data_7_parser__Parser.rewind_fast_forward = (size_t (*)(struct __pyx_obj_19streaming_form_data_7_parser__Parser *, __pyx_t_19streaming_form_data_7_parser_Byte const *, size_t, size_t))__pyx_f_19streaming_form_data_7_parser_7_Parser_rewind_fast_forward;
   __pyx_vtable_19streaming_form_data_7_parser__Parser.mark_error = (PyObject *(*)(struct __pyx_obj_19streaming_form_data_7_parser__Parser *))__pyx_f_19streaming_form_data_7_parser_7_Parser_mark_error;
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser__Parser_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser)) __PYX_ERR(0, 172, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser__Parser_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser) < 0) __PYX_ERR(0, 172, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser__Parser_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser)) __PYX_ERR(0, 176, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser__Parser_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser) < 0) __PYX_ERR(0, 176, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser = &__pyx_type_19streaming_form_data_7_parser__Parser;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser) < 0) __PYX_ERR(0, 172, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser) < 0) __PYX_ERR(0, 176, __pyx_L1_error)
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser->tp_dictoffset && __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser->tp_getattro == PyObject_GenericGetAttr)) {
     __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser->tp_getattro = PyObject_GenericGetAttr;
   }
   #endif
-  if (__Pyx_SetVtable(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser, __pyx_vtabptr_19streaming_form_data_7_parser__Parser) < 0) __PYX_ERR(0, 172, __pyx_L1_error)
-  if (__Pyx_MergeVtables(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser) < 0) __PYX_ERR(0, 172, __pyx_L1_error)
-  if (PyObject_SetAttr(__pyx_m, __pyx_mstate_global->__pyx_n_u_Parser_2, (PyObject *) __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser) < 0) __PYX_ERR(0, 172, __pyx_L1_error)
-  if (__Pyx_setup_reduce((PyObject *) __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser) < 0) __PYX_ERR(0, 172, __pyx_L1_error)
+  if (__Pyx_SetVtable(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser, __pyx_vtabptr_19streaming_form_data_7_parser__Parser) < 0) __PYX_ERR(0, 176, __pyx_L1_error)
+  if (__Pyx_MergeVtables(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser) < 0) __PYX_ERR(0, 176, __pyx_L1_error)
+  if (PyObject_SetAttr(__pyx_m, __pyx_mstate_global->__pyx_n_u_Parser_2, (PyObject *) __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser) < 0) __PYX_ERR(0, 176, __pyx_L1_error)
+  if (__Pyx_setup_reduce((PyObject *) __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser__Parser) < 0) __PYX_ERR(0, 176, __pyx_L1_error)
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct__astart = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct__astart_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct__astart)) __PYX_ERR(0, 139, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct__astart_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct__astart) < 0) __PYX_ERR(0, 139, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct__astart = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct__astart_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct__astart)) __PYX_ERR(0, 143, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct__astart_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct__astart) < 0) __PYX_ERR(0, 143, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct__astart = &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct__astart;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct__astart) < 0) __PYX_ERR(0, 139, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct__astart) < 0) __PYX_ERR(0, 143, __pyx_L1_error)
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct__astart->tp_dictoffset && __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct__astart->tp_getattro == PyObject_GenericGetAttr)) {
@@ -17443,15 +17513,15 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   }
   #endif
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received)) __PYX_ERR(0, 143, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received) < 0) __PYX_ERR(0, 143, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received)) __PYX_ERR(0, 147, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received) < 0) __PYX_ERR(0, 147, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received = &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received) < 0) __PYX_ERR(0, 143, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received) < 0) __PYX_ERR(0, 147, __pyx_L1_error)
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received->tp_dictoffset && __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_1_adata_received->tp_getattro == PyObject_GenericGetAttr)) {
@@ -17459,15 +17529,15 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   }
   #endif
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish)) __PYX_ERR(0, 147, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish) < 0) __PYX_ERR(0, 147, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish)) __PYX_ERR(0, 151, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish) < 0) __PYX_ERR(0, 151, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish = &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish) < 0) __PYX_ERR(0, 147, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish) < 0) __PYX_ERR(0, 151, __pyx_L1_error)
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish->tp_dictoffset && __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_2_afinish->tp_getattro == PyObject_GenericGetAttr)) {
@@ -17475,15 +17545,15 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   }
   #endif
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received)) __PYX_ERR(0, 229, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received) < 0) __PYX_ERR(0, 229, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received)) __PYX_ERR(0, 233, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received) < 0) __PYX_ERR(0, 233, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received = &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received) < 0) __PYX_ERR(0, 229, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received) < 0) __PYX_ERR(0, 233, __pyx_L1_error)
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received->tp_dictoffset && __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_3_adata_received->tp_getattro == PyObject_GenericGetAttr)) {
@@ -17491,15 +17561,15 @@ static int __Pyx_modinit_type_init_code(__pyx_mstatetype *__pyx_mstate) {
   }
   #endif
   #if CYTHON_USE_TYPE_SPECS
-  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action)) __PYX_ERR(0, 304, __pyx_L1_error)
-  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action) < 0) __PYX_ERR(0, 304, __pyx_L1_error)
+  __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action = (PyTypeObject *) __Pyx_PyType_FromModuleAndSpec(__pyx_m, &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action_spec, NULL); if (unlikely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action)) __PYX_ERR(0, 308, __pyx_L1_error)
+  if (__Pyx_fix_up_extension_type_from_spec(&__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action_spec, __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action) < 0) __PYX_ERR(0, 308, __pyx_L1_error)
   #else
   __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action = &__pyx_type_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action;
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   #endif
   #if !CYTHON_USE_TYPE_SPECS
-  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action) < 0) __PYX_ERR(0, 304, __pyx_L1_error)
+  if (__Pyx_PyType_Ready(__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action) < 0) __PYX_ERR(0, 308, __pyx_L1_error)
   #endif
   #if !CYTHON_COMPILING_IN_LIMITED_API
   if ((CYTHON_USE_TYPE_SLOTS && CYTHON_USE_PYTYPE_LOOKUP) && likely(!__pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action->tp_dictoffset && __pyx_mstate->__pyx_ptype_19streaming_form_data_7_parser___pyx_scope_struct_4__await_action->tp_getattro == PyObject_GenericGetAttr)) {
@@ -18129,52 +18199,61 @@ __Pyx_RefNannySetupContext("PyInit__parser", 0);
 */
   __pyx_v_19streaming_form_data_7_parser_c_min_file_body_chunk_size = 0x400;
 
-  /* "streaming_form_data/_parser.pyx":62
+  /* "streaming_form_data/_parser.pyx":27
+ * 
+ * # longest part header line accepted, in bytes
+ * cdef Py_ssize_t MAX_HEADER_LINE = 8192             # <<<<<<<<<<<<<<
+ * 
+ * 
+*/
+  __pyx_v_19streaming_form_data_7_parser_MAX_HEADER_LINE = 0x2000;
+
+  /* "streaming_form_data/_parser.pyx":66
  *         self.state = FinderState.FS_START
  * 
  *     cpdef feed(self, Byte byte):             # <<<<<<<<<<<<<<
  *         if byte != self.target_ptr[self.index]:
  *             if self.state != FinderState.FS_START:
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_6Finder_3feed, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Finder_feed, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[5])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 62, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_6Finder_3feed, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Finder_feed, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[5])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 66, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Finder, __pyx_mstate_global->__pyx_n_u_feed, __pyx_t_4) < 0) __PYX_ERR(0, 62, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Finder, __pyx_mstate_global->__pyx_n_u_feed, __pyx_t_4) < 0) __PYX_ERR(0, 66, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":90
+  /* "streaming_form_data/_parser.pyx":94
  *         return self.target
  * 
  *     cpdef bint inactive(self):             # <<<<<<<<<<<<<<
  *         return self.state == FinderState.FS_START
  * 
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_6Finder_5inactive, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Finder_inactive, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[6])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 90, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_6Finder_5inactive, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Finder_inactive, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[6])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 94, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Finder, __pyx_mstate_global->__pyx_n_u_inactive, __pyx_t_4) < 0) __PYX_ERR(0, 90, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Finder, __pyx_mstate_global->__pyx_n_u_inactive, __pyx_t_4) < 0) __PYX_ERR(0, 94, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":93
+  /* "streaming_form_data/_parser.pyx":97
  *         return self.state == FinderState.FS_START
  * 
  *     cpdef bint active(self):             # <<<<<<<<<<<<<<
  *         return self.state == FinderState.FS_WORKING
  * 
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_6Finder_7active, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Finder_active, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[7])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 93, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_6Finder_7active, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Finder_active, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[7])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 97, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Finder, __pyx_mstate_global->__pyx_n_u_active, __pyx_t_4) < 0) __PYX_ERR(0, 93, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Finder, __pyx_mstate_global->__pyx_n_u_active, __pyx_t_4) < 0) __PYX_ERR(0, 97, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":96
+  /* "streaming_form_data/_parser.pyx":100
  *         return self.state == FinderState.FS_WORKING
  * 
  *     cpdef bint found(self):             # <<<<<<<<<<<<<<
  *         return self.state == FinderState.FS_END
  * 
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_6Finder_9found, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Finder_found, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[8])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 96, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_6Finder_9found, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Finder_found, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[8])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 100, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Finder, __pyx_mstate_global->__pyx_n_u_found, __pyx_t_4) < 0) __PYX_ERR(0, 96, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Finder, __pyx_mstate_global->__pyx_n_u_found, __pyx_t_4) < 0) __PYX_ERR(0, 100, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
   /* "(tree fragment)":1
@@ -18198,112 +18277,112 @@ __Pyx_RefNannySetupContext("PyInit__parser", 0);
   if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Finder, __pyx_mstate_global->__pyx_n_u_setstate_cython, __pyx_t_4) < 0) __PYX_ERR(1, 16, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":116
+  /* "streaming_form_data/_parser.pyx":120
  *         self.matches = matches or eq
  * 
  *     def add_target(self, object target):             # <<<<<<<<<<<<<<
  *         self.targets.append(target)
  * 
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_3add_target, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Part_add_target, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[11])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 116, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_3add_target, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Part_add_target, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[11])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 120, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_add_target, __pyx_t_4) < 0) __PYX_ERR(0, 116, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_add_target, __pyx_t_4) < 0) __PYX_ERR(0, 120, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":119
+  /* "streaming_form_data/_parser.pyx":123
  *         self.targets.append(target)
  * 
  *     def set_multipart_filename(self, str value):             # <<<<<<<<<<<<<<
  *         for target in self.targets:
  *             target.set_multipart_filename(value)
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_5set_multipart_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Part_set_multipart_filename, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[12])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 119, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_5set_multipart_filename, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Part_set_multipart_filename, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[12])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 123, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_set_multipart_filename, __pyx_t_4) < 0) __PYX_ERR(0, 119, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_set_multipart_filename, __pyx_t_4) < 0) __PYX_ERR(0, 123, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":123
+  /* "streaming_form_data/_parser.pyx":127
  *             target.set_multipart_filename(value)
  * 
  *     def set_multipart_content_type(self, str value):             # <<<<<<<<<<<<<<
  *         for target in self.targets:
  *             target.set_multipart_content_type(value)
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_7set_multipart_content_type, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Part_set_multipart_content_type, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[13])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 123, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_7set_multipart_content_type, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Part_set_multipart_content_type, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[13])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 127, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_set_multipart_content_type, __pyx_t_4) < 0) __PYX_ERR(0, 123, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_set_multipart_content_type, __pyx_t_4) < 0) __PYX_ERR(0, 127, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":127
+  /* "streaming_form_data/_parser.pyx":131
  *             target.set_multipart_content_type(value)
  * 
  *     def start(self):             # <<<<<<<<<<<<<<
  *         for target in self.targets:
  *             target.start()
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_9start, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Part_start, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[14])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 127, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_9start, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Part_start, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[14])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 131, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_start, __pyx_t_4) < 0) __PYX_ERR(0, 127, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_start, __pyx_t_4) < 0) __PYX_ERR(0, 131, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":131
+  /* "streaming_form_data/_parser.pyx":135
  *             target.start()
  * 
  *     def data_received(self, bytes chunk):             # <<<<<<<<<<<<<<
  *         for target in self.targets:
  *             target.data_received(chunk)
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_11data_received, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Part_data_received, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[15])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 131, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_11data_received, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Part_data_received, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[15])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 135, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_data_received, __pyx_t_4) < 0) __PYX_ERR(0, 131, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_data_received, __pyx_t_4) < 0) __PYX_ERR(0, 135, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":135
+  /* "streaming_form_data/_parser.pyx":139
  *             target.data_received(chunk)
  * 
  *     def finish(self):             # <<<<<<<<<<<<<<
  *         for target in self.targets:
  *             target.finish()
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_13finish, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Part_finish, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[16])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 135, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_13finish, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Part_finish, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[16])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 139, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_finish, __pyx_t_4) < 0) __PYX_ERR(0, 135, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_finish, __pyx_t_4) < 0) __PYX_ERR(0, 139, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":139
+  /* "streaming_form_data/_parser.pyx":143
  *             target.finish()
  * 
  *     async def astart(self):             # <<<<<<<<<<<<<<
  *         for target in self.targets:
  *             await target.astart()
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_15astart, __Pyx_CYFUNCTION_CCLASS | __Pyx_CYFUNCTION_COROUTINE, __pyx_mstate_global->__pyx_n_u_Part_astart, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[0])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 139, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_15astart, __Pyx_CYFUNCTION_CCLASS | __Pyx_CYFUNCTION_COROUTINE, __pyx_mstate_global->__pyx_n_u_Part_astart, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[0])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 143, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_astart, __pyx_t_4) < 0) __PYX_ERR(0, 139, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_astart, __pyx_t_4) < 0) __PYX_ERR(0, 143, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":143
+  /* "streaming_form_data/_parser.pyx":147
  *             await target.astart()
  * 
  *     async def adata_received(self, bytes chunk):             # <<<<<<<<<<<<<<
  *         for target in self.targets:
  *             await target.adata_received(chunk)
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_18adata_received, __Pyx_CYFUNCTION_CCLASS | __Pyx_CYFUNCTION_COROUTINE, __pyx_mstate_global->__pyx_n_u_Part_adata_received, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 143, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_18adata_received, __Pyx_CYFUNCTION_CCLASS | __Pyx_CYFUNCTION_COROUTINE, __pyx_mstate_global->__pyx_n_u_Part_adata_received, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[1])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 147, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_adata_received, __pyx_t_4) < 0) __PYX_ERR(0, 143, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_adata_received, __pyx_t_4) < 0) __PYX_ERR(0, 147, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":147
+  /* "streaming_form_data/_parser.pyx":151
  *             await target.adata_received(chunk)
  * 
  *     async def afinish(self):             # <<<<<<<<<<<<<<
  *         for target in self.targets:
  *             await target.afinish()
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_21afinish, __Pyx_CYFUNCTION_CCLASS | __Pyx_CYFUNCTION_COROUTINE, __pyx_mstate_global->__pyx_n_u_Part_afinish, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 147, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_4Part_21afinish, __Pyx_CYFUNCTION_CCLASS | __Pyx_CYFUNCTION_COROUTINE, __pyx_mstate_global->__pyx_n_u_Part_afinish, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[2])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 151, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_afinish, __pyx_t_4) < 0) __PYX_ERR(0, 147, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_afinish, __pyx_t_4) < 0) __PYX_ERR(0, 151, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
   /* "(tree fragment)":1
@@ -18327,65 +18406,65 @@ __Pyx_RefNannySetupContext("PyInit__parser", 0);
   if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser_Part, __pyx_mstate_global->__pyx_n_u_setstate_cython, __pyx_t_4) < 0) __PYX_ERR(1, 16, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":207
+  /* "streaming_form_data/_parser.pyx":211
  *         self.unexpected_part_name = ''
  * 
  *     def register(self, str name, object target, object matches=None):             # <<<<<<<<<<<<<<
  *         part = self._part_for(name)
  * 
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_7_Parser_3register, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Parser_register, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[19])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 207, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_7_Parser_3register, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Parser_register, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[19])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 211, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
   __Pyx_CyFunction_SetDefaultsTuple(__pyx_t_4, __pyx_mstate_global->__pyx_tuple[4]);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser__Parser, __pyx_mstate_global->__pyx_n_u_register, __pyx_t_4) < 0) __PYX_ERR(0, 207, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser__Parser, __pyx_mstate_global->__pyx_n_u_register, __pyx_t_4) < 0) __PYX_ERR(0, 211, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":226
+  /* "streaming_form_data/_parser.pyx":230
  *                 return part
  * 
  *     def data_received(self, bytes data):             # <<<<<<<<<<<<<<
  *         return self._run_loop(data, is_async=False)
  * 
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_7_Parser_5data_received, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Parser_data_received, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[20])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 226, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_7_Parser_5data_received, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Parser_data_received, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[20])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 230, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser__Parser, __pyx_mstate_global->__pyx_n_u_data_received, __pyx_t_4) < 0) __PYX_ERR(0, 226, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser__Parser, __pyx_mstate_global->__pyx_n_u_data_received, __pyx_t_4) < 0) __PYX_ERR(0, 230, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":229
+  /* "streaming_form_data/_parser.pyx":233
  *         return self._run_loop(data, is_async=False)
  * 
  *     async def adata_received(self, bytes data):             # <<<<<<<<<<<<<<
  *         ret = self._run_loop(data, is_async=True)
  *         # If the return is an int (status code), return it directly.
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_7_Parser_7adata_received, __Pyx_CYFUNCTION_CCLASS | __Pyx_CYFUNCTION_COROUTINE, __pyx_mstate_global->__pyx_n_u_Parser_adata_received, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 229, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_7_Parser_7adata_received, __Pyx_CYFUNCTION_CCLASS | __Pyx_CYFUNCTION_COROUTINE, __pyx_mstate_global->__pyx_n_u_Parser_adata_received, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[3])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 233, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser__Parser, __pyx_mstate_global->__pyx_n_u_adata_received, __pyx_t_4) < 0) __PYX_ERR(0, 229, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser__Parser, __pyx_mstate_global->__pyx_n_u_adata_received, __pyx_t_4) < 0) __PYX_ERR(0, 233, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":238
+  /* "streaming_form_data/_parser.pyx":242
  * 
  *     # Combined loop runner (Handles Sync/Async dispatch)
  *     def _run_loop(self, bytes data, bint is_async):             # <<<<<<<<<<<<<<
  *         if not data:
  *             return 0
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_7_Parser_10_run_loop, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Parser__run_loop, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[21])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 238, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_7_Parser_10_run_loop, __Pyx_CYFUNCTION_CCLASS, __pyx_mstate_global->__pyx_n_u_Parser__run_loop, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[21])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 242, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser__Parser, __pyx_mstate_global->__pyx_n_u_run_loop, __pyx_t_4) < 0) __PYX_ERR(0, 238, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser__Parser, __pyx_mstate_global->__pyx_n_u_run_loop, __pyx_t_4) < 0) __PYX_ERR(0, 242, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
-  /* "streaming_form_data/_parser.pyx":304
+  /* "streaming_form_data/_parser.pyx":308
  * 
  *     # Helper for async recursion to keep the loop going after an await
  *     async def _await_action(self, coro, bytes chunk, size_t index, size_t buffer_start):             # <<<<<<<<<<<<<<
  *         await coro
  *         self._emit_data = None # Clear data if it was used
 */
-  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_7_Parser_12_await_action, __Pyx_CYFUNCTION_CCLASS | __Pyx_CYFUNCTION_COROUTINE, __pyx_mstate_global->__pyx_n_u_Parser__await_action, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[4])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 304, __pyx_L1_error)
+  __pyx_t_4 = __Pyx_CyFunction_New(&__pyx_mdef_19streaming_form_data_7_parser_7_Parser_12_await_action, __Pyx_CYFUNCTION_CCLASS | __Pyx_CYFUNCTION_COROUTINE, __pyx_mstate_global->__pyx_n_u_Parser__await_action, NULL, __pyx_mstate_global->__pyx_n_u_streaming_form_data__parser, __pyx_mstate_global->__pyx_d, ((PyObject *)__pyx_mstate_global->__pyx_codeobj_tab[4])); if (unlikely(!__pyx_t_4)) __PYX_ERR(0, 308, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_t_4);
-  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser__Parser, __pyx_mstate_global->__pyx_n_u_await_action, __pyx_t_4) < 0) __PYX_ERR(0, 304, __pyx_L1_error)
+  if (__Pyx_SetItemOnTypeDict(__pyx_mstate_global->__pyx_ptype_19streaming_form_data_7_parser__Parser, __pyx_mstate_global->__pyx_n_u_await_action, __pyx_t_4) < 0) __PYX_ERR(0, 308, __pyx_L1_error)
   __Pyx_DECREF(__pyx_t_4); __pyx_t_4 = 0;
 
   /* "(tree fragment)":1
@@ -18675,7 +18754,7 @@ static int __Pyx_InitStrings(__Pyx_StringTabEntry const *t, PyObject **target, c
 
 static int __Pyx_InitCachedBuiltins(__pyx_mstatetype *__pyx_mstate) {
   CYTHON_UNUSED_VAR(__pyx_mstate);
-  __pyx_builtin_ValueError = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_ValueError); if (!__pyx_builtin_ValueError) __PYX_ERR(0, 54, __pyx_L1_error)
+  __pyx_builtin_ValueError = __Pyx_GetBuiltinName(__pyx_mstate->__pyx_n_u_ValueError); if (!__pyx_builtin_ValueError) __PYX_ERR(0, 58, __pyx_L1_error)
   return 0;
   __pyx_L1_error:;
   return -1;
@@ -18715,14 +18794,14 @@ static int __Pyx_InitCachedConstants(__pyx_mstatetype *__pyx_mstate) {
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[3]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[3]);
 
-  /* "streaming_form_data/_parser.pyx":207
+  /* "streaming_form_data/_parser.pyx":211
  *         self.unexpected_part_name = ''
  * 
  *     def register(self, str name, object target, object matches=None):             # <<<<<<<<<<<<<<
  *         part = self._part_for(name)
  * 
 */
-  __pyx_mstate_global->__pyx_tuple[4] = PyTuple_Pack(1, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_tuple[4])) __PYX_ERR(0, 207, __pyx_L1_error)
+  __pyx_mstate_global->__pyx_tuple[4] = PyTuple_Pack(1, Py_None); if (unlikely(!__pyx_mstate_global->__pyx_tuple[4])) __PYX_ERR(0, 211, __pyx_L1_error)
   __Pyx_GOTREF(__pyx_mstate_global->__pyx_tuple[4]);
   __Pyx_GIVEREF(__pyx_mstate_global->__pyx_tuple[4]);
   __Pyx_RefNannyFinishContext();
@@ -18778,47 +18857,47 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
   PyObject* tuple_dedup_map = PyDict_New();
   if (unlikely(!tuple_dedup_map)) return -1;
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_COROUTINE), 139, 2};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_COROUTINE), 143, 2};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_target};
     __pyx_mstate_global->__pyx_codeobj_tab[0] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_astart, __pyx_k__5, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[0])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_COROUTINE), 143, 2};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_COROUTINE), 147, 2};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_chunk, __pyx_mstate->__pyx_n_u_target};
     __pyx_mstate_global->__pyx_codeobj_tab[1] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_adata_received, __pyx_k__5, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[1])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_COROUTINE), 147, 2};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_COROUTINE), 151, 2};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_target};
     __pyx_mstate_global->__pyx_codeobj_tab[2] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_afinish, __pyx_k__5, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[2])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_COROUTINE), 229, 2};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_COROUTINE), 233, 2};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_data, __pyx_mstate->__pyx_n_u_ret};
     __pyx_mstate_global->__pyx_codeobj_tab[3] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_adata_received, __pyx_k__5, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[3])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {5, 0, 0, 6, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_COROUTINE), 304, 2};
+    const __Pyx_PyCode_New_function_description descr = {5, 0, 0, 6, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS|CO_COROUTINE), 308, 2};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_coro, __pyx_mstate->__pyx_n_u_chunk, __pyx_mstate->__pyx_n_u_index, __pyx_mstate->__pyx_n_u_buffer_start, __pyx_mstate->__pyx_n_u_action};
     __pyx_mstate_global->__pyx_codeobj_tab[4] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_await_action, __pyx_k__5, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[4])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 62, 113};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 66, 113};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_byte};
     __pyx_mstate_global->__pyx_codeobj_tab[5] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_feed, __pyx_k_A_5_4_4q_t7_IQ_5_4_1_A_A_t7_T, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[5])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 90, 13};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 94, 13};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[6] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_inactive, __pyx_k_A_t7, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[6])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 93, 13};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 97, 13};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[7] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_active, __pyx_k_A_t7, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[7])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 96, 13};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 1, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 100, 13};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self};
     __pyx_mstate_global->__pyx_codeobj_tab[8] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_found, __pyx_k_A_t7, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[8])) goto bad;
   }
@@ -18833,32 +18912,32 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
     __pyx_mstate_global->__pyx_codeobj_tab[10] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_stringsource, __pyx_mstate->__pyx_n_u_setstate_cython, __pyx_k_AV1, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[10])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 116, 13};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 120, 13};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_target};
     __pyx_mstate_global->__pyx_codeobj_tab[11] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_add_target, __pyx_k_A_HG1A, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[11])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 119, 21};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 123, 21};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_value, __pyx_mstate->__pyx_n_u_target};
     __pyx_mstate_global->__pyx_codeobj_tab[12] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_set_multipart_filename, __pyx_k_A_Jd, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[12])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 123, 21};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 127, 21};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_value, __pyx_mstate->__pyx_n_u_target};
     __pyx_mstate_global->__pyx_codeobj_tab[13] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_set_multipart_content_type, __pyx_k_A_Jd_Qa, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[13])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 127, 18};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 131, 18};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_target};
     __pyx_mstate_global->__pyx_codeobj_tab[14] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_start, __pyx_k_A_Jd_2, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[14])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 131, 20};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 3, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 135, 20};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_chunk, __pyx_mstate->__pyx_n_u_target};
     __pyx_mstate_global->__pyx_codeobj_tab[15] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_data_received, __pyx_k_A_Jd_3, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[15])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 135, 18};
+    const __Pyx_PyCode_New_function_description descr = {1, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 139, 18};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_target};
     __pyx_mstate_global->__pyx_codeobj_tab[16] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_finish, __pyx_k_A_Jd_4, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[16])) goto bad;
   }
@@ -18873,17 +18952,17 @@ static int __Pyx_CreateCodeObjects(__pyx_mstatetype *__pyx_mstate) {
     __pyx_mstate_global->__pyx_codeobj_tab[18] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_stringsource, __pyx_mstate->__pyx_n_u_setstate_cython, __pyx_k_6, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[18])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {4, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 207, 49};
+    const __Pyx_PyCode_New_function_description descr = {4, 0, 0, 5, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 211, 49};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_name, __pyx_mstate->__pyx_n_u_target, __pyx_mstate->__pyx_n_u_matches, __pyx_mstate->__pyx_n_u_part};
     __pyx_mstate_global->__pyx_codeobj_tab[19] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_register, __pyx_k_q_t_Qa_1_1A_wat1F, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[19])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 226, 17};
+    const __Pyx_PyCode_New_function_description descr = {2, 0, 0, 2, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 230, 17};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_data};
     __pyx_mstate_global->__pyx_codeobj_tab[20] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_data_received, __pyx_k_A_t_QfIQ, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[20])) goto bad;
   }
   {
-    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 7, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 238, 375};
+    const __Pyx_PyCode_New_function_description descr = {3, 0, 0, 7, (unsigned int)(CO_OPTIMIZED|CO_NEWLOCALS), 242, 375};
     PyObject* const varnames[] = {__pyx_mstate->__pyx_n_u_self, __pyx_mstate->__pyx_n_u_data, __pyx_mstate->__pyx_n_u_is_async, __pyx_mstate->__pyx_n_u_chunk, __pyx_mstate->__pyx_n_u_index, __pyx_mstate->__pyx_n_u_buffer_start, __pyx_mstate->__pyx_n_u_action};
     __pyx_mstate_global->__pyx_codeobj_tab[21] = __Pyx_PyCode_New(descr, varnames, __pyx_mstate->__pyx_kp_u_src_streaming_form_data__parser, __pyx_mstate->__pyx_n_u_run_loop, __pyx_k_A_4q_1_4q_D_A_Cq_A_1_A_A_A_1_T_q, tuple_dedup_map); if (unlikely(!__pyx_mstate_global->__pyx_codeobj_tab[21])) goto bad;
   }

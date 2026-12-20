@@ -23,6 +23,10 @@ cdef enum FinderState:
     FS_START, FS_WORKING, FS_END
 
 
+# longest part header line accepted, in bytes
+cdef Py_ssize_t MAX_HEADER_LINE = 8192
+
+
 # 100..199: internal program errors (asserts)
 # 200..299: problems with delimiting multipart stream into parts
 # 300..399: problems with parsing particular part headers
@@ -417,6 +421,14 @@ cdef class _Parser:
             elif self.state == ParserState.PS_READING_HEADER:
                 if byte == c_cr:
                     self.state = ParserState.PS_ENDING_HEADER
+                elif idx + 1 - buffer_start > MAX_HEADER_LINE:
+                    # parsing a very long header line can take a long time,
+                    # so refuse part header lines past MAX_HEADER_LINE bytes
+                    self.mark_error()
+                    self._error_code = ErrorGroup.PartHeaders + 3
+                    index_ptr[0] = idx + 1
+                    buffer_start_ptr[0] = buffer_start
+                    return ACT_ERROR
 
             elif self.state == ParserState.PS_ENDING_HEADER:
                 if byte != c_lf:
