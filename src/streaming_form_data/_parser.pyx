@@ -17,14 +17,12 @@ cdef int c_hyphen = 45
 cdef int c_cr = 13
 cdef int c_lf = 10
 cdef int c_min_file_body_chunk_size = 1024
+# longest part header line accepted, in bytes, not counting its CRLF
+cdef size_t c_max_header_line_size = 8192
 
 
 cdef enum FinderState:
     FS_START, FS_WORKING, FS_END
-
-
-# longest part header line accepted, in bytes
-cdef Py_ssize_t MAX_HEADER_LINE = 8192
 
 
 # 100..199: internal program errors (asserts)
@@ -297,12 +295,17 @@ cdef class _Parser:
             elif action == ACT_ERROR:
                 if self.active_part:
                     if is_async:
-                        return self._await_action(self.active_part.afinish(), chunk, index, buffer_start)
+                        return self._await_error(self.active_part.afinish())
                     else:
                         self.active_part.finish()
                 return self._get_error_code()
 
         return 0
+
+    # Finish the active part, then report the error (don't resume scanning)
+    async def _await_error(self, coro):
+        await coro
+        return self._get_error_code()
 
     # Helper for async recursion to keep the loop going after an await
     async def _await_action(self, coro, bytes chunk, size_t index, size_t buffer_start):
@@ -421,9 +424,9 @@ cdef class _Parser:
             elif self.state == ParserState.PS_READING_HEADER:
                 if byte == c_cr:
                     self.state = ParserState.PS_ENDING_HEADER
-                elif idx + 1 - buffer_start > MAX_HEADER_LINE:
+                elif idx + 1 - buffer_start > c_max_header_line_size:
                     # parsing a very long header line can take a long time,
-                    # so refuse part header lines past MAX_HEADER_LINE bytes
+                    # so refuse it before it reaches the email parser
                     self.mark_error()
                     self._error_code = ErrorGroup.PartHeaders + 3
                     index_ptr[0] = idx + 1
