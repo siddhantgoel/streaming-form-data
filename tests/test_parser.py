@@ -621,6 +621,52 @@ Foo
     assert target.value == b""
 
 
+def _header_line_data(filename_length):
+    filename = "a" * filename_length
+    return (
+        "--1234\r\n"
+        f'Content-Disposition: form-data; name="files"; filename="{filename}"\r\n'
+        "\r\n"
+        "Foo\r\n"
+        "--1234--\r\n"
+    ).encode("utf-8")
+
+
+def test_long_header_line():
+    target = ValueTarget()
+
+    parser = StreamingFormDataParser(
+        headers={"Content-Type": "multipart/form-data; boundary=1234"}
+    )
+    parser.register("files", target)
+
+    parser.data_received(_header_line_data(7000))
+
+    assert target.multipart_filename == "a" * 7000
+    assert target.value == b"Foo"
+
+
+@pytest.mark.parametrize("chunk_size", [None, 1000])
+def test_header_line_too_long(chunk_size):
+    data = _header_line_data(9000)
+
+    target = ValueTarget()
+
+    parser = StreamingFormDataParser(
+        headers={"Content-Type": "multipart/form-data; boundary=1234"}
+    )
+    parser.register("files", target)
+
+    with pytest.raises(ParseFailedException):
+        if chunk_size is None:
+            parser.data_received(data)
+        else:
+            for index in range(0, len(data), chunk_size):
+                parser.data_received(data[index : index + chunk_size])
+
+    assert target.value == b""
+
+
 def test_without_name_parameter():
     data = b"""\
 --1234
