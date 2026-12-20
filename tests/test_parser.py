@@ -621,48 +621,79 @@ Foo
     assert target.value == b""
 
 
-def _header_line_data(filename_length):
-    filename = "a" * filename_length
-    return (
-        "--1234\r\n"
-        f'Content-Disposition: form-data; name="files"; filename="{filename}"\r\n'
-        "\r\n"
-        "Foo\r\n"
-        "--1234--\r\n"
-    ).encode("utf-8")
+def _header_line_data(line_length, extra_header_length=None):
+    # a part whose Content-Disposition line is line_length bytes long (without
+    # its CRLF), optionally followed by a second header line of the given length
+    prefix = 'Content-Disposition: form-data; name="files"; filename="'
+    line = prefix + "a" * (line_length - len(prefix) - 1) + '"'
+    assert len(line) == line_length
+    extra = ""
+    if extra_header_length is not None:
+        extra = "X-Extra: " + "b" * (extra_header_length - 9) + "\r\n"
+    return (f"--1234\r\n{line}\r\n{extra}\r\nFoo\r\n--1234--\r\n").encode("utf-8")
 
 
-def test_long_header_line():
+def _feed(parser, data, chunk_size):
+    if chunk_size is None:
+        parser.data_received(data)
+    else:
+        for index in range(0, len(data), chunk_size):
+            parser.data_received(data[index : index + chunk_size])
+
+
+async def _afeed(parser, data, chunk_size):
+    if chunk_size is None:
+        await parser.adata_received(data)
+    else:
+        for index in range(0, len(data), chunk_size):
+            await parser.adata_received(data[index : index + chunk_size])
+
+
+def _header_line_parser():
     target = ValueTarget()
-
     parser = StreamingFormDataParser(
         headers={"Content-Type": "multipart/form-data; boundary=1234"}
     )
     parser.register("files", target)
+    return parser, target
 
-    parser.data_received(_header_line_data(7000))
 
-    assert target.multipart_filename == "a" * 7000
+@pytest.mark.parametrize("chunk_size", [None, 1000, 1])
+@pytest.mark.parametrize("line_length", [7000, 8192])
+def test_long_header_line(line_length, chunk_size):
+    parser, target = _header_line_parser()
+
+    _feed(parser, _header_line_data(line_length, 5000), chunk_size)
+
+    assert target.multipart_filename == "a" * (line_length - 57)
     assert target.value == b"Foo"
 
 
-@pytest.mark.parametrize("chunk_size", [None, 1000])
-def test_header_line_too_long(chunk_size):
-    data = _header_line_data(9000)
+@pytest.mark.parametrize("chunk_size", [None, 1000, 1])
+@pytest.mark.parametrize(
+    "line_length, extra_header_length", [(8193, None), (9000, None), (100, 8193)]
+)
+def test_header_line_too_long(line_length, extra_header_length, chunk_size):
+    parser, target = _header_line_parser()
+    data = _header_line_data(line_length, extra_header_length)
 
-    target = ValueTarget()
+    with pytest.raises(ParseFailedException, match="parsing specific part headers"):
+        _feed(parser, data, chunk_size)
 
-    parser = StreamingFormDataParser(
-        headers={"Content-Type": "multipart/form-data; boundary=1234"}
-    )
-    parser.register("files", target)
+    assert target.value == b""
 
-    with pytest.raises(ParseFailedException):
-        if chunk_size is None:
-            parser.data_received(data)
-        else:
-            for index in range(0, len(data), chunk_size):
-                parser.data_received(data[index : index + chunk_size])
+
+@pytest.mark.asyncio
+@pytest.mark.parametrize("chunk_size", [None, 1000, 1])
+@pytest.mark.parametrize(
+    "line_length, extra_header_length", [(8193, None), (100, 8193)]
+)
+async def test_header_line_too_long_async(line_length, extra_header_length, chunk_size):
+    parser, target = _header_line_parser()
+    data = _header_line_data(line_length, extra_header_length)
+
+    with pytest.raises(ParseFailedException, match="parsing specific part headers"):
+        await _afeed(parser, data, chunk_size)
 
     assert target.value == b""
 
