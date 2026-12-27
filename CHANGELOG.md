@@ -1,5 +1,10 @@
 # CHANGELOG
 
+## v2.2.0
+- Restrict length of part header lines to 8192 bytes (thanks [@ZackaryLoevseth])
+- Fix parse errors being lost or replaced when raised from `adata_received` after a
+  part has started (thanks [@ZackaryLoevseth])
+
 ## v2.1.0
 - Handle empty input data
 - Add support for Python 3.14
@@ -198,3 +203,4 @@
 [@tokicnikolaus]: https://github.com/tokicnikolaus
 [@Wouterkoorn]: https://github.com/Wouterkoorn
 [@yyweiss]: https://github.com/yyweiss
+[@ZackaryLoevseth]: https://github.com/ZackaryLoevseth
