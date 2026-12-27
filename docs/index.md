@@ -337,7 +337,8 @@ target = ValueTarget(validator=MaxSizeValidator(100))
 #### `ParseFailedException`
 
 This exception is the base class of the `streaming_form_data` exceptions. It can be
-raised during initialization, registering parts or reading chunks.
+raised during initialization, registering parts or reading chunks. Reading chunks also
+raises it if a part header line is longer than 8192 bytes (not counting its CRLF).
 
 #### `UnexpectedPartException`
 
