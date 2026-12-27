@@ -19,17 +19,14 @@ jobs:
       - name: Install uv
         uses: astral-sh/setup-uv@v7
 
-      - name: Install Task
-        uses: arduino/setup-task@v3
-        with:
-          version: 3.x
-          repo-token: ${{ secrets.GITHUB_TOKEN }}
+      - name: Install Just
+        uses: extractions/setup-just@v4
 
       - name: Install dependencies
         run: uv sync
 
       - name: Lint
-        run: task lint
+        run: just lint
 
       - name: Test
-        run: task test
+        run: just test
